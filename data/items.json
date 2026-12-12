@@ -5779,6 +5779,9 @@
     "Name" : "Stabileye",
     "WebsiteURL" : "https://www.stabileye.com",
     "id" : "263",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/stabileye-7edd9e3e90.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/stabileye-53773246b5.heic"
+    },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/stabileye-7edd9e3e90.jpg"
     ]
@@ -7120,6 +7123,9 @@
     "Name" : "AGITO Sports",
     "WebsiteURL" : "https://motion-impossible.com/products/agito/agito-sports/",
     "id" : "329",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/agito-sports-ef6b59e0d3.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/agito-sports-f7d1e1a082.heic"
+    },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/agito-sports-ef6b59e0d3.jpg"
     ]
@@ -12719,15 +12725,20 @@
       "Compatible with Manfrotto clamps and stands",
       "Includes 6xTubes and 6x Threaded pins"
     ],
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-12T22:28:08.239Z",
     "Length" : "12.5 cm",
     "Manufacturers" : "Manfrotto/Avenger",
     "Min. Weight" : "0.347 kg",
     "Name" : "Dado Universal Junction Kit",
     "WebsiteURL" : "https://www.manfrotto.com/uk-en/dado-kit-6-rods-msy0580a/",
     "id" : "01F0FF6B-F0D7-4154-86A2-63D4B5115E79",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/dado-universal-junction-kit-03661ecbc3.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/dado-universal-junction-kit-81f1bcdd28.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/dado-universal-junction-kit-58c165bc30.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/dado-universal-junction-kit-fc1bf3f931.heic"
+    },
     "photoURLs" : [
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/dado-universal-junction-kit-2637f446bc.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/dado-universal-junction-kit-03661ecbc3.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/dado-universal-junction-kit-58c165bc30.jpg"
     ]
   },
   {
