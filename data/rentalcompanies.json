@@ -1,7 +1,7 @@
 [
   {
     "AccentColor" : "ffffff",
-    "LogoURL" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2Kfyu7bl2xENZPU6VshW18XAfebnAZvv6dg&s",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/panavision-8f5307bdd3.png",
     "Name" : "Panavision",
     "TextColor" : "D2232A",
     "WebsiteURL" : "www.panavision.co.uk",
@@ -51,7 +51,7 @@
   },
   {
     "AccentColor" : "ffffff",
-    "LogoURL" : "https://media.licdn.com/dms/image/v2/C560BAQE67MUs_JOVDw/company-logo_200_200/company-logo_200_200/0/1630585369129/optical_support_ltd_logo?e=2147483647&v=beta&t=_eUH3GACeu_qLRrcRh0kdfMqSKBITGc4PdRGtnOSdC4",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/optical-support-f29090a9f4.jpg",
     "Name" : "Optical Support",
     "availableItemIDs" : [
       "11",
@@ -70,7 +70,7 @@
   },
   {
     "AccentColor" : "434B52",
-    "LogoURL" : "https://www.filmbang.com/storage/listings/images/eQN2ywDFHZcLlYrUlUsibRSWmIQrMLzZ8IeTqGBK.png",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/sunbelt-rentals-a6499424f2.png",
     "Name" : "Sunbelt Rentals",
     "TextColor" : "ffffff",
     "availableItemIDs" : [
@@ -112,7 +112,7 @@
   },
   {
     "AccentColor" : "ffffff",
-    "LogoURL" : "https://images.productionhub.com/classifieds/logos/48971_y5mzmwmdaw.png",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/arri-rental-125084cc75.png",
     "Name" : "Arri Rental",
     "TextColor" : "255FA8",
     "WebsiteURL" : "https://www.arrirental.com/en/grip",
@@ -143,7 +143,7 @@
   {
     "AccentColor" : "262626",
     "ContactEmail" : "info@thegripcompany.co.uk",
-    "LogoURL" : "https://thegripcompany.co.uk/wp-content/uploads/2022/08/TGC-Logo.png",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/the-grip-company-21e866d4a3.png",
     "Name" : "The Grip Company",
     "Notes" : "For Grips by Grips",
     "PhoneNumber" : "01753 865566",
@@ -188,7 +188,7 @@
   },
   {
     "AccentColor" : "000000",
-    "LogoURL" : "https://github.com/ianogden2025/gripkit-vault-data/blob/main/ezgif-5107daacec1876.png?raw=true",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/camera-revolution-43871c99cb.png",
     "Name" : "Camera Revolution",
     "TextColor" : "ffffff",
     "WebsiteURL" : "https://www.camerarevolution.com",
@@ -222,7 +222,7 @@
     "AccentColor" : "7AF5F1",
     "Address" : "Unit 26-29 & 47  Brockley Cross Business Centre 96 Endwell Road London UK SE4 2PD",
     "ContactEmail" : "info@emmyland.com",
-    "LogoURL" : "https://static1.squarespace.com/static/5655f194e4b02fbb0a2820ea/t/5e6fe728c40c83654518f5f7/1584391981969/EMMYLAND_LOGO+streighten.png",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/emmyland-6697203849.png",
     "Name" : "Emmyland",
     "Notes" : "Boutique rental company.",
     "PhoneNumber" : "+44 (0) 020 3667 2613",
@@ -267,7 +267,7 @@
   },
   {
     "AccentColor" : "000000",
-    "LogoURL" : "https://www.onestopfilms.co.uk/wp-content/uploads/2024/10/One-Stop-Films_Camera-Lens-Rental-London-Contact-Details.jpg",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/one-stop-films-65122bcf44.jpg",
     "Name" : "One Stop Films",
     "TextColor" : "05D9FF",
     "WebsiteURL" : "https://www.onestopfilms.co.uk",
@@ -326,7 +326,7 @@
   {
     "AccentColor" : "000000",
     "ContactEmail" : "enquiries@chapmanleonard.com",
-    "LogoURL" : "https://www.chapmanleonard.com/wp-content/uploads/Group-1.png",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/chapman-uk-eaefb232f9.png",
     "Name" : "Chapman UK",
     "Notes" : "Chapman Leonard Equipment has been the choice of Movie and TV professionals for over seven decades, designed to capture every shot.",
     "PhoneNumber" : "+44 (0)1727 838424",
@@ -374,7 +374,7 @@
   },
   {
     "AccentColor" : "FFFFFF",
-    "LogoURL" : "https://britishcinematographer.co.uk/wp-content/uploads/2021/10/VMI-TV.webp",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/vmi-862f052595.jpg",
     "Name" : "VMI",
     "TextColor" : "B5121B",
     "WebsiteURL" : "https://vmi.tv/product-category/grip-hire/",
@@ -430,7 +430,7 @@
   {
     "AccentColor" : "A7A6AB",
     "ContactEmail" : "hire@aimimage.com",
-    "LogoURL" : "https://aimimage.com/wp-content/uploads/2022/02/aimimage_logo_color-1.png",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/aim-image-a9d87677ee.png",
     "Name" : "Aim Image",
     "PhoneNumber" : "+4402073912650",
     "TextColor" : "D6463A",
@@ -479,7 +479,7 @@
   {
     "Address" : "11 Fairley Street Glasgow, Scotland G51 2SN",
     "ContactEmail" : "info@progressivebroadcast.com",
-    "LogoURL" : "https://progressivebroadcast.com/wp-content/uploads/2020/06/Screenshot-2020-06-11-at-16.01.15.png",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/progressive-broadcast-5078999989.png",
     "Name" : "Progressive Broadcast",
     "PhoneNumber" : "01414202053",
     "WebsiteURL" : "https://progressivebroadcast.com",
@@ -499,7 +499,7 @@
   },
   {
     "AccentColor" : "176F91",
-    "LogoURL" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4oMmMWww0NYobSN1qdAe47uYCLgBGP4-y1A&s",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/shoot-blue-78e965a636.png",
     "Name" : "Shoot Blue",
     "TextColor" : "ffffff",
     "availableItemIDs" : [
@@ -539,7 +539,7 @@
   {
     "AccentColor" : "ffffff",
     "Address" : "86 High Street Harpenden AL5 2SP",
-    "LogoURL" : "https://www.cwplant.co.uk/wp-content/uploads/2024/05/CW-Plant-Logo-RGB.png",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/charles-wilson-plant-hire-413ddecbd5.png",
     "Name" : "Charles Wilson Plant Hire",
     "PhoneNumber" : "08081750215",
     "TextColor" : "000000",
@@ -615,7 +615,7 @@
     "AccentColor" : "000000",
     "Address" : "Ivy Farm Works, High St, Coddenham, Ipswich IP6 9QX",
     "ContactEmail" : "action@bickers.co.uk",
-    "LogoURL" : "https://www.bickers.co.uk/wp-content/uploads/2022/11/bickers-action-logo.png",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/bickers-action-ee3bcb7357.png",
     "Name" : "Bickers Action",
     "PhoneNumber" : "01449 761300",
     "TextColor" : "ED1C24",
@@ -674,7 +674,7 @@
   {
     "AccentColor" : "000000",
     "ContactEmail" : "info@99cars.co.uk",
-    "LogoURL" : "https://www.99cars.co.uk/wp-content/uploads/2019/06/action-99-cars-logo-828282-300x18.png",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/action-99-cars-4b0ff02115.png",
     "Name" : "Action 99 Cars",
     "PhoneNumber" : "01923 266 373",
     "TextColor" : "EFB700",
@@ -708,7 +708,7 @@
   },
   {
     "AccentColor" : "ffffff",
-    "LogoURL" : "https://provisionequipment.tv/wp-content/uploads/2023/10/Prov_Logo_600px.png",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/provision-7955cd1fca.png",
     "Name" : "ProVision",
     "PhoneNumber" : "",
     "TextColor" : "00A2D2",
@@ -766,7 +766,7 @@
   },
   {
     "AccentColor" : "000000",
-    "LogoURL" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTb7sSLFMvRfGg_XJOUySBmnYD7q2BumKFbtA&s",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/no-drama-a529fae386.png",
     "Name" : "No Drama",
     "TextColor" : "ffffff",
     "WebsiteURL" : "https://no-drama.co.uk",
@@ -828,7 +828,7 @@
     "AccentColor" : "000000",
     "Address" : "Unit B3, St. Leonard’s Road, NW10 6ST",
     "ContactEmail" : "contact@feralequipment.com",
-    "LogoURL" : "https://i0.wp.com/www.feralequipment.com/wp-content/uploads/2017/12/Feral-Logo.png",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/feral-equipment-a5baee4084.png",
     "Name" : "Feral Equipment",
     "PhoneNumber" : "0207 625 9829",
     "TextColor" : "ffffff",
@@ -857,7 +857,7 @@
   {
     "AccentColor" : "ffffff",
     "ContactEmail" : "adam@independentgrip.co.uk",
-    "LogoURL" : "https://media.licdn.com/dms/image/v2/D4E0BAQFkJ7wMJ4DITw/company-logo_200_200/company-logo_200_200/0/1666265587894/independent_grip_ltd_logo?e=2147483647&v=beta&t=Ig52GKq_KAPqtuEnjwSZQ9QzbR9Bd2s8yfdGQwWCEpk",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/independent-grip-79ea0533d9.jpg",
     "Name" : "Independent Grip",
     "PhoneNumber" : "01932 242910",
     "TextColor" : "000000",
@@ -920,7 +920,7 @@
     "AccentColor" : "ffffff",
     "Address" : "Unit 3, South East Studios Eastbourne Road Blindley Heath Surrey RH7 6JP United Kingdom",
     "ContactEmail" : "rental@mrmoco.com",
-    "LogoURL" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-_Qb-EtVA6IWCfyr5fKbXBHrCK75ZY9Vpu28aLHYcaji-ausVrdNimKjnOpEblthVjdc&usqp=CAU",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mr-moco-mark-roberts-motion-control-27c17b70f9.png",
     "Name" : "Mr Moco (Mark Roberts Motion Control)",
     "PhoneNumber" : "+44 (0)1342 838015",
     "TextColor" : "000000",
@@ -948,7 +948,7 @@
   },
   {
     "AccentColor" : "12181F",
-    "LogoURL" : "https://scopics.uk/wp-content/uploads/2025/08/2025-SCOPICS-LOGO.png",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/scopics-8f9fe3dafc.png",
     "Name" : "Scopics",
     "PhoneNumber" : "",
     "TextColor" : "FF8200",
@@ -993,7 +993,7 @@
   {
     "AccentColor" : "000000",
     "ContactEmail" : "info@motionremote.co.uk",
-    "LogoURL" : "https://images.squarespace-cdn.com/content/v1/58b57c42893fc04cbaf9eb5b/1547225815834-RQESVH9V4VP0YNBYTBN9/Motion+Remote+gyroscope+LIGHT+GREY.png",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/motion-remote-5f45510c1f.png",
     "Name" : "Motion Remote",
     "PhoneNumber" : "+44 (0)20 8895 2047",
     "TextColor" : "ffffff",
@@ -1012,7 +1012,7 @@
   },
   {
     "AccentColor" : "000000",
-    "LogoURL" : "https://www.lunaremote.com/wp-content/uploads/2024/05/luna-remote-new-logo.png",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/luna-remote-systems-4606d2c269.png",
     "Name" : "Luna Remote Systems",
     "PhoneNumber" : "07595673190",
     "TextColor" : "ffffff",
@@ -1037,7 +1037,7 @@
     "AccentColor" : "979797",
     "Address" : "Battersea Studios 80-82 Silverthorne Road London, SW8 3HE",
     "ContactEmail" : "bulbrentals@gmail.com",
-    "LogoURL" : "https://images.squarespace-cdn.com/content/v1/63936321ad4f1a7c8e5384d6/1dc40a36-45e5-4c89-bac5-a7befbaf89af/Screenshot+2024-07-27+at+22.36.28.png?format=1500w",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/bulb-33667a94cb.jpg",
     "Name" : "Bulb",
     "PhoneNumber" : "07456926152",
     "TextColor" : "ffffff",
@@ -1102,7 +1102,7 @@
   },
   {
     "AccentColor" : "FFFFFF",
-    "LogoURL" : "https://hi-ten.co.uk/wp-content/uploads/2023/01/RG_03.png",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/hi10-0f0b93fb48.png",
     "Name" : "HI10",
     "TextColor" : "000000",
     "availableItemIDs" : [
@@ -1164,7 +1164,7 @@
   },
   {
     "AccentColor" : "ffffff",
-    "LogoURL" : "https://static.wixstatic.com/media/5e60f6_d699f434824d41d8819b276268238141~mv2.webp/v1/fill/w_294,h_76,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/VI%20Rental_Border.webp",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/virental-3ef634b853.png",
     "Name" : "VIRental",
     "TextColor" : "000000",
     "WebsiteURL" : "https://www.virental.co.uk/kit",
