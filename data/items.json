@@ -195,10 +195,10 @@
     "Width" : "13in",
     "id" : "10",
     "photoCutouts" : {
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/arrihead-2-a2f6d14c5a.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/arrihead-2-a057902e1b.heic"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/arrihead-2-fbe4d27c71.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/arrihead-2-0a3f788ab2.heic"
     },
     "photoURLs" : [
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/arrihead-2-a2f6d14c5a.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/arrihead-2-fbe4d27c71.jpg"
     ]
   },
   {
@@ -238,10 +238,10 @@
     "WebsiteURL" : "https://www.brownianmotion.co.uk/products/brownian-mazda-mx5-camera-array-360-plate-shot-vehicle-vfx-hire-london-uk",
     "id" : "12",
     "photoCutouts" : {
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mx5-array-vehicle-3e146e2b3d.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/mx5-array-vehicle-61552d58ff.heic"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mx5-array-vehicle-9d72279b85.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/mx5-array-vehicle-8d5d3fb5d8.heic"
     },
     "photoURLs" : [
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mx5-array-vehicle-3e146e2b3d.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mx5-array-vehicle-9d72279b85.jpg"
     ]
   },
   {
@@ -613,8 +613,11 @@
     "Name" : "Feral Rotator Rig",
     "WebsiteURL" : "https://www.feralequipment.com/grip/feralrigs/rotator-rig/",
     "id" : "27",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/feral-rotator-rig-abf052984a.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/feral-rotator-rig-5e0f50179f.heic"
+    },
     "photoURLs" : [
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/feral-rotator-rig-0eb9238827.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/feral-rotator-rig-abf052984a.jpg"
     ]
   },
   {
@@ -862,10 +865,10 @@
     "WebsiteURL" : "https://gripfilm.com/collections/leveling-base/products/leveling-base",
     "id" : "40",
     "photoCutouts" : {
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/levelling-base-c6d393950f.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/levelling-base-bfdb8a5a5f.heic"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/levelling-base-f646ebba17.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/levelling-base-3a348f59d9.heic"
     },
     "photoURLs" : [
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/levelling-base-c6d393950f.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/levelling-base-f646ebba17.jpg",
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/levelling-base-f6ca1086f7.jpg"
     ]
   },
@@ -887,12 +890,12 @@
     "WebsiteURL" : "https://gripfilm.com/collections/chesse-plate-modulusx-modtruss-accessories/products/chesse-plate-modulusx-modtruss",
     "id" : "41",
     "photoCutouts" : {
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/cheese-plate-for-modulusx-modttruss-6056a90658.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/cheese-plate-for-modulusx-modttruss-d2760a7318.heic",
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/cheese-plate-for-modulusx-modttruss-bb4a54d5eb.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/cheese-plate-for-modulusx-modttruss-a45377deb1.heic"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/cheese-plate-for-modulusx-modttruss-8818e656bc.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/cheese-plate-for-modulusx-modttruss-382671571b.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/cheese-plate-for-modulusx-modttruss-ad91a3afb8.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/cheese-plate-for-modulusx-modttruss-576d60fec0.heic"
     },
     "photoURLs" : [
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/cheese-plate-for-modulusx-modttruss-6056a90658.jpg",
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/cheese-plate-for-modulusx-modttruss-bb4a54d5eb.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/cheese-plate-for-modulusx-modttruss-ad91a3afb8.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/cheese-plate-for-modulusx-modttruss-8818e656bc.jpg",
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/cheese-plate-for-modulusx-modttruss-adc3326633.jpg",
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/cheese-plate-for-modulusx-modttruss-808ebf65b0.jpg",
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/cheese-plate-for-modulusx-modttruss-47b8e27609.jpg",
@@ -1064,12 +1067,12 @@
     "WebsiteURL" : "https://gripfilm.com/collections/suction-cups/products/suction-cup-set",
     "id" : "46",
     "photoCutouts" : {
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/suction-cup-set-4f71c48db4.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/suction-cup-set-3f659d83e1.heic",
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/suction-cup-set-f8b28924f8.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/suction-cup-set-b1e7aba66f.heic"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/suction-cup-set-d153073750.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/suction-cup-set-1831eba578.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/suction-cup-set-e1274b5fdc.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/suction-cup-set-6d12086e50.heic"
     },
     "photoURLs" : [
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/suction-cup-set-4f71c48db4.jpg",
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/suction-cup-set-f8b28924f8.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/suction-cup-set-e1274b5fdc.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/suction-cup-set-d153073750.jpg"
     ]
   },
   {
@@ -1219,13 +1222,13 @@
     "WebsiteURL" : "https://www.mrmoco.com/motion-control/titan/",
     "id" : "53",
     "photoCutouts" : {
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/titan-12d03e3ab7.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/titan-2604251453.heic"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/titan-5851abd730.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/titan-f50adbe1e7.heic"
     },
     "photoKinds" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/titan-791308df83.png" : "Spec Drawing"
     },
     "photoURLs" : [
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/titan-12d03e3ab7.png",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/titan-5851abd730.png",
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/titan-791308df83.png"
     ],
     "videoURLs" : [
@@ -10790,11 +10793,11 @@
     "Width" : "4ft 11in",
     "id" : "480",
     "photoCutouts" : {
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/louma-2-146119162c.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/louma-2-d9f57f2dcf.heic"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/louma-2-b3f915c6cf.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/louma-2-370d8b431f.heic"
     },
     "photoURLs" : [
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/louma-2-146119162c.jpg",
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/louma-2-1644a0d4f3.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/louma-2-b3f915c6cf.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/louma-2-4d1ac8cbe5.jpg",
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/louma-2-043c26b638.jpg",
       "https://louma.co.uk/wp-content/uploads/2019/01/Louma-2-A4-website.pdf",
       "https://louma.co.uk/wp-content/uploads/2020/01/Louma-2-Dolly-Plan-View.pdf"
