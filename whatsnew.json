@@ -5,7 +5,7 @@
   "counts" : {
     "added" : 0,
     "removed" : 0,
-    "updated" : 3
+    "updated" : 8
   },
   "date" : "2026-12-12",
   "notes" : [
@@ -14,11 +14,16 @@
   "removed" : [
 
   ],
-  "summary" : "Updated Stabileye; Updated AGITO Sports; Updated Dado Universal Junction Kit",
+  "summary" : "Updated Arrihead 2; Updated MX5 Array Vehicle; Updated Feral Rotator Rig; Updated Levelling Base; Updated Cheese Plate for ModulusX/ ModTtruss; Updated Suction Cup Set; Updated Titan; Updated Louma 2",
   "updated" : [
-    "Stabileye",
-    "AGITO Sports",
-    "Dado Universal Junction Kit"
+    "Arrihead 2",
+    "MX5 Array Vehicle",
+    "Feral Rotator Rig",
+    "Levelling Base",
+    "Cheese Plate for ModulusX/ ModTtruss",
+    "Suction Cup Set",
+    "Titan",
+    "Louma 2"
   ],
-  "version" : "v2.0.3"
+  "version" : "v2.0.4"
 }
