@@ -786,7 +786,7 @@
     "AccentColor" : "ffffff",
     "Address" : "High Wycombe",
     "ContactEmail" : "info@cineworks.tv",
-    "LogoURL" : "https://www.cineworks.tv/images/logo-cineworks.png",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/cineworks-1ebcaa9a43.jpg",
     "Name" : "Cineworks",
     "PhoneNumber" : "01494 880 659",
     "TextColor" : "1DB21D",
@@ -1058,49 +1058,6 @@
     ]
   },
   {
-    "AccentColor" : "000000",
-    "ContactEmail" : "bookings@hawklondon.com",
-    "LogoURL" : "https://hawklondon.com/wp-content/themes/hawklondon/assets/images/hawklondon-rlogo.png",
-    "Name" : "Hawk",
-    "PhoneNumber" : "+44 2038161776",
-    "TextColor" : "ffffff",
-    "WebsiteURL" : "https://hawklondon.com/rental-category/grip/",
-    "availableItemIDs" : [
-      "0D8B4B00-763B-468B-88AE-6FD500F796F6",
-      "10",
-      "118",
-      "119",
-      "120",
-      "121",
-      "122",
-      "125",
-      "157",
-      "158",
-      "161",
-      "170",
-      "172",
-      "173",
-      "220",
-      "222",
-      "224",
-      "227",
-      "44E88DBD-20EF-4333-A8AA-925F734016B4",
-      "479",
-      "486",
-      "73",
-      "A0672819-85B0-4007-A863-B26496F84CB5",
-      "BB4CE1DC-17E6-4F10-B7BC-EC0E489830DB",
-      "F2640D57-D42E-4E9E-B5CA-7856583890AC"
-    ],
-    "emails" : [
-      "bookings@hawklondon.com"
-    ],
-    "id" : "24CD9393-76F8-4362-B912-449704F4E042",
-    "phones" : [
-      "+44 2038161776"
-    ]
-  },
-  {
     "AccentColor" : "FFFFFF",
     "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/hi10-0f0b93fb48.png",
     "Name" : "HI10",
@@ -1120,46 +1077,6 @@
     "id" : "8B3A2503-4298-4A3D-8F50-24768AD7A6E7",
     "phones" : [
 
-    ]
-  },
-  {
-    "AccentColor" : "1A2B54",
-    "Address" : "1 Shacklewell St, London E2 7EG",
-    "ContactEmail" : "",
-    "LogoURL" : "https://www.fomorentals.co.uk/img/containers/assets/fomo-rentals-160x2.png/c89949f85c5d603332d5612d07f99ed3.webp",
-    "Name" : "FOMO",
-    "PhoneNumber" : "+44 (0)20 7407 6090",
-    "TextColor" : "ffffff",
-    "WebsiteURL" : "https://www.fomorentals.co.uk/",
-    "availableItemIDs" : [
-      "100690C0-5D3A-4C64-A345-86A1A010C91F",
-      "107",
-      "156",
-      "157",
-      "158",
-      "161",
-      "168",
-      "170",
-      "173",
-      "22",
-      "222",
-      "312",
-      "395",
-      "396",
-      "397",
-      "398",
-      "662E1F82-188B-40D4-BB3C-0FEBE6D739E2",
-      "99346885-3C5E-48B3-AEC3-B459C4216B9B",
-      "A2AD3900-17EA-410A-A743-EE6B650660DD",
-      "AF2B3A0B-C381-40AE-8346-0AA8F7B4A179",
-      "D7F26145-35E2-4604-8715-48E3EE08781D"
-    ],
-    "emails" : [
-
-    ],
-    "id" : "915326E1-67F5-436A-BA8A-73C826699C1C",
-    "phones" : [
-      "+44 (0)20 7407 6090"
     ]
   },
   {
