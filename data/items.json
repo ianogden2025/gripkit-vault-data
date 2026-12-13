@@ -1760,7 +1760,7 @@
     "WebsiteURL" : "https://www.opticalsupport.com/rental-rickshaws",
     "id" : "74",
     "photoURLs" : [
-      "https://static.wixstatic.com/media/263412_34036c1c571f443da87337d342883a2e~mv2.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/lightweight-rickshaw-c45b158919.jpg"
     ]
   },
   {
@@ -1775,10 +1775,14 @@
     "Name" : "Jackal Rickshaw",
     "WebsiteURL" : "https://www.opticalsupport.com/jackal-rickshaw",
     "id" : "75",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/jackal-rickshaw-af725ad185.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/jackal-rickshaw-a1c1b58226.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/jackal-rickshaw-fbd3605f1e.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/jackal-rickshaw-c4c1602175.heic"
+    },
     "photoURLs" : [
-      "https://static.wixstatic.com/media/263412_865e98892a8246dd8cb8438c6cf5849b~mv2.jpg",
-      "https://static.wixstatic.com/media/263412_4ba45f9e459f4e7c98519a7428c89f22~mv2.jpg",
-      "https://static.wixstatic.com/media/263412_eed24785489140c683efe60cdfa5ae90~mv2.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/jackal-rickshaw-fbd3605f1e.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/jackal-rickshaw-af725ad185.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/jackal-rickshaw-34ab245f4f.jpg"
     ]
   },
   {
@@ -1793,9 +1797,12 @@
     "Name" : "Mantis Rickshaw",
     "WebsiteURL" : "https://www.opticalsupport.com/rental-rickshaws",
     "id" : "76",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mantis-rickshaw-6f100c16ba.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/mantis-rickshaw-ab7ccba42c.heic"
+    },
     "photoURLs" : [
-      "https://static.wixstatic.com/media/263412_378bbea7e263499ea1295d8f8c32bc3a~mv2.jpg",
-      "https://static.wixstatic.com/media/263412_fbfdfe3abfe440a9a75be6cf279e322c~mv2.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mantis-rickshaw-6f100c16ba.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mantis-rickshaw-2c247b874f.jpg"
     ]
   },
   {
@@ -4278,8 +4285,8 @@
     "WebsiteURL" : "https://www.sunbeltrentals.co.uk/film-tv-equipment/cranes/specialist-vehicles/the-scarab-xl-2070/",
     "id" : "218A7C45-C528-4D1B-888B-E02A40523DF2",
     "photoURLs" : [
-      "https://SunbeltRentalsUK-Media.azureedge.net/media/ProductMedia/129082/4e807e6ef3f74416a3e966056fd29d40.jpg",
-      "https://SunbeltRentalsUK-Media.azureedge.net/media/ProductMedia/129082/f7bf2927a95a4624bfe0e4ad7d748b27.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/the-scarab-xl-7956d49c85.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/the-scarab-xl-e503e55e9c.jpg"
     ]
   },
   {
@@ -4301,7 +4308,7 @@
     "WebsiteURL" : "https://www.sunbeltrentals.co.uk/film-tv-equipment/cranes/specialist-vehicles/the-scarab-2071/",
     "id" : "A2B199C3-6DDC-4E38-86B8-F12A51234EBA",
     "photoURLs" : [
-      "https://SunbeltRentalsUK-Media.azureedge.net/media/ProductMedia/129081/b7728fcc9b35420e9e6d70b55bf54671.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/the-scarab-01eea879e9.jpg"
     ]
   },
   {
@@ -5497,8 +5504,11 @@
     "Name" : "Split Clamps (16mm)",
     "WebsiteURL" : "http://set-equip.com/clamps/",
     "id" : "247",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/split-clamps-16mm-882c2979e2.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/split-clamps-16mm-d9ab391c44.heic"
+    },
     "photoURLs" : [
-      "https://assets.super.so/c8ecefae-57de-4a58-b40a-aa72f5a10170/images/917eea45-70ab-4885-aaa9-3c279d820b12/Screenshot_2024-12-29_at_00.23.04.png"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/split-clamps-16mm-882c2979e2.jpg"
     ]
   },
   {
@@ -5510,8 +5520,11 @@
     "Name" : "Split Clamps (19mm)",
     "WebsiteURL" : "http://set-equip.com/clamps/",
     "id" : "248",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/split-clamps-16mm-882c2979e2.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/split-clamps-16mm-d9ab391c44.heic"
+    },
     "photoURLs" : [
-      "https://assets.super.so/c8ecefae-57de-4a58-b40a-aa72f5a10170/images/917eea45-70ab-4885-aaa9-3c279d820b12/Screenshot_2024-12-29_at_00.23.04.png"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/split-clamps-16mm-882c2979e2.jpg"
     ]
   },
   {
@@ -5523,8 +5536,11 @@
     "Name" : "Split Clamps (25mm)",
     "WebsiteURL" : "http://set-equip.com/clamps/",
     "id" : "249",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/split-clamps-16mm-882c2979e2.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/split-clamps-16mm-d9ab391c44.heic"
+    },
     "photoURLs" : [
-      "https://assets.super.so/c8ecefae-57de-4a58-b40a-aa72f5a10170/images/917eea45-70ab-4885-aaa9-3c279d820b12/Screenshot_2024-12-29_at_00.23.04.png"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/split-clamps-16mm-882c2979e2.jpg"
     ]
   },
   {
@@ -5536,8 +5552,11 @@
     "Name" : "Split Clamps (48mm)",
     "WebsiteURL" : "http://set-equip.com/clamps/",
     "id" : "250",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/split-clamps-16mm-882c2979e2.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/split-clamps-16mm-d9ab391c44.heic"
+    },
     "photoURLs" : [
-      "https://assets.super.so/c8ecefae-57de-4a58-b40a-aa72f5a10170/images/917eea45-70ab-4885-aaa9-3c279d820b12/Screenshot_2024-12-29_at_00.23.04.png"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/split-clamps-16mm-882c2979e2.jpg"
     ]
   },
   {
@@ -5829,9 +5848,13 @@
     "Name" : "Shotover G1",
     "WebsiteURL" : "http://shotover.com/products/g1",
     "id" : "265",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/shotover-g1-7f7bc6f26d.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/shotover-g1-1dc30ed544.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/shotover-g1-aa88760e97.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/shotover-g1-17d00c8611.heic"
+    },
     "photoURLs" : [
-      "https://shotover.com/wp-content/uploads/2026/09/G1_High-Torque.png",
-      "https://shotover.com/wp-content/uploads/2026/09/G1_09.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/shotover-g1-aa88760e97.png",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/shotover-g1-7f7bc6f26d.jpg"
     ],
     "videoURLs" : [
       "https://vimeo.com/923388837?fl=pl&fe=cm"
@@ -6089,9 +6112,9 @@
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/merc-glc-63s-high-speed-camera-car/",
     "id" : "275",
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2020/10/Merc-Glc-and-Black-Tec-2.jpeg",
-      "https://www.bickers.co.uk/wp-content/uploads/2020/10/IMG_9727.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2020/10/Merc-Glc-and-Black-Tec-3.jpeg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mercedes-glc63s-high-speed-camera-car-9539d69746.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mercedes-glc63s-high-speed-camera-car-05f1a0787a.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mercedes-glc63s-high-speed-camera-car-f43bde1bfd.jpg"
     ]
   },
   {
@@ -6107,9 +6130,9 @@
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/motorcycle-or-bicycle-mini-low-loader-x2/",
     "id" : "276",
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/5d6455f9-b487-44fd-ac23-958adc3f145a.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/Motorcycle-Banking-Low-loader.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/IMG_8183-e1673359146450.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/motorcycle-or-bicycle-mini-low-loader-fi-2855871adb.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/motorcycle-or-bicycle-mini-low-loader-fi-b04d5f5bb5.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/motorcycle-or-bicycle-mini-low-loader-fi-64b3cbd8bf.jpg"
     ]
   },
   {
@@ -6124,10 +6147,13 @@
     "Name" : "Panther 4X4 Elite",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/panther-4x4-elite/",
     "id" : "277",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/panther-4x4-elite-f1637ce53c.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/panther-4x4-elite-42a79838e3.heic"
+    },
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/Panther-with-Black-Tec-Tower-e1673431713384.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/Panther-With-Saddle-Rig-4.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/IMG_0460-scaled-e1673433330605.jpeg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/panther-4x4-elite-f1637ce53c.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/panther-4x4-elite-ff8c97a699.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/panther-4x4-elite-20b5e940dd.jpg"
     ]
   },
   {
@@ -6143,8 +6169,8 @@
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/audi-rs4-high-speed/",
     "id" : "278",
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/WhatsApp-Image-2020-02-04-at-14.32.43-5-e1673436611215.jpeg",
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/WhatsApp-Image-2020-02-04-at-14.32.43.jpeg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/audi-rs4-high-speed-5565ce96ff.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/audi-rs4-high-speed-e9e4090fea.jpg"
     ]
   },
   {
@@ -6159,9 +6185,12 @@
     "Name" : "Air-Ride Low Loader No.1",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/low-loader-elite-no-1/",
     "id" : "279",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/air-ride-low-loader-no-1-50562d210f.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/air-ride-low-loader-no-1-d539099560.heic"
+    },
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2015/09/5c419358-3e5b-460e-be9e-d4ec2766f8a8-e1777978850102.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2015/09/8235fe8f-b45b-4c7c-872e-43176fb28b2b.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/air-ride-low-loader-no-1-50562d210f.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/air-ride-low-loader-no-1-7830175d87.jpg"
     ]
   },
   {
@@ -6176,10 +6205,13 @@
     "Name" : "Twizzy Elite Compact - ETV Air Suspension",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/renault-twizy-compact-electric/",
     "id" : "280",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/twizzy-elite-compact-etv-air-suspension-863966e5b3.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/twizzy-elite-compact-etv-air-suspension-b48b26f821.heic"
+    },
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2017/04/Twizzy-with-Black-Tec-Tower.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2017/04/04233482-74db-434b-973d-c31458bddbde.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2017/04/IMG_5742-scaled.jpeg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/twizzy-elite-compact-etv-air-suspension-863966e5b3.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/twizzy-elite-compact-etv-air-suspension-562319e5f2.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/twizzy-elite-compact-etv-air-suspension-da045552ae.jpg"
     ]
   },
   {
@@ -6194,8 +6226,11 @@
     "Name" : "Spec-Lift Heavy Duty Towing",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/spec-lift-lift-heavy-duty-towing/",
     "id" : "281",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/spec-lift-heavy-duty-towing-9ab5811b69.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/spec-lift-heavy-duty-towing-17d3139fdd.heic"
+    },
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2019/02/ae7155f3-f210-4d05-aa83-f91c91010808.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/spec-lift-heavy-duty-towing-9ab5811b69.jpg"
     ]
   },
   {
@@ -6210,10 +6245,13 @@
     "Name" : "Video Pursuit Elite - Playback GMC",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/video-pursuit-elite-playback-vehicle/",
     "id" : "282",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/video-pursuit-elite-playback-gmc-0ae7e023b0.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/video-pursuit-elite-playback-gmc-e4bcc37a64.heic"
+    },
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/8fee015c-6041-419a-8904-1b40429b814c.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2022/11/GMC-03.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/IMG_5141.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/video-pursuit-elite-playback-gmc-0ae7e023b0.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/video-pursuit-elite-playback-gmc-af6859427f.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/video-pursuit-elite-playback-gmc-f0b761e4ff.jpg"
     ]
   },
   {
@@ -6240,8 +6278,8 @@
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/u-crane-dynamic-glc63s/",
     "id" : "283",
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2019/06/f8342284-00d9-458d-a9e8-7a2d01f5773e.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2019/06/thumbnail_eb72eab7-d007-4a6a-8c6b-9892bb275436.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/u-crane-dynamic-stealth-glc63s-amg-8261a35ca6.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/u-crane-dynamic-stealth-glc63s-amg-c5939e5099.jpg"
     ]
   },
   {
@@ -6256,10 +6294,13 @@
     "Name" : "Video Pursuit Elite - Playback Sprinter",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/video-pursuit-elite-2-playback-vehicle/",
     "id" : "284",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/video-pursuit-elite-playback-sprinter-1a6cf2fd72.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/video-pursuit-elite-playback-sprinter-2e88e21f85.heic"
+    },
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2013/01/IMG_6643.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2013/01/IMG_7488.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2013/02/WhatsApp-Image-2026-10-12-at-08.44.59.jpeg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/video-pursuit-elite-playback-sprinter-1a6cf2fd72.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/video-pursuit-elite-playback-sprinter-67cafb51aa.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/video-pursuit-elite-playback-sprinter-5c638f3a37.jpg"
     ]
   },
   {
@@ -6275,8 +6316,8 @@
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/boot-driven-car-blind-driving-car/",
     "id" : "285",
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2019/03/PHOTO-2019-01-31-13-53-21.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2019/03/IMG_0336.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/boot-driven-car-blind-driving-car-244bd7b4fc.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/boot-driven-car-blind-driving-car-7c9e2dad2b.jpg"
     ]
   },
   {
@@ -6291,10 +6332,14 @@
     "Name" : "Pod Car / Top Driver Car",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/pod-car-top-driver-cars/",
     "id" : "286",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/pod-car-top-driver-car-69e6b3cecb.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/pod-car-top-driver-car-88418ebca6.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/pod-car-top-driver-car-e144a4fbf4.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/pod-car-top-driver-car-30b25c35b3.heic"
+    },
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2019/02/Pod-02.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2019/02/Pod-03.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2019/02/POD-Eastenders.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/pod-car-top-driver-car-e144a4fbf4.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/pod-car-top-driver-car-69e6b3cecb.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/pod-car-top-driver-car-5fe8fb1e36.jpg"
     ]
   },
   {
@@ -6310,9 +6355,9 @@
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/gmc-sierra-elite-tracking-vehicle/",
     "id" : "287",
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/Crop-2-GMC-Sierra.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/Mad-Max-On-New-GMC-1.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/c6a2c500-12aa-4a3e-83a2-4d5e0bf86dc3.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/gmc-sierra-elite-86fb87b1b6.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/gmc-sierra-elite-b19aace13f.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/gmc-sierra-elite-a5d8c96d85.jpg"
     ]
   },
   {
@@ -6328,9 +6373,9 @@
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/lightning-f150-high-speed-tracking-plate-vehicle/",
     "id" : "288",
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/edec2797-ea8a-49b8-834d-a84ea7ffe8b3-e1673435640594.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/9b5c8a56-19b4-4aac-bae7-7a2a6300a696-1-e1673436164624.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2022/11/Lightning-01-e1673352462635.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/f-150-lightning-elite-499f21eeaa.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/f-150-lightning-elite-e33135bace.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/f-150-lightning-elite-9b2e1c395e.jpg"
     ]
   },
   {
@@ -6345,8 +6390,11 @@
     "Name" : "Dominator Quad - ETV",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking-equipment/",
     "id" : "289",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/dominator-quad-etv-081c8b82d5.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/dominator-quad-etv-4b34c05117.heic"
+    },
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/Photo-08-08-2019-14-03-41-1.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/dominator-quad-etv-081c8b82d5.jpg"
     ]
   },
   {
@@ -6362,9 +6410,9 @@
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/dodge-ram-elite/",
     "id" : "290",
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/6e12a06a-a451-4b08-bf7d-fdd89d35840a.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2022/11/Dodge-03.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/a90292ec-2828-482e-9c21-24b8d9e1ada0.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/dodge-ram-elite-790cce8552.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/dodge-ram-elite-c756839b1c.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/dodge-ram-elite-b819cd5fcd.jpg"
     ]
   },
   {
@@ -6380,8 +6428,8 @@
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/enduromax-elite/",
     "id" : "291",
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/IMG_6386.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/8d2ba812-57a1-4ac5-92b2-f488df8d7cff.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/enduromax-elite-on-off-road-c9b3803294.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/enduromax-elite-on-off-road-6f0cfa3e63.jpg"
     ]
   },
   {
@@ -6396,10 +6444,13 @@
     "Name" : "Explorer Elite Long Wheel Base Tracking Vehicle",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/explorer-elite-compact-4x4/",
     "id" : "292",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/explorer-elite-long-wheel-base-tracking-784de65f46.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/explorer-elite-long-wheel-base-tracking-97cb6a8739.heic"
+    },
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/Amorak.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/Explorer-1-Elite-Package2-noy42iv0i02fntxclb41rrm2mmgiegybixj23q94yg.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/Explorer-and-GF-Crane-scaled.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/explorer-elite-long-wheel-base-tracking-784de65f46.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/explorer-elite-long-wheel-base-tracking-ef5227f07e.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/explorer-elite-long-wheel-base-tracking-2a94815e64.jpg"
     ]
   },
   {
@@ -6415,9 +6466,9 @@
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/petrol-trojan-elite/",
     "id" : "293",
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2023/09/f74f50ff-b17f-42ea-9c5a-fd4a64ea2a0f.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2015/09/56d74442-3ead-49b4-a8be-37bf1a531de1-e1760967080453.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2015/09/a20d07d3-70e4-43e2-a666-ac6cf563b1a7.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/petrol-trojan-elite-panther-0a9121f1cf.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/petrol-trojan-elite-panther-7883cf42eb.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/petrol-trojan-elite-panther-e56cc2b095.jpg"
     ]
   },
   {
@@ -6438,10 +6489,14 @@
     "Name" : "U-Crane Dynamic Extreme Can-Am Maverick - Bickers Action",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/u-crane-dynamic-can-am/",
     "id" : "294",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/u-crane-dynamic-extreme-can-am-maverick-4742c22c4a.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/u-crane-dynamic-extreme-can-am-maverick-293056931f.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/u-crane-dynamic-extreme-can-am-maverick-f48c1db044.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/u-crane-dynamic-extreme-can-am-maverick-3fa2c4f326.heic"
+    },
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2019/06/thumbnail_436000a5-ad43-4fbf-b6eb-326c3e146835-1.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2019/06/Can-am-russ-arm.jpeg",
-      "https://www.bickers.co.uk/wp-content/uploads/2019/06/IMG_3426-1.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/u-crane-dynamic-extreme-can-am-maverick-f48c1db044.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/u-crane-dynamic-extreme-can-am-maverick-4742c22c4a.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/u-crane-dynamic-extreme-can-am-maverick-ca0236d42f.jpg"
     ]
   },
   {
@@ -6457,8 +6512,8 @@
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/air-ride-low-loader-2-4/",
     "id" : "295",
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/58b9d877-c151-4e71-9fd2-46e6d2583f39.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/aa90e527-e353-445b-b995-ca71f992ec41.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/air-ride-combination-process-low-loader-6feccfe41d.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/air-ride-combination-process-low-loader-02245790e8.jpg"
     ]
   },
   {
@@ -6473,10 +6528,14 @@
     "Name" : "Air-Ride Low Loader No.2",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/air-ride-low-loader-tracking-trailer-no-2-now-2x-available/",
     "id" : "296",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/air-ride-low-loader-no-2-328a3b5f86.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/air-ride-low-loader-no-2-fc6f516626.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/air-ride-low-loader-no-2-ff4685967d.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/air-ride-low-loader-no-2-b1f68cfcce.heic"
+    },
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2017/03/PHOTO-2025-05-07-11-12-43.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2017/03/3feb25c2-5d55-4af1-b20e-e39ca1c12bfc.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2017/03/PHOTO-2025-06-17-12-07-21.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/air-ride-low-loader-no-2-ff4685967d.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/air-ride-low-loader-no-2-328a3b5f86.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/air-ride-low-loader-no-2-1c17bab504.jpg"
     ]
   },
   {
@@ -6547,9 +6606,9 @@
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/rubicon-quad-x3/",
     "id" : "298",
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/9cc20707-c426-4eae-b187-e812941d4ae8-e1673431344849.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/thumbnail_image0.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/IMG_1637-scaled-e1673428829245.jpeg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/rubicon-quad-535e53aef6.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/rubicon-quad-5a0b35ab3d.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/rubicon-quad-d16e133fa4.jpg"
     ]
   },
   {
@@ -6565,8 +6624,8 @@
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/motorcycle-banking-rig/",
     "id" : "299",
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/Motorcycle-Banking-Rig-1-Resized-noy42f3nqnxade2t79hjhsk892z1joje6ex46mepnc.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2025/07/Dr-Who-Banking-Rig-with-Dodge-2-scaled.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/motorcycle-banking-rig-d1b02010f9.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/motorcycle-banking-rig-713bdf2932.jpg"
     ]
   },
   {
@@ -6582,9 +6641,9 @@
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/tracking-dolly/",
     "id" : "300",
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/thumbnail_IMG_1425.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/IMG_9824-scaled.jpeg",
-      "https://www.bickers.co.uk/wp-content/uploads/2025/07/WhatsApp-Image-2025-06-03-at-15.19.37_7c328bd6.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/tracking-tow-dolly-car-towing-rig-7e95a36b7d.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/tracking-tow-dolly-car-towing-rig-74f7f16fb3.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/tracking-tow-dolly-car-towing-rig-71c7a84dea.jpg"
     ]
   },
   {
@@ -6599,10 +6658,13 @@
     "Name" : "E- Trike Elite",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/electric-assisted-tricycle/",
     "id" : "301",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/e-trike-elite-f1eb5e6a6e.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/e-trike-elite-97c1546337.heic"
+    },
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2023/07/836A3609-65C4-43AE-B7F3-6B8725EEAB6D-1.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2023/07/Electric-Assisted-Tricycle-14.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2023/07/IMG_5328-Large.jpeg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/e-trike-elite-f1eb5e6a6e.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/e-trike-elite-8d00b0786f.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/e-trike-elite-59422f0822.jpg"
     ]
   },
   {
@@ -6666,9 +6728,13 @@
     "Name" : "Can-Am Extreme Off Road Tracking Vehicle",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/can-am-of-road-tracking-vehicle/",
     "id" : "303",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/can-am-extreme-off-road-tracking-vehicle-593f758d71.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/can-am-extreme-off-road-tracking-vehicle-82e876b19f.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/can-am-extreme-off-road-tracking-vehicle-e258cefab2.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/can-am-extreme-off-road-tracking-vehicle-48fca52fde.heic"
+    },
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2021/04/thumbnail_IMG_9732.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2021/04/IMG_9731-scaled.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/can-am-extreme-off-road-tracking-vehicle-593f758d71.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/can-am-extreme-off-road-tracking-vehicle-e258cefab2.jpg"
     ]
   },
   {
@@ -6684,8 +6750,8 @@
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/globetrotter-hd-a-frame/",
     "id" : "304",
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/Globetrotter-A-Frame-of-Ambulance-2.jpeg",
-      "https://www.bickers.co.uk/wp-content/uploads/2022/11/Globetortter-01.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/globetrotter-heavy-duty-a-frame-afc0494722.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/globetrotter-heavy-duty-a-frame-0662098c9f.jpg"
     ]
   },
   {
@@ -6700,10 +6766,13 @@
     "Name" : "Trojan Elite Compact - ETV Air Suspension",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/trojan-elite-compact-electric/",
     "id" : "305",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/trojan-elite-compact-etv-air-suspension-86889a7eff.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/trojan-elite-compact-etv-air-suspension-618867d5cd.heic"
+    },
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2017/09/IMG_5168.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2017/09/Trojan-07.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2017/09/IMG_7293-scaled.jpeg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/trojan-elite-compact-etv-air-suspension-86889a7eff.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/trojan-elite-compact-etv-air-suspension-6758c86fbe.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/trojan-elite-compact-etv-air-suspension-6d51c67a8f.jpg"
     ]
   },
   {
@@ -6719,9 +6788,9 @@
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/the-silverado-elite-1/",
     "id" : "306",
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/ce2a03cb-ab7a-419d-99f7-c5a97da6da36.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/f257abd7-3732-490a-b28c-a1d37008e2fe-2.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/IMG_9380.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/silverado-elite-6-wheeler-7a303e8031.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/silverado-elite-6-wheeler-fe28584d74.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/silverado-elite-6-wheeler-59a8bfec1a.jpg"
     ]
   },
   {
@@ -6737,8 +6806,8 @@
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/2585/",
     "id" : "307",
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2019/10/Bickers-Atlas-E-Bike-3.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2019/10/IMG_3397-Large-e1760946772308.jpeg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/atlas-e-bike-motorcycle-69f554632d.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/atlas-e-bike-motorcycle-2378f05a6e.jpg"
     ]
   },
   {
@@ -6754,9 +6823,9 @@
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/bickers-twin-a-frame-rig/",
     "id" : "308",
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/c4f11c67-d613-408b-bbee-54482fc2a643-e1673364899576.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/c5913d75-9f53-42ef-ac17-b53f1194ca69.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/e85aae1c-4ed6-40e8-b778-c20d9c487173.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/tracking-a-frame-car-towing-rig-f54c53015a.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/tracking-a-frame-car-towing-rig-91510f35a2.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/tracking-a-frame-car-towing-rig-8f7d171fdb.jpg"
     ]
   },
   {
@@ -6771,10 +6840,13 @@
     "Name" : "Bickers 'Tiger' R6 High Speed",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/bickers-tiger-r6-high-speed/",
     "id" : "309",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/bickers-tiger-r6-high-speed-1f49193d5f.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/bickers-tiger-r6-high-speed-1dcf81d94c.heic"
+    },
     "photoURLs" : [
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/thumbnail_IMG_4848.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2012/03/Tiger-PLate-Shoot-Tracking-Vehicle-1.jpg",
-      "https://www.bickers.co.uk/wp-content/uploads/2018/09/Tiger-Plate-Car-1-.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/bickers-tiger-r6-high-speed-1f49193d5f.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/bickers-tiger-r6-high-speed-02902cd8a2.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/bickers-tiger-r6-high-speed-0049e1dcef.jpg"
     ]
   },
   {
@@ -6870,9 +6942,12 @@
     "WebsiteURL" : "https://www.arri.com/en/camera-systems/camera-stabilizer-systems/legacy/maxima",
     "Width" : "22in",
     "id" : "313",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/maxima-b854b0654e.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/maxima-a19f19cb26.heic"
+    },
     "photoURLs" : [
-      "https://www.arri.com/resource/image/34606/landscape_ratio16x9/705/398/f542032bb86f9d30b308550792abe6cf/7C39A798682F74E0FD1B5F06679C929B/k0-0013398.jpg",
-      "https://www.arri.com/resource/image/157280/landscape_ratio4x3/840/630/19419efe973a310577f65be71c7ea974/1370FD07C192984CFF758700E31548AB/features-maxima-best-overall-production-value.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/maxima-b854b0654e.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/maxima-702aa529d3.jpg"
     ]
   },
   {
@@ -6940,6 +7015,7 @@
     "Width (On Delta Track)" : "390mm",
     "id" : "315",
     "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/hover-dolly-338da1b17c.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/hover-dolly-a61b21bcaa.heic",
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/hover-dolly-6d68d38d77.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/hover-dolly-858c73f97c.heic",
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/hover-dolly-cc8055b41f.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/hover-dolly-28df97a52d.heic",
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/hover-dolly-f0cd9c5ce5.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/hover-dolly-059dcdcf03.heic"
@@ -6947,7 +7023,7 @@
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/hover-dolly-f0cd9c5ce5.jpg",
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/hover-dolly-6d68d38d77.png",
-      "https://www.arrirental.com/resource/image/204134/landscape_ratio16x9/450/253/5a397fb2c51c6fdbdc157ee700aa1e4a/A95ED5EA557B5E52183460F0506F7141/arri-rental-hover-dolly-website-72-2.png",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/hover-dolly-338da1b17c.png",
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/hover-dolly-cc8055b41f.png"
     ],
     "videoURLs" : [
@@ -7342,10 +7418,14 @@
     "WebsiteURL" : "https://www.supertechno.com/technodolly25",
     "Width" : "2ft 7in",
     "id" : "331",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/technodolly-25-54de5f2490.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/technodolly-25-33ea77c4ca.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/technodolly-25-ad3d19bc1f.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/technodolly-25-dee8114e30.heic"
+    },
     "photoURLs" : [
-      "https://www.supertechno.com/img/2037-1302091897.webp",
-      "https://www.supertechno.com/img/2035-1302074164.webp",
-      "https://www.supertechno.com/img/2043-1302166915.webp"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/technodolly-25-ad3d19bc1f.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/technodolly-25-54de5f2490.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/technodolly-25-ef50720f7e.jpg"
     ]
   },
   {
@@ -7375,10 +7455,15 @@
     "WebsiteURL" : "https://www.supertechno.com/technodolly15",
     "Width" : "2ft 7in",
     "id" : "332",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/technodolly-15-583351eb49.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/technodolly-15-484e0ef9cd.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/technodolly-15-7556186949.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/technodolly-15-2e3dc247f3.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/technodolly-15-be446574f1.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/technodolly-15-667866db69.heic"
+    },
     "photoURLs" : [
-      "https://www.supertechno.com/img/1572-1510596881.webp",
-      "https://www.supertechno.com/img/1571-1510582066.webp",
-      "https://www.supertechno.com/img/1568-1510532501.webp"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/technodolly-15-583351eb49.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/technodolly-15-7556186949.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/technodolly-15-be446574f1.jpg"
     ],
     "videoURLs" : [
       "https://youtu.be/hKfCuA2l8c8"
@@ -7404,9 +7489,13 @@
     ],
     "WebsiteURL" : "https://www.supertechno.com/supertechno-15",
     "id" : "333",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/supertechno15-2f2805892d.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/supertechno15-92c7454d4e.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/supertechno15-569f342307.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/supertechno15-20f62b2780.heic"
+    },
     "photoURLs" : [
-      "https://en-gb.panavision.com/images/default-source/product-images/panavision-grip-and-remote/remote-systems/osta15_supertechno-15/gr_remote-systems_telescopic-cranes_technocrane_supertechno-15_01-png.png",
-      "https://en-gb.panavision.com/images/default-source/product-images/panavision-grip-and-remote/remote-systems/osta15_supertechno-15/gr_remote-systems_telescopic-cranes_technocrane_supertechno-15_02-png.png"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/supertechno15-2f2805892d.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/supertechno15-569f342307.jpg"
     ]
   },
   {
@@ -7443,10 +7532,14 @@
     "WebsiteURL" : "https://www.supertechno.com/technocrane-10",
     "Width" : "2ft 4in",
     "id" : "334",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/technocrane10-103798d4fd.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/technocrane10-dc3e4c5d71.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/technocrane10-d49e20983d.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/technocrane10-2795916671.heic"
+    },
     "photoURLs" : [
-      "https://www.supertechno.com/img/2209-2012024664-c1.webp",
-      "https://www.supertechno.com/img/2208-2012008697-c1.webp",
-      "https://www.supertechno.com/img/2210-2012061088-c1.webp"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/technocrane10-103798d4fd.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/technocrane10-d49e20983d.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/technocrane10-216afea8eb.jpg"
     ],
     "videoURLs" : [
       "https://youtu.be/sO6r8MCF1gw"
@@ -7522,10 +7615,14 @@
     "WebsiteURL" : "https://www.supertechno.com/supertechno-75",
     "Width" : "7ft 4in",
     "id" : "336",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/supertechno75-ac81f2e8df.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/supertechno75-dcb2250023.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/supertechno75-d18c8b606a.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/supertechno75-a5038a5c20.heic"
+    },
     "photoURLs" : [
-      "https://www.supertechno.com/img/1540-1201318453.webp",
-      "https://www.supertechno.com/img/1538-1201295455.webp",
-      "https://www.supertechno.com/img/1467-1506564653.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/supertechno75-ac81f2e8df.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/supertechno75-d18c8b606a.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/supertechno75-8e39bf1356.jpg"
     ],
     "videoURLs" : [
       "https://youtu.be/6jwmj9v1p9s"
@@ -7551,10 +7648,15 @@
     ],
     "WebsiteURL" : "https://www.supertechno.com/technocrane-22",
     "id" : "337",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/technocrane22-7c64480236.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/technocrane22-365171a12e.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/technocrane22-bb8ad3c204.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/technocrane22-2cdb5ba59d.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/technocrane22-d9eb55b42b.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/technocrane22-d7c6414b50.heic"
+    },
     "photoURLs" : [
-      "https://www.supertechno.com/img/1588-1002037181.webp",
-      "https://www.supertechno.com/img/2221-2012154590-c1.webp",
-      "https://www.supertechno.com/img/1584-1002591870.webp"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/technocrane22-7c64480236.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/technocrane22-bb8ad3c204.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/technocrane22-d9eb55b42b.jpg"
     ],
     "videoURLs" : [
       "https://youtu.be/3lM7QW4kTlY"
@@ -9212,7 +9314,7 @@
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/vw-amarok-4x4/",
     "id" : "399",
     "photoURLs" : [
-      "https://action99.co.uk/wp-content/uploads/2021/02/99-action-cars-amarok-tracking.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/vw-amarok-4x4-872de2432f.jpg"
     ]
   },
   {
@@ -9228,7 +9330,7 @@
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/silverado/",
     "id" : "400",
     "photoURLs" : [
-      "https://action99.co.uk/wp-content/uploads/2019/06/silverado-camera-tracking-vehicles-action-99-cars.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/silverado-8202966fd6.jpg"
     ]
   },
   {
@@ -9244,7 +9346,7 @@
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/vw-amarok-with-150mm-column/",
     "id" : "401",
     "photoURLs" : [
-      "https://action99.co.uk/wp-content/uploads/2021/02/99-action-cars-amarok-ultra-arm-with-column.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/vw-amarok-with-150mm-column-d9e091312a.jpg"
     ]
   },
   {
@@ -9260,7 +9362,7 @@
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/polaris-electric-elite/",
     "id" : "402",
     "photoURLs" : [
-      "https://action99.co.uk/wp-content/uploads/2019/06/polaris-electric-elite-action-99-cars-camera-tracking-vehicle.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/polaris-ev-elite-4x4-712561a87a.jpg"
     ]
   },
   {
@@ -9275,8 +9377,11 @@
     "Name" : "Rhino 4x4",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/rhino/",
     "id" : "403",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/rhino-4x4-0f70cfd82d.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/rhino-4x4-e67102c9de.heic"
+    },
     "photoURLs" : [
-      "https://action99.co.uk/wp-content/uploads/2019/06/rhino-camera-tracking-vehicles-action-99-cars.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/rhino-4x4-0f70cfd82d.jpg"
     ]
   },
   {
@@ -9295,7 +9400,7 @@
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/polaris-rzr-ultra-arm/",
     "id" : "404",
     "photoURLs" : [
-      "https://action99.co.uk/wp-content/uploads/2019/12/polaris-rzr-ultra-arm-action-99-cars-movie-cars.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/polaris-rzr-ultra-arm-aea19f255c.jpg"
     ]
   },
   {
@@ -9310,8 +9415,11 @@
     "Name" : "Electric Quad 4x4",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/electric-quad-4x4/",
     "id" : "405",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/electric-quad-4x4-d927d3d3c9.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/electric-quad-4x4-4efb710ad5.heic"
+    },
     "photoURLs" : [
-      "https://action99.co.uk/wp-content/uploads/2019/06/electric-quad-movie-camera-vehicle-action-99-cars.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/electric-quad-4x4-d927d3d3c9.jpg"
     ]
   },
   {
@@ -9330,7 +9438,7 @@
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/polaris-electric-elite-ultra-arm/",
     "id" : "406",
     "photoURLs" : [
-      "https://action99.co.uk/wp-content/uploads/2019/11/polaris-electric-elite-ultra-arm-camera-tracking-vehicle-action-99-cars-2.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/polaris-electric-elite-ultra-arm-f70eed6fde.jpg"
     ]
   },
   {
@@ -9349,7 +9457,7 @@
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/amarok/",
     "id" : "407",
     "photoURLs" : [
-      "https://action99.co.uk/wp-content/uploads/2021/02/99-action-cars-amarok-ultra-arm.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/vw-amarok-ultraarm-83f0972450.jpg"
     ]
   },
   {
@@ -9365,7 +9473,7 @@
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/lariat/",
     "id" : "408",
     "photoURLs" : [
-      "https://action99.co.uk/wp-content/uploads/2019/06/lariat-camera-tracking-vehicles-action-99-cars.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/lariat-f674bb2650.jpg"
     ]
   },
   {
@@ -9380,8 +9488,11 @@
     "Name" : "Quad 4x4",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/quad-4x4/",
     "id" : "409",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/quad-4x4-990c51b3ff.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/quad-4x4-3fa047f001.heic"
+    },
     "photoURLs" : [
-      "https://action99.co.uk/wp-content/uploads/2019/06/quad_sp-camera-tracking-vehicles-action-99-cars.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/quad-4x4-990c51b3ff.jpg"
     ]
   },
   {
@@ -9397,7 +9508,7 @@
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/golf-gti-150mm-column-high-speed-tracking/",
     "id" : "410",
     "photoURLs" : [
-      "https://action99.co.uk/wp-content/uploads/2019/11/high-speed-tracking-vehicle-golf-gti-action-99-cars.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/golf-gti-with-150mm-column-a94bee0f1e.jpg"
     ]
   },
   {
@@ -9413,7 +9524,7 @@
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/low-loader-1/",
     "id" : "411",
     "photoURLs" : [
-      "https://action99.co.uk/wp-content/uploads/2019/06/lowloader-camera-tracking-vehicles-action-99-cars.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/low-loader-0bcd318510.jpg"
     ]
   },
   {
@@ -9428,8 +9539,11 @@
     "Name" : "Polaris EV 4x4",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/polaris/",
     "id" : "412",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/polaris-ev-4x4-be75f2b392.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/polaris-ev-4x4-8cd4f9b6d4.heic"
+    },
     "photoURLs" : [
-      "https://action99.co.uk/wp-content/uploads/2019/06/polaris_sp_flat_lowres.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/polaris-ev-4x4-be75f2b392.jpg"
     ]
   },
   {
@@ -9448,7 +9562,7 @@
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/porsche/",
     "id" : "413",
     "photoURLs" : [
-      "https://action99.co.uk/wp-content/uploads/2019/06/ultra-arm-action-99-cars.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/porsche-ultra-arm-6c720a3843.jpg"
     ]
   },
   {
@@ -9464,7 +9578,7 @@
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/polaris-rzr-4x4/",
     "id" : "414",
     "photoURLs" : [
-      "https://action99.co.uk/wp-content/uploads/2019/12/polaris-rzr-with-150mm-column-action-99-cars-camera-tracking-vehicles.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/polaris-rzr-4x4-b9df6aa354.jpg"
     ]
   },
   {
@@ -9483,7 +9597,7 @@
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/vw-golf-gti/",
     "id" : "415",
     "photoURLs" : [
-      "https://action99.co.uk/wp-content/uploads/2019/06/golf-gti-ultra-arm-action-99-cars-movie-pursuit-vehicle.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/vw-golf-gti-ultra-arm-24bd8db3b2.jpg"
     ]
   },
   {
@@ -10336,10 +10450,15 @@
     "Manufacturers" : "PRO Tapes",
     "Name" : "2” PRO Gaff Cloth Tape (PVC Free)",
     "id" : "443",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/2-pro-gaff-cloth-tape-pvc-free-63db85054a.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/2-pro-gaff-cloth-tape-pvc-free-0d00f4fcc6.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/2-pro-gaff-cloth-tape-pvc-free-7224bac216.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/2-pro-gaff-cloth-tape-pvc-free-edd756f34a.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/2-pro-gaff-cloth-tape-pvc-free-ba732d472e.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/2-pro-gaff-cloth-tape-pvc-free-7cdf4703d2.heic"
+    },
     "photoURLs" : [
-      "https://www.markertek.com/productImage/alternate-1/hi-res/BGT-60.JPG",
-      "https://www.markertek.com/productImage/alternate-2/hi-res/BGT-60.JPG",
-      "https://www.markertek.com/productImage/alternate-3/hi-res/BGT-60.JPG"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/2-pro-gaff-cloth-tape-pvc-free-ba732d472e.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/2-pro-gaff-cloth-tape-pvc-free-7224bac216.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/2-pro-gaff-cloth-tape-pvc-free-63db85054a.jpg"
     ]
   },
   {
@@ -10350,10 +10469,15 @@
     "Manufacturers" : "PRO Tapes",
     "Name" : "1” PRO Gaff Cloth Tape (PVC Free)",
     "id" : "444",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/1-pro-gaff-cloth-tape-pvc-free-1091eef050.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/1-pro-gaff-cloth-tape-pvc-free-800e1b9bc4.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/1-pro-gaff-cloth-tape-pvc-free-60db2e5380.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/1-pro-gaff-cloth-tape-pvc-free-b611280d38.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/1-pro-gaff-cloth-tape-pvc-free-67d4c1b226.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/1-pro-gaff-cloth-tape-pvc-free-76dbe17a5a.heic"
+    },
     "photoURLs" : [
-      "https://www.markertek.com/productImage/alternate-1/hi-res/BGT1-60.JPG",
-      "https://www.markertek.com/productImage/alternate-2/hi-res/BGT1-60.JPG",
-      "https://www.markertek.com/productImage/alternate-3/hi-res/BGT1-60.JPG"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/1-pro-gaff-cloth-tape-pvc-free-60db2e5380.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/1-pro-gaff-cloth-tape-pvc-free-1091eef050.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/1-pro-gaff-cloth-tape-pvc-free-67d4c1b226.jpg"
     ]
   },
   {
@@ -10438,10 +10562,15 @@
     "Name" : "Heavy Duty Metal Spring Clamps",
     "WebsiteURL" : "https://www.roughneck-tools.com/products/heavy-duty-metal-spring-clamps",
     "id" : "449",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/heavy-duty-metal-spring-clamps-1b7133f591.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/heavy-duty-metal-spring-clamps-842e6f1199.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/heavy-duty-metal-spring-clamps-2ee8f0020e.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/heavy-duty-metal-spring-clamps-1bb2e25948.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/heavy-duty-metal-spring-clamps-a66b6e6382.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/heavy-duty-metal-spring-clamps-5e6e09cafc.heic"
+    },
     "photoURLs" : [
-      "https://static.wixstatic.com/media/6672c3_2ff738a139bb4dc8acf37222ad56c358~mv2.jpg",
-      "https://static.wixstatic.com/media/6672c3_6a7ba33317d14352adf68fc043281b11~mv2.jpg",
-      "https://static.wixstatic.com/media/6672c3_74c208ab2c5644988c4b5cc31c9ad1af~mv2.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/heavy-duty-metal-spring-clamps-a66b6e6382.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/heavy-duty-metal-spring-clamps-2ee8f0020e.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/heavy-duty-metal-spring-clamps-1b7133f591.jpg"
     ]
   },
   {
@@ -10581,8 +10710,11 @@
     "Name" : "1” Gorilla Tape",
     "WebsiteURL" : "https://uk.gorillaglue.com/gorilla-tape-black/",
     "id" : "459",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/1-gorilla-tape-4bbb9df606.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/1-gorilla-tape-92aa1d5650.heic"
+    },
     "photoURLs" : [
-      "https://cdn.prod.website-files.com/6a1024568ea3826f43cf0fc9/6a6398194960aede89db36e9_Product%20Picture%20Gorilla%20Handy%20Roll.avif"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/1-gorilla-tape-4bbb9df606.png"
     ]
   },
   {
@@ -10627,9 +10759,13 @@
     "Name" : "Chalk Holder",
     "WebsiteURL" : "https://eshop.koh-i-noor.eu/_c628126082161245/_c592069831691547/_c592069831692854/metal-chalk-holder-9-0-5343-black_p26659",
     "id" : "462",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/chalk-holder-381bfdf1cf.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/chalk-holder-4a11128a60.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/chalk-holder-de3ba80824.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/chalk-holder-a6e993c0ce.heic"
+    },
     "photoURLs" : [
-      "https://kohinoor.blob.core.windows.net/cms/ContentItems/2563_tuzka-mech-padaci-9-0-s-potiskem/images/WESPMD/53430n1p05kk.jpg",
-      "https://www.theonlinepencompany.com/cdn-cgi/imagedelivery/RFbwRvwKzoZDit1EJwFrSA/c2f91746-d912-4ddd-de50-1aecd0c75800/zoom"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/chalk-holder-de3ba80824.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/chalk-holder-381bfdf1cf.jpg"
     ]
   },
   {
@@ -11135,9 +11271,13 @@
     ],
     "Name" : "Small Steadybag",
     "id" : "485",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/small-steadybag-77e2a3bd55.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/small-steadybag-61b85607e7.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/small-steadybag-e539a03358.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/small-steadybag-c7ff240f3b.heic"
+    },
     "photoURLs" : [
-      "https://cdn.shopify.com/s/files/1/0790/4611/5627/files/PSC-SBAGII-SM-BLK-VISU_2-Z.jpg",
-      "https://cdn.shopify.com/s/files/1/0790/4611/5627/files/PSC-SBAGII-SM-BLK-VISU_1-Z.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/small-steadybag-e539a03358.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/small-steadybag-77e2a3bd55.jpg"
     ]
   },
   {
@@ -11513,10 +11653,15 @@
     ],
     "WebsiteURL" : "https://www.supertechno.com/supertechno-30",
     "id" : "505",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/supertechno30-4d63d49e16.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/supertechno30-a8daeeabb1.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/supertechno30-db18cf2dce.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/supertechno30-aafb9dcb68.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/supertechno30-e2614ccd50.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/supertechno30-2429daa17d.heic"
+    },
     "photoURLs" : [
-      "https://www.supertechno.com/img/1551-1406483409.webp",
-      "https://www.supertechno.com/img/1550-1406466913.webp",
-      "https://www.supertechno.com/img/1552-1406515615.webp"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/supertechno30-db18cf2dce.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/supertechno30-e2614ccd50.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/supertechno30-4d63d49e16.jpg"
     ]
   },
   {
@@ -11599,9 +11744,12 @@
     ],
     "WebsiteURL" : "https://www.arrirental.com/en/grip/dollies/hover-dolly",
     "id" : "511",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/delta-track-a0e677775d.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/delta-track-5017331c62.heic"
+    },
     "photoURLs" : [
-      "https://www.arrirental.com/resource/image/205998/landscape_ratio16x9/1160/653/34d9f4d62362f0050d21bf4412ecfdea/F6279F3223B77995AC0933E74BAA630E/hover-dolly-thumbnail-not-retouched.jpg",
-      "https://www.arrirental.com/resource/image/204130/landscape_ratio16x9/1280/720/feb2105c96c90e238e41242a7cc35e49/7D2A035BCD5C15A9E0B5282C1D30305A/hover-dolly-stage-image.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/delta-track-a0e677775d.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/delta-track-54e717e661.jpg"
     ]
   },
   {
@@ -12452,10 +12600,15 @@
     "Name" : "FATMAX XTREME 90cm Box Beam Level",
     "WebsiteURL" : "https://www.stanleytools.co.uk/product/fmht43674-1/fatmax-xtreme-90cm-box-beam-level?tid=576261",
     "id" : "F376F621-F362-4D35-8194-30735CB0C74F",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/fatmax-xtreme-90cm-box-beam-level-562e96a9bd.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/fatmax-xtreme-90cm-box-beam-level-7319c2eae6.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/fatmax-xtreme-90cm-box-beam-level-716b89150b.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/fatmax-xtreme-90cm-box-beam-level-5d1e15d6a8.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/fatmax-xtreme-90cm-box-beam-level-ab63dd33a6.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/fatmax-xtreme-90cm-box-beam-level-3712ecac41.heic"
+    },
     "photoURLs" : [
-      "https://assets.stanleytools.co.uk/EMEA/PRODUCT/IMAGES/HIRES/WHITEBG/FMHT43674-1_2_1680.webp",
-      "https://assets.stanleytools.co.uk/EMEA/PRODUCT/IMAGES/HIRES/WHITEBG/FMHT43674-1_3_1680.webp",
-      "https://assets.stanleytools.co.uk/EMEA/PRODUCT/IMAGES/HIRES/WHITEBG/FMHT43674-1_1_1680.webp"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/fatmax-xtreme-90cm-box-beam-level-562e96a9bd.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/fatmax-xtreme-90cm-box-beam-level-ab63dd33a6.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/fatmax-xtreme-90cm-box-beam-level-716b89150b.jpg"
     ]
   },
   {
@@ -12502,8 +12655,11 @@
     "Name" : "Track Barrow",
     "WebsiteURL" : "https://appliedtruck.co.uk/film-tv-industry/",
     "id" : "6F69C096-8D04-492F-82F4-9726CFBBD817",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/track-barrow-486d13b2fb.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/track-barrow-c77a33d0a8.heic"
+    },
     "photoURLs" : [
-      "https://appliedtruck.co.uk/wp-content/uploads/2025/12/web-Photo-10-04-2025-10-45-55-co-flat.png"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/track-barrow-486d13b2fb.png"
     ]
   },
   {
@@ -13114,9 +13270,13 @@
     "pdfURLs" : [
       "https://www.pstechnik.de/tpl/download/Brochure_Skater_products_0903_web.pdf"
     ],
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/p-s-technik-skater-dolly-344fa63b67.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/p-s-technik-skater-dolly-dde2cb8a25.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/p-s-technik-skater-dolly-432a73f533.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/p-s-technik-skater-dolly-d8a75a1adf.heic"
+    },
     "photoURLs" : [
-      "https://SunbeltRentalsUK-Media.azureedge.net/media/ProductMedia/132125/ddd4373c482c4c818a5a43fb5fe20b78.jpg",
-      "https://www.ljud-bildmedia.se/prod/1004667.00/1004667.00_01.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/p-s-technik-skater-dolly-432a73f533.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/p-s-technik-skater-dolly-344fa63b67.jpg"
     ]
   },
   {
@@ -15417,7 +15577,7 @@
     "WebsiteURL" : "https://bondhus.co.uk/products/bondhus-gorilla-grip-hex-fold-up-metric-key-set-3-10mm-hex-hf6m?pr_prod_strat=e5_desc&pr_rec_id=f8ac6a722&pr_rec_pid=8945867292998&pr_ref_pid=8945857397062&pr_seq=uniform",
     "id" : "AA7BF08A-B4CF-4698-8B27-5E1B3C29AF07",
     "photoURLs" : [
-      "https://bondhus.co.uk/cdn/shop/files/12595-10_1200x1200.jpg?v=1761664326"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/gorilla-grip-fold-up-metric-allen-keys-3-d7e39f43d8.jpg"
     ]
   },
   {
@@ -15428,8 +15588,11 @@
     "Name" : "Gorilla Grip Fold-up Imperial Allen Keys (3/16-3/8)",
     "WebsiteURL" : "https://bondhus.co.uk/products/bondhus-gorilla-grip-hex-fold-up-imperial-key-set-3-16-3-8-hex-hf5",
     "id" : "06E6AC6B-7F7F-44EF-A7C6-98097F36F917",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/gorilla-grip-fold-up-imperial-allen-keys-8c8a1862de.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/gorilla-grip-fold-up-imperial-allen-keys-ad40ddcad8.heic"
+    },
     "photoURLs" : [
-      "https://cdn11.bigcommerce.com/s-4s9liwcv/images/stencil/original/products/85774/350995/bondhus_12585__53103.1535389207.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/gorilla-grip-fold-up-imperial-allen-keys-8c8a1862de.jpg"
     ]
   },
   {
