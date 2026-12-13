@@ -5,7 +5,7 @@
   "counts" : {
     "added" : 0,
     "removed" : 0,
-    "updated" : 87
+    "updated" : 81
   },
   "date" : "2026-12-13",
   "notes" : [
@@ -14,19 +14,19 @@
   "removed" : [
 
   ],
-  "summary" : "Updated Lightweight Rickshaw; Updated Jackal Rickshaw; Updated Mantis Rickshaw; Updated Moy-to-Boss; Updated Twin Tube Paddle Mount; Updated The Scarab XL; Updated The Scarab; Updated Split Clamps (16mm); and 79 more",
+  "summary" : "Updated Lightweight Rickshaw; Updated Jackal Rickshaw; Updated Mantis Rickshaw; Updated The Scarab XL; Updated The Scarab; Updated Split Clamps (16mm); Updated Split Clamps (19mm); Updated Split Clamps (25mm); and 73 more",
   "updated" : [
     "Lightweight Rickshaw",
     "Jackal Rickshaw",
     "Mantis Rickshaw",
-    "Moy-to-Boss",
-    "Twin Tube Paddle Mount",
     "The Scarab XL",
     "The Scarab",
     "Split Clamps (16mm)",
     "Split Clamps (19mm)",
     "Split Clamps (25mm)",
-    "… +77 more"
+    "Split Clamps (48mm)",
+    "Shotover G1",
+    "… +71 more"
   ],
-  "version" : "v2.0.5"
+  "version" : "v2.0.6"
 }
