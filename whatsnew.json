@@ -5,25 +5,28 @@
   "counts" : {
     "added" : 0,
     "removed" : 0,
-    "updated" : 8
+    "updated" : 87
   },
-  "date" : "2026-12-12",
+  "date" : "2026-12-13",
   "notes" : [
 
   ],
   "removed" : [
 
   ],
-  "summary" : "Updated Arrihead 2; Updated MX5 Array Vehicle; Updated Feral Rotator Rig; Updated Levelling Base; Updated Cheese Plate for ModulusX/ ModTtruss; Updated Suction Cup Set; Updated Titan; Updated Louma 2",
+  "summary" : "Updated Lightweight Rickshaw; Updated Jackal Rickshaw; Updated Mantis Rickshaw; Updated Moy-to-Boss; Updated Twin Tube Paddle Mount; Updated The Scarab XL; Updated The Scarab; Updated Split Clamps (16mm); and 79 more",
   "updated" : [
-    "Arrihead 2",
-    "MX5 Array Vehicle",
-    "Feral Rotator Rig",
-    "Levelling Base",
-    "Cheese Plate for ModulusX/ ModTtruss",
-    "Suction Cup Set",
-    "Titan",
-    "Louma 2"
+    "Lightweight Rickshaw",
+    "Jackal Rickshaw",
+    "Mantis Rickshaw",
+    "Moy-to-Boss",
+    "Twin Tube Paddle Mount",
+    "The Scarab XL",
+    "The Scarab",
+    "Split Clamps (16mm)",
+    "Split Clamps (19mm)",
+    "Split Clamps (25mm)",
+    "… +77 more"
   ],
-  "version" : "v2.0.4"
+  "version" : "v2.0.5"
 }
