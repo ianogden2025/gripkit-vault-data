@@ -1,21 +1,21 @@
 {
-  "commit" : "259db16d39a970e9af50fcebf98f413613460d6a",
+  "commit" : "64c86da57352a536b405bd89773d8d4561272ef6",
   "currentTag" : "v2.0.0",
-  "dataVersion" : "v2.0.7",
+  "dataVersion" : "v2.0.8",
   "files" : [
     {
       "name" : "items",
       "path" : "data/items.json",
       "schemaVersion" : 1,
-      "sha256" : "46bc5320759c17b4d7f87d4cc14cd2ddb2082e2ade38a379cf0b13237cb36775",
-      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@259db16d39a970e9af50fcebf98f413613460d6a/data/items.json"
+      "sha256" : "865a5a73dae15994613b7f76b4929d404a8d6fc8382df2d5232e9507596534b7",
+      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@64c86da57352a536b405bd89773d8d4561272ef6/data/items.json"
     },
     {
       "name" : "rentalcompanies",
       "path" : "data/rentalcompanies.json",
       "schemaVersion" : 1,
-      "sha256" : "340f5bc9cab0a22f79d2e38794c18f8a015f474ca0ae9133cd166342b3362d28",
-      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@259db16d39a970e9af50fcebf98f413613460d6a/data/rentalcompanies.json"
+      "sha256" : "b4c7513762e0f9100ba90dc51b1a6ab0672a73268539d588b558fe286dfd4428",
+      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@64c86da57352a536b405bd89773d8d4561272ef6/data/rentalcompanies.json"
     },
     {
       "name" : "guide",
@@ -25,8 +25,8 @@
       "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@259db16d39a970e9af50fcebf98f413613460d6a/data/guide.json"
     }
   ],
-  "lastUpdated" : "2026-12-13T14:00:35Z",
+  "lastUpdated" : "2026-12-13T14:12:54Z",
   "manifestVersion" : 1,
-  "whatsNewSHA256" : "0761626d1545e4b45558621dd057d7706cdf1fd65d0132c1e64a7c387bfb571d",
-  "whatsNewURL" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@259db16d39a970e9af50fcebf98f413613460d6a/whatsnew.json"
+  "whatsNewSHA256" : "d9411f415d6f3c97d52fe6cb30da68de6a276e3501ed995c9c0194fb4a939e0e",
+  "whatsNewURL" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@64c86da57352a536b405bd89773d8d4561272ef6/whatsnew.json"
 }
