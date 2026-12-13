@@ -11762,9 +11762,15 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Rob Herring Motorbike is a specialized vehicle used in the TV and film industry, requiring a precision driver for stunts or action scenes. Its design enables dynamic filming and enhances the visual impact of motorcycle sequences.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T17:24:02.730Z",
     "Name" : "Rob Herring Motorbike",
-    "id" : "512"
+    "Other Requirements" : [
+      "Stabilised Head"
+    ],
+    "id" : "512",
+    "photoURLs" : [
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/rob-herring-motorbike-c82825e03d.jpg"
+    ]
   },
   {
     "Category" : "Remote Heads",
