@@ -5,28 +5,20 @@
   "counts" : {
     "added" : 0,
     "removed" : 0,
-    "updated" : 17
+    "updated" : 1
   },
   "date" : "2026-12-13",
   "notes" : [
-
+    "Updated company: Cineworks",
+    "Removed company: Hawk",
+    "Removed company: FOMO"
   ],
   "removed" : [
 
   ],
-  "summary" : "Updated Really Useful 48 litre Box (Clear); Updated Imperial Ball-end “L” Allen Keys; Updated Metric Ball-end “L” Allen Keys; Updated DollyMate Archetype; Updated DollyMate ToolBox; Updated DollyMate MiniMate; Updated Stanley FatMax 26ft Tape Measure; Updated Euro container; and 11 more",
+  "summary" : "Updated Giraffe Classic; Updated Cineworks; Removed Hawk; Removed FOMO",
   "updated" : [
-    "Really Useful 48 litre Box (Clear)",
-    "Imperial Ball-end “L” Allen Keys",
-    "Metric Ball-end “L” Allen Keys",
-    "DollyMate Archetype",
-    "DollyMate ToolBox",
-    "DollyMate MiniMate",
-    "Stanley FatMax 26ft Tape Measure",
-    "Euro container",
-    "Work Gloves",
-    "FATMAX XTREME 90cm Box Beam Level",
-    "… +7 more"
+    "Giraffe Classic"
   ],
-  "version" : "v2.0.7"
+  "version" : "v2.0.8"
 }
