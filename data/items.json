@@ -4622,7 +4622,7 @@
     "Fulcrum to Long End" : "31ft 6in",
     "Fulcrum to Rear" : "7ft",
     "Height" : "7ft 6in",
-    "Last edited time" : "2025-10-10T09:53:09.894Z",
+    "Last edited time" : "2026-12-13T14:12:22.092Z",
     "Manufacturers" : "Filmair",
     "Max. Lens Height (Underslung)" : "31ft",
     "Max. Weight" : "600kg",
@@ -4639,11 +4639,14 @@
     "Width" : "4ft 8in",
     "id" : "214",
     "photoCutouts" : {
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/giraffe-classic-e42616c309.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/giraffe-classic-e3a0603139.heic"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/giraffe-classic-61bb220eed.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/giraffe-classic-bf6dfcf69a.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/giraffe-classic-e42616c309.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/giraffe-classic-e3a0603139.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/giraffe-classic-f176b4db17.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/giraffe-classic-549c722107.heic"
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/giraffe-classic-e42616c309.jpg",
-      "https://whites.com/sites/default/files/styles/gallery_full_view_960/public/product_files/RHCRA0136_00.jpg?itok=PwZGudZr"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/giraffe-classic-f176b4db17.png",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/giraffe-classic-61bb220eed.jpg"
     ]
   },
   {
