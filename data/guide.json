@@ -207,19 +207,6 @@
         },
         {
           "keyFigures" : [
-            "Length",
-            "Width",
-            "Height",
-            "Weight",
-            "Payload"
-          ],
-          "name" : "Tools & Storage",
-          "pro" : false,
-          "shownName" : "Tools",
-          "symbol" : "wrench.and.screwdriver.fill"
-        },
-        {
-          "keyFigures" : [
             "Payload",
             "Weight",
             "Width",
@@ -239,6 +226,11 @@
           "name" : "Geared Head",
           "pro" : false,
           "symbol" : "kit.gearedhead"
+        },
+        {
+          "name" : "Tools",
+          "pro" : false,
+          "symbol" : "kit.toolkit"
         },
         {
           "name" : "Other",
