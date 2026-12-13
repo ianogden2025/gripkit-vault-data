@@ -5,7 +5,7 @@
   "counts" : {
     "added" : 0,
     "removed" : 0,
-    "updated" : 81
+    "updated" : 17
   },
   "date" : "2026-12-13",
   "notes" : [
@@ -14,19 +14,19 @@
   "removed" : [
 
   ],
-  "summary" : "Updated Lightweight Rickshaw; Updated Jackal Rickshaw; Updated Mantis Rickshaw; Updated The Scarab XL; Updated The Scarab; Updated Split Clamps (16mm); Updated Split Clamps (19mm); Updated Split Clamps (25mm); and 73 more",
+  "summary" : "Updated Really Useful 48 litre Box (Clear); Updated Imperial Ball-end “L” Allen Keys; Updated Metric Ball-end “L” Allen Keys; Updated DollyMate Archetype; Updated DollyMate ToolBox; Updated DollyMate MiniMate; Updated Stanley FatMax 26ft Tape Measure; Updated Euro container; and 11 more",
   "updated" : [
-    "Lightweight Rickshaw",
-    "Jackal Rickshaw",
-    "Mantis Rickshaw",
-    "The Scarab XL",
-    "The Scarab",
-    "Split Clamps (16mm)",
-    "Split Clamps (19mm)",
-    "Split Clamps (25mm)",
-    "Split Clamps (48mm)",
-    "Shotover G1",
-    "… +71 more"
+    "Really Useful 48 litre Box (Clear)",
+    "Imperial Ball-end “L” Allen Keys",
+    "Metric Ball-end “L” Allen Keys",
+    "DollyMate Archetype",
+    "DollyMate ToolBox",
+    "DollyMate MiniMate",
+    "Stanley FatMax 26ft Tape Measure",
+    "Euro container",
+    "Work Gloves",
+    "FATMAX XTREME 90cm Box Beam Level",
+    "… +7 more"
   ],
-  "version" : "v2.0.6"
+  "version" : "v2.0.7"
 }
