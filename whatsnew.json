@@ -9,16 +9,14 @@
   },
   "date" : "2026-12-13",
   "notes" : [
-    "Updated company: Cineworks",
-    "Removed company: Hawk",
-    "Removed company: FOMO"
+
   ],
   "removed" : [
 
   ],
-  "summary" : "Updated Giraffe Classic; Updated Cineworks; Removed Hawk; Removed FOMO",
+  "summary" : "Updated Rob Herring Motorbike",
   "updated" : [
-    "Giraffe Classic"
+    "Rob Herring Motorbike"
   ],
-  "version" : "v2.0.8"
+  "version" : "v2.0.9"
 }
