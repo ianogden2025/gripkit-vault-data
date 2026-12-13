@@ -1754,13 +1754,13 @@
       "Dolly Grip (lvl 2)"
     ],
     "DescriptionText" : "The Lightweight Rickshaw boasts a 50% weight reduction over the Mantis, making it ideal for fast running and tracking shots. This model also has a built-in adjustable width axle, and is wide set for additional stability when taking corners at speed. The Lightweight is also expertly hand engineered for maximum quality a more premium feel.\n\nHas the option to be upgraded to a package with Balloon Wheels upon request.",
-    "Last edited time" : "2025-09-27T17:05:17.597Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Optical Support",
     "Name" : "Lightweight Rickshaw",
-    "WebsiteURL" : "https://opticalsupport.com/product/lightweight_rickshaw/",
+    "WebsiteURL" : "https://www.opticalsupport.com/rental-rickshaws",
     "id" : "74",
     "photoURLs" : [
-      "https://opticalsupport.com/wp-content/uploads/2022/04/Lightweight-Rickshaw-Thumbnail.jpg"
+      "https://static.wixstatic.com/media/263412_34036c1c571f443da87337d342883a2e~mv2.jpg"
     ]
   },
   {
@@ -1770,14 +1770,15 @@
       "Dolly Grip (lvl 2)"
     ],
     "DescriptionText" : "The Jackal Rickshaw is our newest edition to our rental fleet, engineered and designed by us at OSProducts. The Jackal Rickshaw was designed to be completely tooless, modular and still fully functioning, it succeeds in all aspects. Packing down neatly into one case the jackal is very quick and easy to use and get set up. Capable of both slow moving shots using the third wheel but also faster moving shots in two wheel mode.\n\nHas the option to be upgraded to a package with Balloon Wheels upon request.",
-    "Last edited time" : "2025-09-27T17:05:06.880Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Optical Support",
     "Name" : "Jackal Rickshaw",
-    "WebsiteURL" : "https://opticalsupport.com/product/jackal-rickshaw/",
+    "WebsiteURL" : "https://www.opticalsupport.com/jackal-rickshaw",
     "id" : "75",
     "photoURLs" : [
-      "https://opticalsupport.com/wp-content/uploads/2022/04/Jackal-Rickshaw-6-scaled.jpg",
-      "https://opticalsupport.com/wp-content/uploads/2022/04/KT3C5626-scaled.jpg"
+      "https://static.wixstatic.com/media/263412_865e98892a8246dd8cb8438c6cf5849b~mv2.jpg",
+      "https://static.wixstatic.com/media/263412_4ba45f9e459f4e7c98519a7428c89f22~mv2.jpg",
+      "https://static.wixstatic.com/media/263412_eed24785489140c683efe60cdfa5ae90~mv2.jpg"
     ]
   },
   {
@@ -1787,13 +1788,14 @@
       "Dolly Grip (lvl 2)"
     ],
     "DescriptionText" : "The Mantis Rickshaw is our trade mark fully equipped rickshaw, versatile and extremely robust for any terrain and use. Built and wielded by hand, it is customisable and expertly engineered. The Mantis Rickshaw has been an industry standard kit for the past 10 years.\n\nComes with Balloon Wheels and a Garfield 3-way leveller as standard.",
-    "Last edited time" : "2025-09-27T17:04:56.867Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Optical Support",
     "Name" : "Mantis Rickshaw",
-    "WebsiteURL" : "https://opticalsupport.com/product/mantis-rickshaw/",
+    "WebsiteURL" : "https://www.opticalsupport.com/rental-rickshaws",
     "id" : "76",
     "photoURLs" : [
-      "https://opticalsupport.com/wp-content/uploads/2022/03/KT3C5724-scaled.jpg"
+      "https://static.wixstatic.com/media/263412_378bbea7e263499ea1295d8f8c32bc3a~mv2.jpg",
+      "https://static.wixstatic.com/media/263412_fbfdfe3abfe440a9a75be6cf279e322c~mv2.jpg"
     ]
   },
   {
@@ -3431,7 +3433,7 @@
       "Grip"
     ],
     "DescriptionText" : "The \"Moy-to-Boss\" is a camera support device used in the TV and film industry to stabilize cameras during shooting, allowing for smooth movement and preventing unwanted vibrations. It typically requires grip crew and is transported by car.",
-    "Last edited time" : "2026-02-15T13:09:08.060Z",
+    "Last edited time" : "2026-12-13T13:44:13.774Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Transport Required" : [
       "Car"
@@ -3439,8 +3441,11 @@
     "Name" : "Moy-to-Boss",
     "WebsiteURL" : "http://www.ronfordbaker.co.uk/products/general-accessories/",
     "id" : "159",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/moy-to-boss-5a04d0428d.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/moy-to-boss-545779cb0a.heic"
+    },
     "photoURLs" : [
-      "https://genesishire.com/wp-content/uploads/2021/11/euro-boss-adapter-scaled.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/moy-to-boss-5a04d0428d.jpg"
     ]
   },
   {
@@ -3612,7 +3617,7 @@
       "Grip"
     ],
     "DescriptionText" : "The Twin Tube Paddle Mount is a camera support device used in the TV and film industry to stabilize cameras during shooting, particularly for handheld or moving shots. It attaches to various equipment and allows for smooth, controlled movement, enhancing the overall production quality.",
-    "Last edited time" : "2026-02-15T13:10:30.358Z",
+    "Last edited time" : "2026-12-13T13:43:58.760Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Transport Required" : [
       "Car"
@@ -3620,8 +3625,15 @@
     "Name" : "Twin Tube Paddle Mount",
     "WebsiteURL" : "http://www.ronfordbaker.co.uk/products/general-accessories/",
     "id" : "167",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/twin-tube-paddle-mount-21b4fa15e5.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/twin-tube-paddle-mount-0cf8e234ac.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/twin-tube-paddle-mount-3eab235c45.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/twin-tube-paddle-mount-cd49c213a5.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/twin-tube-paddle-mount-c145cfe42c.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/twin-tube-paddle-mount-3e98b00d1a.heic"
+    },
     "photoURLs" : [
-      "https://genesishire.com/wp-content/uploads/2016/10/ronford.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/twin-tube-paddle-mount-c145cfe42c.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/twin-tube-paddle-mount-3eab235c45.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/twin-tube-paddle-mount-21b4fa15e5.jpg"
     ]
   },
   {
@@ -4254,7 +4266,7 @@
       "Crane Base Tech"
     ],
     "DescriptionText" : "The Scarab XL is a mobile crane base used in the TV and film industry for lifting and positioning heavy equipment on set, ensuring stable support for cameras and lighting during production.",
-    "Last edited time" : "2025-09-27T16:42:53.087Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Alpha Grip",
     "Min. Transport Required" : [
       "Articulated Truck"
@@ -4266,8 +4278,8 @@
     "WebsiteURL" : "https://www.sunbeltrentals.co.uk/film-tv-equipment/cranes/specialist-vehicles/the-scarab-xl-2070/",
     "id" : "218A7C45-C528-4D1B-888B-E02A40523DF2",
     "photoURLs" : [
-      "https://www.sunbeltrentals.co.uk/remote.axd?https://SunbeltRentalsUK-Media.azureedge.net/media/ProductMedia/129082/4e807e6ef3f74416a3e966056fd29d40.jpg?format=webp&quality=99",
-      "https://www.sunbeltrentals.co.uk/remote.axd?https://SunbeltRentalsUK-Media.azureedge.net/media/ProductMedia/129082/f7bf2927a95a4624bfe0e4ad7d748b27.jpg?format=webp&quality=99"
+      "https://SunbeltRentalsUK-Media.azureedge.net/media/ProductMedia/129082/4e807e6ef3f74416a3e966056fd29d40.jpg",
+      "https://SunbeltRentalsUK-Media.azureedge.net/media/ProductMedia/129082/f7bf2927a95a4624bfe0e4ad7d748b27.jpg"
     ]
   },
   {
@@ -4277,7 +4289,7 @@
       "Crane Base Tech"
     ],
     "DescriptionText" : "The Scarab is a specialized mobile crane base used in the TV and film industry for supporting heavy equipment and facilitating aerial shots. It provides a stable platform for cranes, enabling smooth camera movements and precise positioning during filming.",
-    "Last edited time" : "2025-09-27T16:43:03.359Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Alpha Grip",
     "Min. Transport Required" : [
       "Truck"
@@ -4289,7 +4301,7 @@
     "WebsiteURL" : "https://www.sunbeltrentals.co.uk/film-tv-equipment/cranes/specialist-vehicles/the-scarab-2071/",
     "id" : "A2B199C3-6DDC-4E38-86B8-F12A51234EBA",
     "photoURLs" : [
-      "https://www.sunbeltrentals.co.uk/remote.axd?https://SunbeltRentalsUK-Media.azureedge.net/media/ProductMedia/129081/b7728fcc9b35420e9e6d70b55bf54671.jpg?format=webp&quality=99"
+      "https://SunbeltRentalsUK-Media.azureedge.net/media/ProductMedia/129081/b7728fcc9b35420e9e6d70b55bf54671.jpg"
     ]
   },
   {
@@ -5480,52 +5492,52 @@
     "Category" : "Specialist Rigging",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "The smallest Set-Equip split clamp in its range, from Set-Equip and Ronford Baker Engineering. It clamps onto a tube or pole to fix lights, cameras and other kit securely to stands and rigging, with larger sizes alongside it.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Set-Equip, Ronford Baker Engineering",
     "Name" : "Split Clamps (16mm)",
     "WebsiteURL" : "http://set-equip.com/clamps/",
     "id" : "247",
     "photoURLs" : [
-      "https://gripkit.co.uk/_next/image?url=https%3A%2F%2Fassets.super.so%2Fc8ecefae-57de-4a58-b40a-aa72f5a10170%2Fimages%2F917eea45-70ab-4885-aaa9-3c279d820b12%2FScreenshot_2024-12-29_at_00.23.04.png&w=384&q=90"
+      "https://assets.super.so/c8ecefae-57de-4a58-b40a-aa72f5a10170/images/917eea45-70ab-4885-aaa9-3c279d820b12/Screenshot_2024-12-29_at_00.23.04.png"
     ]
   },
   {
     "Category" : "Specialist Rigging",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "A Set-Equip split clamp from Set-Equip and Ronford Baker Engineering, one size up from the smallest in the range. It clamps onto a tube or pole to fix lights, cameras and other kit securely to stands and rigging when building a rig.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Set-Equip, Ronford Baker Engineering",
     "Name" : "Split Clamps (19mm)",
     "WebsiteURL" : "http://set-equip.com/clamps/",
     "id" : "248",
     "photoURLs" : [
-      "https://gripkit.co.uk/_next/image?url=https%3A%2F%2Fassets.super.so%2Fc8ecefae-57de-4a58-b40a-aa72f5a10170%2Fimages%2F917eea45-70ab-4885-aaa9-3c279d820b12%2FScreenshot_2024-12-29_at_00.23.04.png&w=384&q=90"
+      "https://assets.super.so/c8ecefae-57de-4a58-b40a-aa72f5a10170/images/917eea45-70ab-4885-aaa9-3c279d820b12/Screenshot_2024-12-29_at_00.23.04.png"
     ]
   },
   {
     "Category" : "Specialist Rigging",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "A mid-sized Set-Equip split clamp from Set-Equip and Ronford Baker Engineering. It clamps onto a tube or pole to fix lights, cameras and other kit securely to stands and rigging, and sits between the smaller and larger clamps in the same range.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Set-Equip, Ronford Baker Engineering",
     "Name" : "Split Clamps (25mm)",
     "WebsiteURL" : "http://set-equip.com/clamps/",
     "id" : "249",
     "photoURLs" : [
-      "https://gripkit.co.uk/_next/image?url=https%3A%2F%2Fassets.super.so%2Fc8ecefae-57de-4a58-b40a-aa72f5a10170%2Fimages%2F917eea45-70ab-4885-aaa9-3c279d820b12%2FScreenshot_2024-12-29_at_00.23.04.png&w=384&q=90"
+      "https://assets.super.so/c8ecefae-57de-4a58-b40a-aa72f5a10170/images/917eea45-70ab-4885-aaa9-3c279d820b12/Screenshot_2024-12-29_at_00.23.04.png"
     ]
   },
   {
     "Category" : "Specialist Rigging",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "The largest Set-Equip split clamp in its range, from Set-Equip and Ronford Baker Engineering. It clamps onto a tube or pole to fix lights, rigging and other kit securely when building a rig, with smaller sizes alongside it.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Set-Equip, Ronford Baker Engineering",
     "Name" : "Split Clamps (48mm)",
     "WebsiteURL" : "http://set-equip.com/clamps/",
     "id" : "250",
     "photoURLs" : [
-      "https://gripkit.co.uk/_next/image?url=https%3A%2F%2Fassets.super.so%2Fc8ecefae-57de-4a58-b40a-aa72f5a10170%2Fimages%2F917eea45-70ab-4885-aaa9-3c279d820b12%2FScreenshot_2024-12-29_at_00.23.04.png&w=384&q=90"
+      "https://assets.super.so/c8ecefae-57de-4a58-b40a-aa72f5a10170/images/917eea45-70ab-4885-aaa9-3c279d820b12/Screenshot_2024-12-29_at_00.23.04.png"
     ]
   },
   {
@@ -5812,13 +5824,14 @@
       "Head Tech"
     ],
     "DescriptionText" : "The Shotover G1 is a high-performance stabilized head used in the TV and film industry for capturing smooth, stable shots, particularly during dynamic filming conditions. It is designed to enhance camera stability and control, allowing for precise movements and high-quality footage.",
-    "Last edited time" : "2026-02-15T13:17:50.024Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Shotover",
     "Name" : "Shotover G1",
     "WebsiteURL" : "http://shotover.com/products/g1",
     "id" : "265",
     "photoURLs" : [
-      "https://shotover.com/site_assets/content/image_sliders/canvas-G1-v2_1.jpg"
+      "https://shotover.com/wp-content/uploads/2026/09/G1_High-Torque.png",
+      "https://shotover.com/wp-content/uploads/2026/09/G1_09.jpg"
     ],
     "videoURLs" : [
       "https://vimeo.com/923388837?fl=pl&fe=cm"
@@ -6070,11 +6083,16 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Mercedes GLC63s High Speed Camera Car is a specialized vehicle used in the TV and film industry to capture high-speed action shots with precision. It requires a skilled precision driver to maneuver during filming, allowing for dynamic and fluid camera movements that enhance visual storytelling.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "Mercedes GLC63s High Speed Camera Car",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/merc-glc-63s-high-speed-camera-car/",
-    "id" : "275"
+    "id" : "275",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2020/10/Merc-Glc-and-Black-Tec-2.jpeg",
+      "https://www.bickers.co.uk/wp-content/uploads/2020/10/IMG_9727.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2020/10/Merc-Glc-and-Black-Tec-3.jpeg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6083,11 +6101,16 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Motorcycle or Bicycle Mini Low Loader is a specialized tracking vehicle used in the TV and film industry to transport motorcycles or bicycles seamlessly during shoots, allowing for precise movement and positioning while capturing dynamic action scenes.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "Motorcycle or Bicycle Mini Low Loader - Fixed Position",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/motorcycle-or-bicycle-mini-low-loader-x2/",
-    "id" : "276"
+    "id" : "276",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/5d6455f9-b487-44fd-ac23-958adc3f145a.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/Motorcycle-Banking-Low-loader.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/IMG_8183-e1673359146450.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6096,11 +6119,16 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Panther 4X4 Elite is a specialized tracking vehicle used in the TV and film industry for capturing dynamic shots in challenging terrains. It requires a precision driver to navigate various landscapes while ensuring stability and safety during filming.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "Panther 4X4 Elite",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/panther-4x4-elite/",
-    "id" : "277"
+    "id" : "277",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/Panther-with-Black-Tec-Tower-e1673431713384.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/Panther-With-Saddle-Rig-4.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/IMG_0460-scaled-e1673433330605.jpeg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6109,11 +6137,15 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Audi RS4 High Speed is a high-performance vehicle used in the TV and film industry for tracking shots, requiring a precision driver to capture dynamic scenes and high-speed action with stability and agility.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "Audi RS4 High Speed",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/audi-rs4-high-speed/",
-    "id" : "278"
+    "id" : "278",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/WhatsApp-Image-2020-02-04-at-14.32.43-5-e1673436611215.jpeg",
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/WhatsApp-Image-2020-02-04-at-14.32.43.jpeg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6122,11 +6154,15 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Air-Ride Low Loader No.1 is a specialized tracking vehicle used in the TV and film industry to transport equipment and crew on set, ensuring stability and precision during filming. It requires a skilled precision driver for optimal operation.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "Air-Ride Low Loader No.1",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/low-loader-elite-no-1/",
-    "id" : "279"
+    "id" : "279",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2015/09/5c419358-3e5b-460e-be9e-d4ec2766f8a8-e1777978850102.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2015/09/8235fe8f-b45b-4c7c-872e-43176fb28b2b.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6135,11 +6171,16 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Twizzy Elite Compact is an electric vehicle designed for precise tracking in the TV and film industry, often used for capturing dynamic shots in tight spaces thanks to its compact size and air suspension system.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "Twizzy Elite Compact - ETV Air Suspension",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/renault-twizy-compact-electric/",
-    "id" : "280"
+    "id" : "280",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2017/04/Twizzy-with-Black-Tec-Tower.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2017/04/04233482-74db-434b-973d-c31458bddbde.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2017/04/IMG_5742-scaled.jpeg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6148,11 +6189,14 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Spec-Lift Heavy Duty Towing system is utilized in the TV and film industry for safely transporting heavy equipment and vehicles on set. It requires a precision driver to ensure accurate maneuvering and handling during productions.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "Spec-Lift Heavy Duty Towing",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/spec-lift-lift-heavy-duty-towing/",
-    "id" : "281"
+    "id" : "281",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2019/02/ae7155f3-f210-4d05-aa83-f91c91010808.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6161,11 +6205,16 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Video Pursuit Elite is a specialized playback vehicle used in the TV and film industry for tracking and capturing high-speed action scenes. It requires a precision driver to maneuver effectively while ensuring that camera operators can view and record footage seamlessly during dynamic shoots.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "Video Pursuit Elite - Playback GMC",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/video-pursuit-elite-playback-vehicle/",
-    "id" : "282"
+    "id" : "282",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/8fee015c-6041-419a-8904-1b40429b814c.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2022/11/GMC-03.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/IMG_5141.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6179,7 +6228,7 @@
     "DescriptionText" : "The U-Crane 6 Stealth GLE63s AMG is a specialized tracking vehicle used in the TV and film industry to capture dynamic shots from various angles. It features a tiltable camera mount that allows for smooth, high-angle shots, and can be operated by a skilled crew for precision driving and crane operation, enhancing the production quality of film and television projects.",
     "Fulcrum to Long End" : "3.6m",
     "Fulcrum to Rear" : "1.1m",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Max. Lens Height (Underslung)" : "3.3m",
     "Min. Transport Required" : [
@@ -6189,7 +6238,11 @@
     "Road Legal" : true,
     "Tilt Range" : "±45°",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/u-crane-dynamic-glc63s/",
-    "id" : "283"
+    "id" : "283",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2019/06/f8342284-00d9-458d-a9e8-7a2d01f5773e.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2019/06/thumbnail_eb72eab7-d007-4a6a-8c6b-9892bb275436.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6198,11 +6251,16 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Video Pursuit Elite - Playback Sprinter is a specialized vehicle used in the TV and film industry for tracking and capturing high-speed action shots. It requires a precision driver to maneuver effectively while filming, ensuring dynamic and fluid movement during production.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "Video Pursuit Elite - Playback Sprinter",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/video-pursuit-elite-2-playback-vehicle/",
-    "id" : "284"
+    "id" : "284",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2013/01/IMG_6643.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2013/01/IMG_7488.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2013/02/WhatsApp-Image-2026-10-12-at-08.44.59.jpeg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6211,11 +6269,15 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Boot Driven Car, also known as the Blind Driving Car, is a specialized vehicle used in the TV and film industry for filming driving scenes with precision. It allows a driver to control the vehicle from the boot (trunk), enabling unique camera angles and creative shots while ensuring safety during complex stunts or maneuvers.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "Boot Driven Car / Blind Driving Car",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/boot-driven-car-blind-driving-car/",
-    "id" : "285"
+    "id" : "285",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2019/03/PHOTO-2019-01-31-13-53-21.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2019/03/IMG_0336.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6224,11 +6286,16 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Pod Car, also known as the Top Driver Car, is a specialized vehicle used in the TV and film industry for tracking and capturing dynamic shots. It is operated by a precision driver to ensure smooth and accurate movement during filming, enhancing the quality of action sequences and vehicle scenes.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "Pod Car / Top Driver Car",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/pod-car-top-driver-cars/",
-    "id" : "286"
+    "id" : "286",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2019/02/Pod-02.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2019/02/Pod-03.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2019/02/POD-Eastenders.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6237,11 +6304,16 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The GMC Sierra Elite is a high-performance tracking vehicle used in the TV and film industry for precision driving and filming. Its advanced capabilities allow for seamless movement and tracking shots, enhancing the production quality of various scenes.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "GMC Sierra Elite",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/gmc-sierra-elite-tracking-vehicle/",
-    "id" : "287"
+    "id" : "287",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/Crop-2-GMC-Sierra.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/Mad-Max-On-New-GMC-1.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/c6a2c500-12aa-4a3e-83a2-4d5e0bf86dc3.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6250,11 +6322,16 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The F-150 Lightning Elite is a high-speed tracking plate vehicle used in the TV and film industry to capture dynamic shots with precision. It requires a skilled precision driver to navigate and maneuver the vehicle during filming, ensuring smooth and accurate camera movement.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "F-150 Lightning Elite",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/lightning-f150-high-speed-tracking-plate-vehicle/",
-    "id" : "288"
+    "id" : "288",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/edec2797-ea8a-49b8-834d-a84ea7ffe8b3-e1673435640594.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/9b5c8a56-19b4-4aac-bae7-7a2a6300a696-1-e1673436164624.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2022/11/Lightning-01-e1673352462635.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6263,11 +6340,14 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Dominator Quad is an electric quad used in the TV and film industry for tracking shots, providing a quiet and efficient means of transporting crew and equipment across various terrains while ensuring precise driving for optimal cinematography.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "Dominator Quad - ETV",
-    "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/dominator-electric-quad/",
-    "id" : "289"
+    "WebsiteURL" : "https://www.bickers.co.uk/tracking-equipment/",
+    "id" : "289",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/Photo-08-08-2019-14-03-41-1.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6276,11 +6356,16 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Dodge Ram Elite is a high-performance tracking vehicle used in the TV and film industry for precision driving and capturing dynamic action shots. Its robust design and advanced tracking capabilities make it ideal for filming scenes that require high mobility and stability.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "Dodge Ram Elite",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/dodge-ram-elite/",
-    "id" : "290"
+    "id" : "290",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/6e12a06a-a451-4b08-bf7d-fdd89d35840a.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2022/11/Dodge-03.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/a90292ec-2828-482e-9c21-24b8d9e1ada0.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6289,11 +6374,15 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Enduromax Elite is a versatile tracking vehicle used in the TV and film industry for capturing dynamic shots both on and off-road. Its precision driving capabilities allow for smooth movement and stable filming in various environments, enhancing the production quality of action sequences and outdoor scenes.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "Enduromax Elite On/Off Road",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/enduromax-elite/",
-    "id" : "291"
+    "id" : "291",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/IMG_6386.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/8d2ba812-57a1-4ac5-92b2-f488df8d7cff.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6302,11 +6391,16 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Explorer Elite Long Wheel Base Tracking Vehicle is a specialized vehicle used in the TV and film industry for precise tracking shots. Its design allows for smooth movement and stability, enabling filmmakers to capture dynamic scenes while following action on set.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "Explorer Elite Long Wheel Base Tracking Vehicle",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/explorer-elite-compact-4x4/",
-    "id" : "292"
+    "id" : "292",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/Amorak.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/Explorer-1-Elite-Package2-noy42iv0i02fntxclb41rrm2mmgiegybixj23q94yg.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/Explorer-and-GF-Crane-scaled.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6315,11 +6409,16 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Petrol Trojan Elite (Panther) is a tracking vehicle used in the TV and film industry to precisely follow and monitor action sequences or stunts. It requires a precision driver to ensure smooth operation and accurate tracking of moving subjects during shoots.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "Petrol Trojan Elite (Panther)",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/petrol-trojan-elite/",
-    "id" : "293"
+    "id" : "293",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2023/09/f74f50ff-b17f-42ea-9c5a-fd4a64ea2a0f.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2015/09/56d74442-3ead-49b4-a8be-37bf1a531de1-e1760967080453.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2015/09/a20d07d3-70e4-43e2-a666-ac6cf563b1a7.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6334,11 +6433,16 @@
     "Features" : [
       "Long arm: 8.5m"
     ],
-    "Last edited time" : "2026-11-24T17:32:24.445Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "U-Crane Dynamic Extreme Can-Am Maverick - Bickers Action",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/u-crane-dynamic-can-am/",
-    "id" : "294"
+    "id" : "294",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2019/06/thumbnail_436000a5-ad43-4fbf-b6eb-326c3e146835-1.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2019/06/Can-am-russ-arm.jpeg",
+      "https://www.bickers.co.uk/wp-content/uploads/2019/06/IMG_3426-1.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6347,11 +6451,15 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Air-Ride Combination Process Low Loader Tracking Trailer is a specialized vehicle designed for transporting heavy equipment and sets in the TV and film industry. It features an air-ride suspension system that ensures smooth transport, minimizing vibrations and damage to sensitive equipment during location shoots.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "Air-Ride Combination Process Low Loader Tracking Trailer",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/air-ride-low-loader-2-4/",
-    "id" : "295"
+    "id" : "295",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/58b9d877-c151-4e71-9fd2-46e6d2583f39.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/aa90e527-e353-445b-b995-ca71f992ec41.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6360,11 +6468,16 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Air-Ride Low Loader No.2 is a specialized tracking vehicle designed for the TV and film industry, used to transport equipment and crew smoothly across varied terrains while maintaining stability and precision, essential for capturing high-quality footage.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "Air-Ride Low Loader No.2",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/air-ride-low-loader-tracking-trailer-no-2-now-2x-available/",
-    "id" : "296"
+    "id" : "296",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2017/03/PHOTO-2025-05-07-11-12-43.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2017/03/3feb25c2-5d55-4af1-b20e-e39ca1c12bfc.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2017/03/PHOTO-2025-06-17-12-07-21.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6428,11 +6541,16 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Rubicon Quad is a specialized tracking vehicle used in the TV and film industry for capturing dynamic shots from various angles. It requires a precision driver to navigate complex terrains while ensuring smooth movement and stability during filming.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "Rubicon Quad",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/rubicon-quad-x3/",
-    "id" : "298"
+    "id" : "298",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/9cc20707-c426-4eae-b187-e812941d4ae8-e1673431344849.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/thumbnail_image0.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/IMG_1637-scaled-e1673428829245.jpeg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6441,11 +6559,15 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Motorcycle Banking Rig is a specialized vehicle tracking device used in the TV and film industry to capture dynamic motorcycle shots while maintaining precision and stability during high-speed maneuvers.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "Motorcycle Banking Rig",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/motorcycle-banking-rig/",
-    "id" : "299"
+    "id" : "299",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/Motorcycle-Banking-Rig-1-Resized-noy42f3nqnxade2t79hjhsk892z1joje6ex46mepnc.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2025/07/Dr-Who-Banking-Rig-with-Dodge-2-scaled.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6454,11 +6576,16 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Tracking Tow-Dolly is a specialized car towing rig used in the TV and film industry to achieve smooth vehicle movements during filming. It allows precision driving and stable tracking shots, enhancing the overall production quality.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "Tracking Tow-Dolly (Car Towing Rig)",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/tracking-dolly/",
-    "id" : "300"
+    "id" : "300",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/thumbnail_IMG_1425.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/IMG_9824-scaled.jpeg",
+      "https://www.bickers.co.uk/wp-content/uploads/2025/07/WhatsApp-Image-2025-06-03-at-15.19.37_7c328bd6.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6467,11 +6594,16 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The E-Trike Elite is an electric-assisted tricycle designed for tracking vehicles in the TV and film industry. It allows precision drivers to maneuver quickly and quietly on set, facilitating seamless filming of moving scenes while ensuring minimal disturbance to the environment and crew.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "E- Trike Elite",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/electric-assisted-tricycle/",
-    "id" : "301"
+    "id" : "301",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2023/07/836A3609-65C4-43AE-B7F3-6B8725EEAB6D-1.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2023/07/Electric-Assisted-Tricycle-14.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2023/07/IMG_5328-Large.jpeg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6529,11 +6661,15 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Can-Am Extreme Off Road Tracking Vehicle is a specialized vehicle used in the TV and film industry for capturing action scenes in rugged terrains. It requires a precision driver to navigate challenging landscapes while ensuring high-quality filming and tracking of subjects on location.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "Can-Am Extreme Off Road Tracking Vehicle",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/can-am-of-road-tracking-vehicle/",
-    "id" : "303"
+    "id" : "303",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2021/04/thumbnail_IMG_9732.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2021/04/IMG_9731-scaled.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6542,11 +6678,15 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Globetrotter - Heavy Duty / A-Frame is a specialized tracking vehicle used in the TV and film industry to capture dynamic shots while following moving subjects. Its design allows for stable and precise tracking, ensuring high-quality footage during production.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "Globetrotter - Heavy Duty / A-Frame",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/globetrotter-hd-a-frame/",
-    "id" : "304"
+    "id" : "304",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/Globetrotter-A-Frame-of-Ambulance-2.jpeg",
+      "https://www.bickers.co.uk/wp-content/uploads/2022/11/Globetortter-01.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6555,11 +6695,16 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Trojan Elite Compact is a specialized tracking vehicle equipped with air suspension, designed for precision driving in the TV and film industry. It is used to capture smooth and stable shots while following moving subjects, enhancing the overall production quality.",
-    "Last edited time" : "2026-11-24T17:32:24.445Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "Trojan Elite Compact - ETV Air Suspension",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/trojan-elite-compact-electric/",
-    "id" : "305"
+    "id" : "305",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2017/09/IMG_5168.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2017/09/Trojan-07.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2017/09/IMG_7293-scaled.jpeg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6568,11 +6713,16 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Silverado Elite 6 Wheeler is a specialized tracking vehicle used in the TV and film industry, designed for precision driving to capture dynamic shots and follow action sequences effectively.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "Silverado Elite 6 Wheeler",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/the-silverado-elite-1/",
-    "id" : "306"
+    "id" : "306",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/ce2a03cb-ab7a-419d-99f7-c5a97da6da36.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/f257abd7-3732-490a-b28c-a1d37008e2fe-2.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/IMG_9380.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6581,11 +6731,15 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Atlas E-Bike Motorcycle is a tracking vehicle used in the TV and film industry for precise and efficient movement during shoots, often requiring a skilled precision driver to maneuver through various terrains and settings.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "Atlas E-Bike Motorcycle",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/2585/",
-    "id" : "307"
+    "id" : "307",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2019/10/Bickers-Atlas-E-Bike-3.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2019/10/IMG_3397-Large-e1760946772308.jpeg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6594,11 +6748,16 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The A-Frame is a car towing rig used in the TV and film industry to safely tow vehicles during filming, allowing for dynamic movement and precise control while capturing action scenes.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "Tracking A-Frame (Car Towing Rig)",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/bickers-twin-a-frame-rig/",
-    "id" : "308"
+    "id" : "308",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/c4f11c67-d613-408b-bbee-54482fc2a643-e1673364899576.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/c5913d75-9f53-42ef-ac17-b53f1194ca69.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/e85aae1c-4ed6-40e8-b778-c20d9c487173.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -6607,11 +6766,16 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Bickers 'Tiger' R6 High Speed is a precision tracking vehicle used in the TV and film industry for capturing dynamic shots. It allows operators to achieve high-speed movements while maintaining stability and precision, essential for action sequences and moving shots.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "Bickers 'Tiger' R6 High Speed",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/bickers-tiger-r6-high-speed/",
-    "id" : "309"
+    "id" : "309",
+    "photoURLs" : [
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/thumbnail_IMG_4848.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2012/03/Tiger-PLate-Shoot-Tracking-Vehicle-1.jpg",
+      "https://www.bickers.co.uk/wp-content/uploads/2018/09/Tiger-Plate-Car-1-.jpg"
+    ]
   },
   {
     "Category" : "Gimbals",
@@ -6687,7 +6851,7 @@
     ],
     "DescriptionText" : "The Maxima is a camera stabiliser made by Arri, with a robust build for heavier camera packages. It is used for smooth, controlled moving shots, with fast pans and tilts for dynamic moves without camera shake, and sits alongside the Trinity 2 in Arri's range.",
     "Height" : "21in",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Length" : "7in",
     "Manufacturers" : "Arri",
     "Max. Weight" : "35.5kg",
@@ -6707,7 +6871,8 @@
     "Width" : "22in",
     "id" : "313",
     "photoURLs" : [
-      "https://opticalsupport.com/wp-content/uploads/2022/04/Maxima-1.jpeg"
+      "https://www.arri.com/resource/image/34606/landscape_ratio16x9/705/398/f542032bb86f9d30b308550792abe6cf/7C39A798682F74E0FD1B5F06679C929B/k0-0013398.jpg",
+      "https://www.arri.com/resource/image/157280/landscape_ratio4x3/840/630/19419efe973a310577f65be71c7ea974/1370FD07C192984CFF758700E31548AB/features-maxima-best-overall-production-value.jpg"
     ]
   },
   {
@@ -6765,7 +6930,7 @@
     "DescriptionText" : "The Hover Dolly is a specialized filmmaking tool used to create smooth, gliding camera movements. With its compact design and adjustable height, it allows for versatile tracking shots and dynamic angles, enhancing the visual storytelling in TV and film production.",
     "Height" : "160mm",
     "Height (On Delta Track)" : "100mm",
-    "Last edited time" : "2026-11-24T17:32:24.445Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Length" : "480mm",
     "Manufacturers" : "Arri",
     "Min. Weight" : "9kg",
@@ -6782,7 +6947,7 @@
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/hover-dolly-f0cd9c5ce5.jpg",
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/hover-dolly-6d68d38d77.png",
-      "New https://www.arrirental.com/resource/image/204134/landscape_ratio16x9/450/253/5a397fb2c51c6fdbdc157ee700aa1e4a/A95ED5EA557B5E52183460F0506F7141/arri-rental-hover-dolly-website-72-2.png",
+      "https://www.arrirental.com/resource/image/204134/landscape_ratio16x9/450/253/5a397fb2c51c6fdbdc157ee700aa1e4a/A95ED5EA557B5E52183460F0506F7141/arri-rental-hover-dolly-website-72-2.png",
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/hover-dolly-cc8055b41f.png"
     ],
     "videoURLs" : [
@@ -7164,7 +7329,7 @@
     "Fulcrum to Rear" : "7ft 5in",
     "Fulcrum to Short End" : "6ft 5in",
     "Height" : "6ft 7in",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Supertechno",
     "Max. Lens Height (Overslung)" : "24ft",
     "Max. Track Length" : "59ft",
@@ -7178,12 +7343,9 @@
     "Width" : "2ft 7in",
     "id" : "331",
     "photoURLs" : [
-      "https://www.supertechno.com/upload/2039-1302116027_v.jpg",
-      "https://www.supertechno.com/upload/2125-1209533917_s.png",
-      "https://www.supertechno.com/upload/2127-1209569162_s.png",
-      "https://www.supertechno.com/upload/2126-1209551272_s.png",
-      "https://www.supertechno.com/upload/1406-1303458494_s.jpg",
-      "https://www.supertechno.com/upload/1726-0907343108_s.png"
+      "https://www.supertechno.com/img/2037-1302091897.webp",
+      "https://www.supertechno.com/img/2035-1302074164.webp",
+      "https://www.supertechno.com/img/2043-1302166915.webp"
     ]
   },
   {
@@ -7199,7 +7361,7 @@
     "Fulcrum to Short End" : "3ft 1in",
     "Height (With Track)" : "6ft 8in",
     "Height (Without Track)" : "6ft 2in",
-    "Last edited time" : "2026-11-24T17:32:24.445Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Length" : "19ft 5in",
     "Manufacturers" : "Supertechno",
     "Max. Lens Height (Overslung)" : "15ft",
@@ -7214,10 +7376,9 @@
     "Width" : "2ft 7in",
     "id" : "332",
     "photoURLs" : [
-      "https://www.supertechno.com/upload/1568-1510532501_v.jpg",
-      "https://www.supertechno.com/upload/1970-1302257437_s.jpg",
-      "https://www.supertechno.com/upload/1969-1302242853_s.jpg",
-      "https://www.supertechno.com/upload/1971-1302258776_s.jpg"
+      "https://www.supertechno.com/img/1572-1510596881.webp",
+      "https://www.supertechno.com/img/1571-1510582066.webp",
+      "https://www.supertechno.com/img/1568-1510532501.webp"
     ],
     "videoURLs" : [
       "https://youtu.be/hKfCuA2l8c8"
@@ -7231,7 +7392,7 @@
       "Crane Tech (lvl 2)"
     ],
     "DescriptionText" : "Supertechno15 is a telescopic crane used in the TV and film industry for capturing high-angle shots and dynamic movements. It allows for precise camera positioning and stability, enabling filmmakers to achieve creative angles and smooth shots during production.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Supertechno",
     "Min. Transport Required" : [
       "Truck"
@@ -7244,10 +7405,8 @@
     "WebsiteURL" : "https://www.supertechno.com/supertechno-15",
     "id" : "333",
     "photoURLs" : [
-      "https://www.supertechno.com/upload/1270-0711107219.png",
-      "https://www.supertechno.com/upload/1410-1304537442_s.jpg",
-      "https://www.supertechno.com/upload/1411-1304553889_s.jpg",
-      "https://www.supertechno.com/upload/1412-1304569840_s.jpg"
+      "https://en-gb.panavision.com/images/default-source/product-images/panavision-grip-and-remote/remote-systems/osta15_supertechno-15/gr_remote-systems_telescopic-cranes_technocrane_supertechno-15_01-png.png",
+      "https://en-gb.panavision.com/images/default-source/product-images/panavision-grip-and-remote/remote-systems/osta15_supertechno-15/gr_remote-systems_telescopic-cranes_technocrane_supertechno-15_02-png.png"
     ]
   },
   {
@@ -7263,7 +7422,7 @@
     "Fulcrum to Rear" : "4ft 1in",
     "Fulcrum to Short End" : "2ft 7in",
     "Height" : "6ft 11in",
-    "Last edited time" : "2026-11-24T21:49:41.688Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Length" : "15ft 7in",
     "Manufacturers" : "Supertechno",
     "Max. Lens Height (Overslung)" : "17ft 5in",
@@ -7285,10 +7444,9 @@
     "Width" : "2ft 4in",
     "id" : "334",
     "photoURLs" : [
-      "https://www.supertechno.com/upload/2124-1209285114.png",
-      "https://www.supertechno.com/upload/1936-1109281311_s.png",
-      "https://www.supertechno.com/upload/1935-1109266811_s.png",
-      "https://www.supertechno.com/upload/1934-1109252410_s.png"
+      "https://www.supertechno.com/img/2209-2012024664-c1.webp",
+      "https://www.supertechno.com/img/2208-2012008697-c1.webp",
+      "https://www.supertechno.com/img/2210-2012061088-c1.webp"
     ],
     "videoURLs" : [
       "https://youtu.be/sO6r8MCF1gw"
@@ -7344,7 +7502,7 @@
     "Fulcrum to Rear" : "15ft 9in",
     "Fulcrum to Short End" : "11ft 1in",
     "Height" : "9ft 8in",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Length" : "27ft 7in",
     "Manufacturers" : "Supertechno",
     "Max. Lens Height (Overslung)" : "79ft",
@@ -7365,14 +7523,9 @@
     "Width" : "7ft 4in",
     "id" : "336",
     "photoURLs" : [
-      "https://www.supertechno.com/upload/1461-1506531584.jpg",
-      "https://www.supertechno.com/upload/2027-1502385750_s.jpg",
-      "https://www.supertechno.com/upload/1980-1502168841_s.jpg",
-      "https://www.supertechno.com/upload/1981-1502173982_s.jpg",
-      "https://www.supertechno.com/upload/1978-1502157925_s.jpg",
-      "https://www.supertechno.com/upload/1982-1502178866_s.jpg",
-      "https://www.supertechno.com/upload/1820-0906242197_s.png",
-      "https://www.supertechno.com/upload/1821-0906251165_s.png"
+      "https://www.supertechno.com/img/1540-1201318453.webp",
+      "https://www.supertechno.com/img/1538-1201295455.webp",
+      "https://www.supertechno.com/img/1467-1506564653.jpg"
     ],
     "videoURLs" : [
       "https://youtu.be/6jwmj9v1p9s"
@@ -7386,7 +7539,7 @@
       "Crane Tech (lvl 2)"
     ],
     "DescriptionText" : "The Technocrane22+ is a telescopic crane used in the TV and film industry for capturing dynamic and high-angle shots. It allows for smooth camera movements and precise control, making it ideal for complex scenes and creative cinematography.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Supertechno",
     "Min. Transport Required" : [
       "Truck"
@@ -7399,7 +7552,9 @@
     "WebsiteURL" : "https://www.supertechno.com/technocrane-22",
     "id" : "337",
     "photoURLs" : [
-      "https://www.supertechno.com/upload/1586-1002012930.jpg"
+      "https://www.supertechno.com/img/1588-1002037181.webp",
+      "https://www.supertechno.com/img/2221-2012154590-c1.webp",
+      "https://www.supertechno.com/img/1584-1002591870.webp"
     ],
     "videoURLs" : [
       "https://youtu.be/3lM7QW4kTlY"
@@ -9051,11 +9206,14 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The VW Amarok 4x4 is a versatile pickup truck used in the TV and film industry for tracking and transporting equipment or crew across various terrains. Its precision driving capabilities make it ideal for on-set mobility and logistics.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Action 99 Cars",
     "Name" : "VW Amarok 4x4",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/vw-amarok-4x4/",
-    "id" : "399"
+    "id" : "399",
+    "photoURLs" : [
+      "https://action99.co.uk/wp-content/uploads/2021/02/99-action-cars-amarok-tracking.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -9064,11 +9222,14 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Silverado is a versatile vehicle commonly used in the TV and film industry for transporting crew, equipment, and props on set, especially in rugged terrains where precision driving is required.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Action 99 Cars",
     "Name" : "Silverado",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/silverado/",
-    "id" : "400"
+    "id" : "400",
+    "photoURLs" : [
+      "https://action99.co.uk/wp-content/uploads/2019/06/silverado-camera-tracking-vehicles-action-99-cars.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -9077,11 +9238,14 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The VW Amarok with 150mm Column is Action 99 Cars' Volkswagen Amarok pickup, set up as a tracking vehicle with a column for mounting the camera. Driven by a precision driver, it gives smooth, controlled tracking shots. It sits alongside the firm's VW Amarok 4x4 and VW Amarok UltraArm.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Action 99 Cars",
     "Name" : "VW Amarok with 150mm Column",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/vw-amarok-with-150mm-column/",
-    "id" : "401"
+    "id" : "401",
+    "photoURLs" : [
+      "https://action99.co.uk/wp-content/uploads/2021/02/99-action-cars-amarok-ultra-arm-with-column.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -9090,11 +9254,14 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Polaris EV Elite 4x4 is an electric all-terrain vehicle used in the TV and film industry for tracking scenes in rugged environments. Its precision driving capabilities make it ideal for capturing dynamic shots in outdoor settings.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Action 99 Cars",
     "Name" : "Polaris EV Elite 4x4",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/polaris-electric-elite/",
-    "id" : "402"
+    "id" : "402",
+    "photoURLs" : [
+      "https://action99.co.uk/wp-content/uploads/2019/06/polaris-electric-elite-action-99-cars-camera-tracking-vehicle.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -9103,11 +9270,14 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Rhino 4x4 is a specialized tracked vehicle used in the TV and film industry for filming in rugged terrains. Its precision driving capability allows for stable and controlled movement over challenging landscapes, making it ideal for capturing dynamic outdoor scenes.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Action 99 Cars",
     "Name" : "Rhino 4x4",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/rhino/",
-    "id" : "403"
+    "id" : "403",
+    "photoURLs" : [
+      "https://action99.co.uk/wp-content/uploads/2019/06/rhino-camera-tracking-vehicles-action-99-cars.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -9119,11 +9289,14 @@
       "U-Crane Operator"
     ],
     "DescriptionText" : "The Polaris RZR Ultra Arm is a specialized tracking vehicle used in the TV and film industry for dynamic shots and precision driving. It is equipped with advanced technology and operated by a crew that includes a head technician, precision driver, and crane operators, allowing for smooth and stable camera movements during filming.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Action 99 Cars",
     "Name" : "Polaris RZR Ultra Arm",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/polaris-rzr-ultra-arm/",
-    "id" : "404"
+    "id" : "404",
+    "photoURLs" : [
+      "https://action99.co.uk/wp-content/uploads/2019/12/polaris-rzr-ultra-arm-action-99-cars-movie-cars.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -9132,11 +9305,14 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Electric Quad 4x4 is an all-terrain vehicle commonly used in the TV and film industry for tracking shots and off-road scenes. Its precision driving capabilities make it ideal for capturing dynamic action sequences in challenging environments.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Action 99 Cars",
     "Name" : "Electric Quad 4x4",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/electric-quad-4x4/",
-    "id" : "405"
+    "id" : "405",
+    "photoURLs" : [
+      "https://action99.co.uk/wp-content/uploads/2019/06/electric-quad-movie-camera-vehicle-action-99-cars.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -9148,11 +9324,14 @@
       "U-Crane Operator"
     ],
     "DescriptionText" : "The Polaris Electric Elite Ultra Arm is a specialized tracking vehicle used in the TV and film industry for capturing dynamic shots with precision. It requires a crew of professionals, including a Head Tech, Precision Driver, U-Crane Driver, and U-Crane Operator, to operate effectively, facilitating smooth and controlled movement during filming.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Action 99 Cars",
     "Name" : "Polaris Electric Elite Ultra Arm",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/polaris-electric-elite-ultra-arm/",
-    "id" : "406"
+    "id" : "406",
+    "photoURLs" : [
+      "https://action99.co.uk/wp-content/uploads/2019/11/polaris-electric-elite-ultra-arm-camera-tracking-vehicle-action-99-cars-2.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -9164,11 +9343,14 @@
       "U-Crane Operator"
     ],
     "DescriptionText" : "The VW Amarok UltraArm is a specialized vehicle used in the TV and film industry for tracking shots. It is equipped with advanced mounting systems that allow cameras to capture dynamic footage while following action sequences or moving subjects, enhancing the visual storytelling in productions.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Action 99 Cars",
     "Name" : "VW Amarok UltraArm",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/amarok/",
-    "id" : "407"
+    "id" : "407",
+    "photoURLs" : [
+      "https://action99.co.uk/wp-content/uploads/2021/02/99-action-cars-amarok-ultra-arm.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -9177,11 +9359,14 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Lariat is a specialized vehicle used in the TV and film industry, typically requiring a precision driver for stunts or intricate scenes, providing versatility in capturing dynamic action sequences.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Action 99 Cars",
     "Name" : "Lariat",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/lariat/",
-    "id" : "408"
+    "id" : "408",
+    "photoURLs" : [
+      "https://action99.co.uk/wp-content/uploads/2019/06/lariat-camera-tracking-vehicles-action-99-cars.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -9190,11 +9375,14 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Quad 4x4 is a versatile all-terrain vehicle used in the TV and film industry for tracking shots and navigating challenging landscapes, allowing filmmakers to capture dynamic scenes in remote locations.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Action 99 Cars",
     "Name" : "Quad 4x4",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/quad-4x4/",
-    "id" : "409"
+    "id" : "409",
+    "photoURLs" : [
+      "https://action99.co.uk/wp-content/uploads/2019/06/quad_sp-camera-tracking-vehicles-action-99-cars.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -9203,11 +9391,14 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Golf GTI with 150mm Column is Action 99 Cars' VW Golf GTI set up as a high-speed tracking vehicle, with a column for mounting the camera. Driven by a precision driver, it follows fast action. Action 99 Cars also run a VW Golf GTI Ultra Arm and a VW Amarok with 150mm Column.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Action 99 Cars",
     "Name" : "Golf GTI with 150mm Column",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/golf-gti-150mm-column-high-speed-tracking/",
-    "id" : "410"
+    "id" : "410",
+    "photoURLs" : [
+      "https://action99.co.uk/wp-content/uploads/2019/11/high-speed-tracking-vehicle-golf-gti-action-99-cars.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -9216,11 +9407,14 @@
       "Precision Driver"
     ],
     "DescriptionText" : "A low loader is a specialized transport vehicle used in the TV and film industry to move heavy equipment, vehicles, and sets. It features a low deck for easy loading and unloading, making it ideal for transporting large production items safely and efficiently.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Action 99 Cars",
     "Name" : "Low Loader",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/low-loader-1/",
-    "id" : "411"
+    "id" : "411",
+    "photoURLs" : [
+      "https://action99.co.uk/wp-content/uploads/2019/06/lowloader-camera-tracking-vehicles-action-99-cars.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -9229,11 +9423,14 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Polaris EV 4x4 is an electric all-terrain vehicle used in the TV and film industry for tracking shots and transporting crew and equipment across rugged landscapes, providing a silent and eco-friendly alternative to traditional gas-powered vehicles.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Action 99 Cars",
     "Name" : "Polaris EV 4x4",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/polaris/",
-    "id" : "412"
+    "id" : "412",
+    "photoURLs" : [
+      "https://action99.co.uk/wp-content/uploads/2019/06/polaris_sp_flat_lowres.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -9245,11 +9442,14 @@
       "U-Crane Operator"
     ],
     "DescriptionText" : "The Porsche Ultra Arm is a high-performance camera rig used in the TV and film industry for tracking vehicles. It allows for smooth and precise camera movements while capturing dynamic shots of moving cars, enhancing the visual storytelling in action sequences.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Action 99 Cars",
     "Name" : "Porsche Ultra Arm",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/porsche/",
-    "id" : "413"
+    "id" : "413",
+    "photoURLs" : [
+      "https://action99.co.uk/wp-content/uploads/2019/06/ultra-arm-action-99-cars.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -9258,11 +9458,14 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Polaris RZR 4x4 is an all-terrain vehicle used in the TV & Film industry for dynamic outdoor scenes, providing mobility over rugged landscapes while enabling filmmakers to capture action sequences and chase scenes effectively.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Action 99 Cars",
     "Name" : "Polaris RZR 4x4",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/polaris-rzr-4x4/",
-    "id" : "414"
+    "id" : "414",
+    "photoURLs" : [
+      "https://action99.co.uk/wp-content/uploads/2019/12/polaris-rzr-with-150mm-column-action-99-cars-camera-tracking-vehicles.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -9274,11 +9477,14 @@
       "U-Crane Operator"
     ],
     "DescriptionText" : "The VW Golf GTI Ultra Arm is a specialized vehicle used in the TV & Film industry for tracking shots. It is equipped with advanced technology that allows for smooth camera movements, making it ideal for capturing dynamic scenes while maintaining precision control during filming.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Action 99 Cars",
     "Name" : "VW Golf GTI Ultra Arm",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/vw-golf-gti/",
-    "id" : "415"
+    "id" : "415",
+    "photoURLs" : [
+      "https://action99.co.uk/wp-content/uploads/2019/06/golf-gti-ultra-arm-action-99-cars-movie-pursuit-vehicle.jpg"
+    ]
   },
   {
     "Category" : "Remote Heads",
@@ -10126,24 +10332,28 @@
     "Category" : "Tape",
     "Created Date" : "January 1, 2025 7:42 PM",
     "DescriptionText" : "The 2” PRO Gaff Cloth Tape is a versatile, PVC-free tape commonly used in the TV and film industry for securing cables, marking areas on set, and creating temporary fixes due to its strong adhesive and easy removal without leaving residue.",
-    "Last edited time" : "2025-09-27T17:26:31.428Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "PRO Tapes",
     "Name" : "2” PRO Gaff Cloth Tape (PVC Free)",
     "id" : "443",
     "photoURLs" : [
-      "https://gripkit.co.uk/_next/image?url=https%3A%2F%2Fassets.super.so%2Fc8ecefae-57de-4a58-b40a-aa72f5a10170%2Fimages%2Fbb4af4b1-2afb-4694-8705-e5136553cb55%2FScreenshot_2025-01-01_at_19.37.13.png&w=384&q=90"
+      "https://www.markertek.com/productImage/alternate-1/hi-res/BGT-60.JPG",
+      "https://www.markertek.com/productImage/alternate-2/hi-res/BGT-60.JPG",
+      "https://www.markertek.com/productImage/alternate-3/hi-res/BGT-60.JPG"
     ]
   },
   {
     "Category" : "Tape",
     "Created Date" : "January 1, 2025 7:36 PM",
     "DescriptionText" : "1” PRO Gaff Cloth Tape is a strong, versatile adhesive tape widely used in the TV and film industry for securing cables, marking sets, and repairing equipment without leaving residue. Its PVC-free composition makes it an eco-friendly choice for production environments.",
-    "Last edited time" : "2025-09-27T17:26:06.307Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "PRO Tapes",
     "Name" : "1” PRO Gaff Cloth Tape (PVC Free)",
     "id" : "444",
     "photoURLs" : [
-      "https://gripkit.co.uk/_next/image?url=https%3A%2F%2Fassets.super.so%2Fc8ecefae-57de-4a58-b40a-aa72f5a10170%2Fimages%2Fbb4af4b1-2afb-4694-8705-e5136553cb55%2FScreenshot_2025-01-01_at_19.37.13.png&w=384&q=90"
+      "https://www.markertek.com/productImage/alternate-1/hi-res/BGT1-60.JPG",
+      "https://www.markertek.com/productImage/alternate-2/hi-res/BGT1-60.JPG",
+      "https://www.markertek.com/productImage/alternate-3/hi-res/BGT1-60.JPG"
     ]
   },
   {
@@ -10223,13 +10433,15 @@
     "Category" : "Consumables",
     "Created Date" : "January 1, 2025 9:59 PM",
     "DescriptionText" : "Heavy Duty Metal Spring Clamps are robust tools used in the TV & Film industry for securing and holding various materials, such as backdrops and props, in place during production. Their strong grip ensures stability and prevents slippage, making them essential for set design and lighting setups. Available in 1, 2 and 3in jaw sizes.",
-    "Last edited time" : "2026-11-24T17:32:24.445Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Roughneck",
     "Name" : "Heavy Duty Metal Spring Clamps",
-    "WebsiteURL" : "https://roughneck-tools.com/en/products/woodworking-and-cutting-tools/clamps/heavy-duty-metal-spring-clamp/",
+    "WebsiteURL" : "https://www.roughneck-tools.com/products/heavy-duty-metal-spring-clamps",
     "id" : "449",
     "photoURLs" : [
-      "https://storage.googleapis.com/roughneck-tools/images/59760-BIG-Heavy_duty_met.width-1080.jpg?Expires=1759130734&GoogleAccessId=roughneck-tools%40olympia-tools.iam.gserviceaccount.com&Signature=Q9Wy2la%2BkxHT6VKtJfWtv0ej3Zl3A4%2B2ZkHme95ltVdgdxhhr117ZEglpQvRNxRPkQ893WeXzDEkLVN%2FAOeJQG0lkdHPdwlCGY4gkOgDX2OxNFeeubBNODmIK0A%2FqyA7PmtBUFuiu6qkq4LmyAHDoHZt3hkzZwCb2FgQxGDIbhRPRKxhXpbj3w%2Bwlg%2BqBD9Dkq163jvKzBszMngGCOzeSZQgim4rU2Je1zZybOzOE6k27EqaZp%2FLg%2BeTZg3AkprFi3ifmzCy4ftvesoBH5rIM2ULUsAUp3iXFGMijMBhPUmq6RWC6mpbt6WPwHPrylni1B0XC9F5O7FWw1sncX1sTQ%3D%3D"
+      "https://static.wixstatic.com/media/6672c3_2ff738a139bb4dc8acf37222ad56c358~mv2.jpg",
+      "https://static.wixstatic.com/media/6672c3_6a7ba33317d14352adf68fc043281b11~mv2.jpg",
+      "https://static.wixstatic.com/media/6672c3_74c208ab2c5644988c4b5cc31c9ad1af~mv2.jpg"
     ]
   },
   {
@@ -10364,13 +10576,13 @@
     "Category" : "Tape",
     "Created Date" : "January 1, 2025 7:41 PM",
     "DescriptionText" : "1” Gorilla Tape is a strong, versatile adhesive tape commonly used in the TV and film industry for securing props, cables, and set pieces, ensuring they stay in place during production.",
-    "Last edited time" : "2025-09-27T17:26:42.555Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Gorilla",
     "Name" : "1” Gorilla Tape",
     "WebsiteURL" : "https://uk.gorillaglue.com/gorilla-tape-black/",
     "id" : "459",
     "photoURLs" : [
-      "https://gripkit.co.uk/_next/image?url=https%3A%2F%2Fassets.super.so%2Fc8ecefae-57de-4a58-b40a-aa72f5a10170%2Fimages%2F0e46fb7b-b6d5-4bed-9871-7b6f71775667%2Fgorilla-tape-black-9m.png&w=384&q=90"
+      "https://cdn.prod.website-files.com/6a1024568ea3826f43cf0fc9/6a6398194960aede89db36e9_Product%20Picture%20Gorilla%20Handy%20Roll.avif"
     ]
   },
   {
@@ -10410,13 +10622,14 @@
     "Category" : "Stationary",
     "Created Date" : "January 1, 2025 9:43 PM",
     "DescriptionText" : "The Chalk Holder is a metal tool used in the TV & Film industry for holding chalk securely, allowing for precise marking on various surfaces during set design or scene blocking. Its sturdy design ensures that it can withstand the rigors of production environments.",
-    "Last edited time" : "2025-09-27T17:15:14.796Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Koh-I-Noor Hardtmuth",
     "Name" : "Chalk Holder",
     "WebsiteURL" : "https://eshop.koh-i-noor.eu/_c628126082161245/_c592069831691547/_c592069831692854/metal-chalk-holder-9-0-5343-black_p26659",
     "id" : "462",
     "photoURLs" : [
-      "https://eshop.koh-i-noor.eu/cache/img/5e0bdec47648f563ecaa6e2c127c7457-w900-2665953430N1P05KK.JPG"
+      "https://kohinoor.blob.core.windows.net/cms/ContentItems/2563_tuzka-mech-padaci-9-0-s-potiskem/images/WESPMD/53430n1p05kk.jpg",
+      "https://www.theonlinepencompany.com/cdn-cgi/imagedelivery/RFbwRvwKzoZDit1EJwFrSA/c2f91746-d912-4ddd-de50-1aecd0c75800/zoom"
     ]
   },
   {
@@ -10742,7 +10955,7 @@
     "Created Date" : "January 4, 2025 8:23 PM",
     "DescriptionText" : "The Tango II is a camera support device designed for stability and smooth movement in the TV and film industry. It features a payload capacity of 50kg and a roll range of +/- 45°, making it ideal for capturing dynamic shots while ensuring precise control.",
     "Height" : "2 1/4in",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-13T13:46:18.811Z",
     "Length (With Handle)" : "12 1/2in",
     "Manufacturers" : "Tangohead",
     "Min. Transport Required" : [
@@ -10755,9 +10968,15 @@
     "WebsiteURL" : "http://www.tangohead.com/tango2.html",
     "Width" : "8 3/4in",
     "id" : "479",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/tango-ii-0109c1f7f3.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/tango-ii-f9620cc84c.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/tango-ii-217cd2545b.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/tango-ii-144e6f62b3.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/tango-ii-69d7621473.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/tango-ii-faf750f3cd.heic"
+    },
     "photoURLs" : [
-      "https://www.tangohead.com/images/tango2/thumbs/t1.jpg",
-      "https://www.tangohead.com/images/tango2/thumbs/t7.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/tango-ii-69d7621473.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/tango-ii-217cd2545b.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/tango-ii-0109c1f7f3.jpg"
     ]
   },
   {
@@ -10774,7 +10993,7 @@
     "Fulcrum to Rear" : "8ft 4in",
     "Fulcrum to Short End" : "7ft 10in",
     "Height" : "7ft 1in",
-    "Last edited time" : "2026-12-12T18:57:46.828Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Length" : "16ft 2in",
     "Manufacturers" : "Louma",
     "Max. Column/Jib Height" : "7ft 3in",
@@ -10792,15 +11011,25 @@
     "WebsiteURL" : "https://louma.co.uk",
     "Width" : "4ft 11in",
     "id" : "480",
+    "pdfTitles" : [
+      "Brochure",
+      "Plan View"
+    ],
+    "pdfTypes" : [
+      "Brochure",
+      "Spec Sheet"
+    ],
+    "pdfURLs" : [
+      "https://louma.co.uk/wp-content/uploads/2019/01/Louma-2-A4-website.pdf",
+      "https://louma.co.uk/wp-content/uploads/2020/01/Louma-2-Dolly-Plan-View.pdf"
+    ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/louma-2-b3f915c6cf.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/louma-2-370d8b431f.heic"
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/louma-2-b3f915c6cf.jpg",
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/louma-2-4d1ac8cbe5.jpg",
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/louma-2-043c26b638.jpg",
-      "https://louma.co.uk/wp-content/uploads/2019/01/Louma-2-A4-website.pdf",
-      "https://louma.co.uk/wp-content/uploads/2020/01/Louma-2-Dolly-Plan-View.pdf"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/louma-2-043c26b638.jpg"
     ],
     "videoURLs" : [
       "https://youtu.be/zOCltrJMlRg"
@@ -10899,7 +11128,7 @@
     "Category" : "Camera Support",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "The Small Steadybag is a portable camera support designed for stabilizing handheld shots in the TV and film industry. It enhances shooting stability, allowing for smooth, professional-quality footage even in dynamic environments.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Visual Departures",
     "Min. Transport Required" : [
       "Car"
@@ -10907,7 +11136,8 @@
     "Name" : "Small Steadybag",
     "id" : "485",
     "photoURLs" : [
-      "https://www.panastoreonline.co.uk//img/product/PSC-SBAGII-SM-BLK-VISU_2-Z.jpg"
+      "https://cdn.shopify.com/s/files/1/0790/4611/5627/files/PSC-SBAGII-SM-BLK-VISU_2-Z.jpg",
+      "https://cdn.shopify.com/s/files/1/0790/4611/5627/files/PSC-SBAGII-SM-BLK-VISU_1-Z.jpg"
     ]
   },
   {
@@ -11271,7 +11501,7 @@
       "Crane Tech (lvl 2)"
     ],
     "DescriptionText" : "The Supertechno30+ is a telescopic crane used in the TV and film industry for capturing dynamic shots from elevated positions. It allows for smooth camera movement and positioning, enabling filmmakers to achieve creative angles and perspectives that enhance storytelling.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Supertechno",
     "Min. Transport Required" : [
       "Truck"
@@ -11284,7 +11514,9 @@
     "WebsiteURL" : "https://www.supertechno.com/supertechno-30",
     "id" : "505",
     "photoURLs" : [
-      "https://www.supertechno.com/upload/1272-0711566821.png"
+      "https://www.supertechno.com/img/1551-1406483409.webp",
+      "https://www.supertechno.com/img/1550-1406466913.webp",
+      "https://www.supertechno.com/img/1552-1406515615.webp"
     ]
   },
   {
@@ -11358,13 +11590,19 @@
       "Grip"
     ],
     "DescriptionText" : "Delta Track is a specialized track system used in film and television production to facilitate smooth camera movement. It requires grip equipment and is vital for achieving dynamic shots, particularly in scenes where camera mobility is essential.",
-    "Last edited time" : "2025-09-27T20:39:40.611Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Manufacturers" : "Arri",
     "Name" : "Delta Track",
     "Other Requirements" : [
       "Paganinis",
       "Wedges"
     ],
-    "id" : "511"
+    "WebsiteURL" : "https://www.arrirental.com/en/grip/dollies/hover-dolly",
+    "id" : "511",
+    "photoURLs" : [
+      "https://www.arrirental.com/resource/image/205998/landscape_ratio16x9/1160/653/34d9f4d62362f0050d21bf4412ecfdea/F6279F3223B77995AC0933E74BAA630E/hover-dolly-thumbnail-not-retouched.jpg",
+      "https://www.arrirental.com/resource/image/204130/landscape_ratio16x9/1280/720/feb2105c96c90e238e41242a7cc35e49/7D2A035BCD5C15A9E0B5282C1D30305A/hover-dolly-stage-image.jpg"
+    ]
   },
   {
     "Category" : "Tracking Vehicles",
@@ -11380,11 +11618,17 @@
   {
     "Category" : "Remote Heads",
     "Created Date" : "March 27, 2025 2:11 PM",
-    "DescriptionText" : "The Libra Mesh System is a wireless audio transmission solution used in the TV and film industry to facilitate high-quality sound communication between production teams and talent on set, ensuring clear and reliable audio capture during shoots.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "DescriptionText" : "Libra Mesh System, from Camera Revolution's Remote Heads, is a wireless transmission solution for Libra Remote Heads, fitted with antennas and cables.",
+    "Last edited time" : "2026-12-13T13:24:55.174Z",
     "Manufacturers" : "Camera Revolution",
     "Name" : "Libra Mesh System",
-    "id" : "514"
+    "id" : "514",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/libra-mesh-system-8b7a64609e.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/libra-mesh-system-2c010843f3.heic"
+    },
+    "photoURLs" : [
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/libra-mesh-system-8b7a64609e.jpg"
+    ]
   },
   {
     "Category" : "Camera Support",
@@ -11434,7 +11678,7 @@
       "Grip"
     ],
     "DescriptionText" : "Bazooka risers are camera support tools used in the TV and film industry to elevate cameras for high-angle shots, providing stability and flexibility during production. They typically require a grip crew for setup and are transported using a car.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Grip Factory Munich",
     "Min. Transport Required" : [
       "Car"
@@ -11446,8 +11690,7 @@
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/bazooka-risers-euro-ec4f8d6b66.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/bazooka-risers-euro-c223be672d.heic"
     },
     "photoURLs" : [
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/bazooka-risers-euro-ec4f8d6b66.jpg",
-      "New"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/bazooka-risers-euro-ec4f8d6b66.jpg"
     ]
   },
   {
@@ -12203,14 +12446,16 @@
       "GRIP ACCESS AND ONE-HANDED USE: Ergonomically designed grip rails and handles for easy one-handed use",
       "ANTI SLIP SURFACE PROTECTORS: Raised rubber profiles on the end caps helps protect against slipping and surface marking"
     ],
-    "Last edited time" : "2026-11-24T17:32:24.445Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Length" : "90cm",
     "Manufacturers" : "Stanley",
     "Name" : "FATMAX XTREME 90cm Box Beam Level",
     "WebsiteURL" : "https://www.stanleytools.co.uk/product/fmht43674-1/fatmax-xtreme-90cm-box-beam-level?tid=576261",
     "id" : "F376F621-F362-4D35-8194-30735CB0C74F",
     "photoURLs" : [
-      "https://www.stanleytools.co.uk/EMEA/PRODUCT/IMAGES/HIRES/FMHT43674-1/FMHT43674-1_2.jpg?resize=530x530"
+      "https://assets.stanleytools.co.uk/EMEA/PRODUCT/IMAGES/HIRES/WHITEBG/FMHT43674-1_2_1680.webp",
+      "https://assets.stanleytools.co.uk/EMEA/PRODUCT/IMAGES/HIRES/WHITEBG/FMHT43674-1_3_1680.webp",
+      "https://assets.stanleytools.co.uk/EMEA/PRODUCT/IMAGES/HIRES/WHITEBG/FMHT43674-1_1_1680.webp"
     ]
   },
   {
@@ -12252,13 +12497,13 @@
   {
     "Category" : "Tools & Storage",
     "Created Date" : "2025-09-27T23:00:52.382Z",
-    "Last edited time" : "2025-09-27T23:01:12.257Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "MRF",
     "Name" : "Track Barrow",
-    "WebsiteURL" : "https://appliedtruck.co.uk/film-tv-grip",
+    "WebsiteURL" : "https://appliedtruck.co.uk/film-tv-industry/",
     "id" : "6F69C096-8D04-492F-82F4-9726CFBBD817",
     "photoURLs" : [
-      "https://appliedtruck.co.uk/wp-content/uploads/2020/02/x.jpg"
+      "https://appliedtruck.co.uk/wp-content/uploads/2025/12/web-Photo-10-04-2025-10-45-55-co-flat.png"
     ]
   },
   {
@@ -12850,7 +13095,7 @@
       "Useable on any flat surface and in any location with a mounted board"
     ],
     "Height" : "55 mm",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Length" : "290 mm",
     "Manufacturers" : "P+S",
     "Max. Weight" : "33kg",
@@ -12870,7 +13115,8 @@
       "https://www.pstechnik.de/tpl/download/Brochure_Skater_products_0903_web.pdf"
     ],
     "photoURLs" : [
-      "https://www.sunbeltrentals.co.uk/remote.axd?https://SunbeltRentalsUK-Media.azureedge.net/media/ProductMedia/132125/ddd4373c482c4c818a5a43fb5fe20b78.jpg?format=webp&quality=99"
+      "https://SunbeltRentalsUK-Media.azureedge.net/media/ProductMedia/132125/ddd4373c482c4c818a5a43fb5fe20b78.jpg",
+      "https://www.ljud-bildmedia.se/prod/1004667.00/1004667.00_01.jpg"
     ]
   },
   {
@@ -15165,25 +15411,25 @@
   {
     "Category" : "Tools & Storage",
     "Created Date" : "2025-10-05T19:39:22.182Z",
-    "Last edited time" : "2025-10-05T19:40:31.066Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bondhus",
     "Name" : "Gorilla Grip Fold-up Metric Allen Keys (3-10mm)",
     "WebsiteURL" : "https://bondhus.co.uk/products/bondhus-gorilla-grip-hex-fold-up-metric-key-set-3-10mm-hex-hf6m?pr_prod_strat=e5_desc&pr_rec_id=f8ac6a722&pr_rec_pid=8945867292998&pr_ref_pid=8945857397062&pr_seq=uniform",
     "id" : "AA7BF08A-B4CF-4698-8B27-5E1B3C29AF07",
     "photoURLs" : [
-      "https://bondhus.co.uk/cdn/shop/files/12595_1400x1400.png?v=1715083231"
+      "https://bondhus.co.uk/cdn/shop/files/12595-10_1200x1200.jpg?v=1761664326"
     ]
   },
   {
     "Category" : "Tools & Storage",
     "Created Date" : "2025-10-05T19:41:12.131Z",
-    "Last edited time" : "2025-10-05T19:41:37.265Z",
+    "Last edited time" : "2026-12-13T13:41:25.758Z",
     "Manufacturers" : "Bondhus",
     "Name" : "Gorilla Grip Fold-up Imperial Allen Keys (3/16-3/8)",
-    "WebsiteURL" : "https://bondhus.co.uk/products/bondhus-gorilla-grip-hex-fold-up-metric-key-set-3-10mm-hex-hf6m?pr_prod_strat=e5_desc&pr_rec_id=f8ac6a722&pr_rec_pid=8945867292998&pr_ref_pid=8945857397062&pr_seq=uniform",
+    "WebsiteURL" : "https://bondhus.co.uk/products/bondhus-gorilla-grip-hex-fold-up-imperial-key-set-3-16-3-8-hex-hf5",
     "id" : "06E6AC6B-7F7F-44EF-A7C6-98097F36F917",
     "photoURLs" : [
-      "https://bondhus.co.uk/cdn/shop/files/12585_1400x1400.png?v=1715082838"
+      "https://cdn11.bigcommerce.com/s-4s9liwcv/images/stencil/original/products/85774/350995/bondhus_12585__53103.1535389207.jpg"
     ]
   },
   {
