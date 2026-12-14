@@ -4,19 +4,29 @@
   ],
   "counts" : {
     "added" : 0,
-    "removed" : 1,
-    "updated" : 0
+    "removed" : 0,
+    "updated" : 174
   },
   "date" : "2026-12-14",
   "notes" : [
 
   ],
   "removed" : [
-    "Proaim Skateboard Plus Kit For Doorway Dolly"
-  ],
-  "summary" : "Removed Proaim Skateboard Plus Kit For Doorway Dolly",
-  "updated" : [
 
   ],
-  "version" : "v2.0.10"
+  "summary" : "Updated Docz Foot Stabiliser; Updated Robin; Updated Super Falcon II; Updated Super Hawk Evolution; Updated Capinera Evolution; Updated Albatross; Updated Raptor Rickshaw 3; Updated 2” Gorilla Tape; and 166 more",
+  "updated" : [
+    "Docz Foot Stabiliser",
+    "Robin",
+    "Super Falcon II",
+    "Super Hawk Evolution",
+    "Capinera Evolution",
+    "Albatross",
+    "Raptor Rickshaw 3",
+    "2” Gorilla Tape",
+    "Mitchell Plate (male) to Modulus-X™",
+    "Mitchell Plate to Modulus-X™",
+    "… +164 more"
+  ],
+  "version" : "v2.0.11"
 }
