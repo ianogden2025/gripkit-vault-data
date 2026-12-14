@@ -6129,7 +6129,7 @@
       "Optional Matrix Adapter angles the camera in 45° steps",
       "Mitchell adapter available"
     ],
-    "Last edited time" : "2026-12-14T19:45:16.401Z",
+    "Last edited time" : "2026-12-14T20:02:01.134Z",
     "Manufacturers" : "Panther Europe",
     "Min. Transport Required" : [
       "Van"
@@ -6141,6 +6141,18 @@
     ],
     "WebsiteURL" : "https://www.panther.tv/p/foxy-pro",
     "id" : "212",
+    "pdfTitles" : [
+      "Manual",
+      "Brochure"
+    ],
+    "pdfTypes" : [
+      "Manual",
+      "Brochure"
+    ],
+    "pdfURLs" : [
+      "https://cdn.prod.website-files.com/66c4628200b7a480134830bb/67fcd924336c800623466453_Manual_Foxy_Pro_E.pdf",
+      "https://cdn.prod.website-files.com/66c4628200b7a480134830bb/68e39ade12c8cecc27fb1b0a_Foxy%20Pro%20Flyer.pdf"
+    ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/foxy-pro-0b93a1231b.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/foxy-pro-f9a4c21309.heic"
     },
@@ -6162,7 +6174,7 @@
       "All Foxy Pro crane parts fit it",
       "Arm sections come in 42.5, 85, 115 and 150 cm"
     ],
-    "Last edited time" : "2026-12-14T19:45:16.401Z",
+    "Last edited time" : "2026-12-14T20:02:01.134Z",
     "Manufacturers" : "Panther Europe",
     "Min. Transport Required" : [
       "Van"
@@ -6174,6 +6186,15 @@
     ],
     "WebsiteURL" : "https://www.panther.tv/p/foxy-pro",
     "id" : "213",
+    "pdfTitles" : [
+      "Spec Sheet"
+    ],
+    "pdfTypes" : [
+      "Spec Sheet"
+    ],
+    "pdfURLs" : [
+      "https://cdn.prod.website-files.com/66c4628200b7a480134830bb/67fcda050e17f23482a07630_Foxy%20Pro%20Air%20Quick%20Info.pdf"
+    ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/foxy-pro-air-d3775072de.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/foxy-pro-air-e66b50451f.heic"
     },
@@ -6796,11 +6817,19 @@
       "Crane Tech (lvl 2)"
     ],
     "DescriptionText" : "The Model 20, 21 and 22 jib arms can be used on all J.L. Fisher camera dollies. The Model 23 can be used on the Model 9 and 10 camera dollies with a center mount. They are smooth, quiet and easy to set up, with the J.L. Fisher reputation for being well constructed and easily maintained. All jib arms come complete with weight carts, leveling offsets and angle plates.",
+    "Features" : [
+      "Builds in 3 ft sections, to seven lengths",
+      "Only for the Model 9 and 10 dollies, not the 11",
+      "Needs Fisher’s Center Mount and 18 in heavy duty riser",
+      "Two experienced grips build it to full length in 10 minutes",
+      "Cables are set to length and colour-coded",
+      "Packs into its own utility cart, with four weight carts"
+    ],
     "Fulcrum to Long End" : "21ft",
     "Fulcrum to Rear (V1-V2)" : "4ft",
     "Fulcrum to Rear (V3-V7)" : "7ft",
     "Fulcrum to Short End" : "6ft",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-14T20:02:01.134Z",
     "Manufacturers" : "J.L. Fisher",
     "Max. Lens Height (Overslung)" : "20ft 7in",
     "Max. Weight" : "154kg",
@@ -6814,8 +6843,10 @@
       "Comms",
       "Remote Head"
     ],
-    "Payload (V1-V6)" : "85kg",
-    "Payload (V7)" : "60kg",
+    "Pan Range" : "360°",
+    "Payload (V1-V5)" : "200 lb",
+    "Payload (V6)" : "85kg",
+    "Payload (V7)" : "131 lb",
     "WebsiteURL" : "https://www.jlfisher.com/jibarms",
     "id" : "228",
     "pdfTitles" : [
@@ -11335,15 +11366,21 @@
       "Grip"
     ],
     "DescriptionText" : "The Small Adjustable Riser is a versatile camera support used in the TV and film industry to elevate cameras or lighting equipment. It allows for height adjustments between 35cm and 68cm, providing flexibility in positioning for various shooting angles.",
-    "Last edited time" : "2026-11-24T17:32:24.445Z",
+    "Features" : [
+      "Gas spring carries the load, so it’s raised by hand",
+      "Clamp lever locks it at any height",
+      "Two-stage column, with Euro fittings"
+    ],
+    "Last edited time" : "2026-12-14T20:02:01.134Z",
     "Manufacturers" : "Grip Factory Munich",
     "Max. Column/Jib Height" : "68cm",
     "Min. Column/Jib Height" : "35cm",
     "Min. Transport Required" : [
       "Car"
     ],
+    "Min. Weight" : "9.5 kg",
     "Name" : "Small Adjustable Riser",
-    "WebsiteURL" : "https://www.gripfactory.com/product/adjustable-gas-riser-small-35-68-cm",
+    "WebsiteURL" : "https://www.gripfactory.com/products/accessories/al-2319",
     "id" : "349",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/small-adjustable-riser-e3499c6244.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/small-adjustable-riser-f9bfc6409c.heic"
@@ -11359,15 +11396,21 @@
       "Grip"
     ],
     "DescriptionText" : "The Large Adjustable Riser is a versatile camera support used in the TV and film industry to elevate cameras to various heights, enhancing shot composition. It allows for adjustments between 50cm and 115cm, making it ideal for capturing dynamic angles and perspectives during filming.",
-    "Last edited time" : "2026-11-24T17:32:24.445Z",
+    "Features" : [
+      "Gas spring carries the load, so it’s raised by hand",
+      "Clamp lever locks it at any height",
+      "Two-stage column, with Euro fittings"
+    ],
+    "Last edited time" : "2026-12-14T20:02:01.134Z",
     "Manufacturers" : "Grip Factory Munich",
     "Max. Column/Jib Height" : "115cm",
     "Min. Column/Jib Height" : "50cm",
     "Min. Transport Required" : [
       "Car"
     ],
+    "Min. Weight" : "13.3 kg",
     "Name" : "Large Adjustable Riser",
-    "WebsiteURL" : "https://www.gripfactory.com/product/adjustable-gas-riser",
+    "WebsiteURL" : "https://www.gripfactory.com/products/accessories/al-2318",
     "id" : "350",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/large-adjustable-riser-ac80bd4929.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/large-adjustable-riser-f007b528b4.heic"
@@ -17611,18 +17654,27 @@
   },
   {
     "Category" : "Remote Systems",
-    "Column/Jib Travel" : "800 mm",
+    "Column/Jib Travel" : "780 mm",
     "Created Date" : "2025-09-27T20:42:25.579Z",
     "DescriptionText" : "Neo Column is a slim, light telescopic camera column made by Grip Factory Munich, with a carbon fibre body. It can run overslung or underslung and is built for quiet, smooth moves across film, broadcast, live events and content creation. It's a round olive-green column with a slotted mounting plate on top.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Features" : [
+      "Mitchell mount or cheese plate at the base",
+      "Takes GFM’s top inserts, or a Quick Lock Plate for remote heads",
+      "Runs on 48 V, from the mains or through a battery converter",
+      "Converter takes batteries from 18 to 45 V",
+      "Hand control sets height limits, speed and ramps",
+      "Full travel takes about 1.5 seconds"
+    ],
+    "Last edited time" : "2026-12-14T20:02:01.134Z",
     "Manufacturers" : "Grip Factory Munich",
-    "Max. Column/Jib Height" : "1400 mm",
-    "Min. Column/Jib Height" : "650 mm",
+    "Max. Column/Jib Height" : "1460 mm",
+    "Min. Column/Jib Height" : "680 mm",
     "Min. Weight" : "16kg",
     "Name" : "Neo Column",
-    "Outside Diameter" : "236 mm",
+    "Outside Diameter" : "240 mm",
     "Payload" : "32kg",
     "Speed" : "1m/s",
+    "WebsiteURL" : "https://www.gripfactory.com/products/neo-column",
     "id" : "589EDF8C-02A3-4CB0-BC9D-34592A036419",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/neo-column-35609c0acb.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/neo-column-ebe9216133.heic",
@@ -17639,11 +17691,18 @@
     "Category" : "Camera Support",
     "Created Date" : "2025-09-27T20:46:07.605Z",
     "DescriptionText" : "The GF-Tri Hat is a compact and versatile camera mounting solution, designed for maximum stability in minimal space. With its three foldable legs, the Tri Hat can be positioned securely in tight corners, on narrow platforms, or directly on the floor.\n \nEach leg is equipped with either a 48.3 mm (1 ½\") or a 42.4 mm (1 ¼\") clamp (Please select) allowing for quick and precise height adjustments. The base plate supports standard GFM inserts, including Mitchell, 150 mm, and 100 mm bowls, offering full compatibility with a wide range of camera heads.\n \nAll components are CNC-machined from high-grade aluminum and treated with GFM’s patented hard-coat anodizing for durability and long-lasting performance.",
-    "Last edited time" : "2025-09-27T20:47:19.340Z",
+    "Features" : [
+      "Takes Mitchell, 150 mm bowl or 100 mm bowl inserts",
+      "Clamps for 48.3 mm or 42.4 mm tube, chosen when you order",
+      "Mitchell version comes with three 15 cm tubes",
+      "Three legs, which fold"
+    ],
+    "Last edited time" : "2026-12-14T20:02:01.134Z",
     "Manufacturers" : "Grip Factory Munich",
     "Min. Weight" : "5kg",
     "Name" : "Tri-Hat",
     "Payload" : "100kg",
+    "WebsiteURL" : "https://www.gripfactory.com/products/camera-low-mounts/al-2700~1",
     "id" : "2BE5F44C-F72B-4AAD-9F97-0811302C2EA3",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/tri-hat-51bdd30ce6.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/tri-hat-5483e0d6ae.heic",
@@ -17663,10 +17722,19 @@
   {
     "Category" : "Camera Support",
     "Created Date" : "2025-09-27T20:48:07.187Z",
-    "DescriptionText" : "Each GF-Dual Offset Rig configuration includes a set of Height Adjusters. The 150 mm Bowl Top Mount comes with two large Height Adjusters, whereas Mitchell Plate & Mitchell 4-Way Plate come with two small Height Adjusters.\n \nAdditional Top Mounts (including a second set of Height Adjusters if required) are available on request.\n \nNote: Mitchell Top Mounts can be used with Height Adjusters or flat.",
-    "Last edited time" : "2025-09-27T20:48:59.928Z",
+    "DescriptionText" : "Dual Rotating Offset is an offset arm made by Grip Factory Munich, which turns at both ends. It sets the head off-centre, round an obstacle or hard against a wall.",
+    "Features" : [
+      "Both joints turn, and clamp solid",
+      "Mitchell plate or 150 mm bowl on top",
+      "Mitchell, Euro clamp or Euro adapter below",
+      "Height adjusters let it turn a full 360°",
+      "Sits flatter without the height adjusters"
+    ],
+    "Last edited time" : "2026-12-14T20:02:01.134Z",
     "Manufacturers" : "Grip Factory Munich",
+    "Min. Weight" : "7.7 kg",
     "Name" : "Dual Rotating Offset",
+    "WebsiteURL" : "https://www.gripfactory.com/products/camera-low-mounts/al-1350",
     "id" : "4F33CB5F-45D4-4A88-AC1E-24587FDC2F0A",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/dual-rotating-offset-66726c1240.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/dual-rotating-offset-3eeb1709fc.heic",
@@ -17787,19 +17855,33 @@
     "Created Date" : "2025-09-28T06:22:02.436Z",
     "DescriptionText" : "The Proaim Mitchell to Mitchell/Euro Mount 4-Way Leveller is an ideal choice to quickly and easily level your heavy camera setups with precision.\n\nPerfectly suited with Mitchell/Euro risers, tripods, bazooka, dollies, cranes, etc.\n\nHigh-Grade CNC Aluminum construction ensures secure fitting and carries payload up to 80kg / 176lb.\n\nThe versatile design comes with Mitchell and Euro/Elemac base mounts.\nThe hardened aluminum surface and ergonomic knurled knobs make the Mitchell 4 Way Leveller sturdy and easy to handle.\nThe Leveller can tilt up to the angle of 7°.\n\nThe Anti-Slip 4 Levelling Knobs assist in micro-levelling of the camera setup.\n\nPossibility of swivelling and Quick-Lock mechanism offers quick, easy and secure assembly.",
     "Features" : [
-      "Low-profile"
+      "Low-profile",
+      "Doesn’t fit OConnor heads",
+      "Mitchell on top, with Mitchell and Euro/Elemac bases",
+      "Four knobs level it, and a quick lock lets it swivel",
+      "Goes on risers, tripods, bazookas, dollies and cranes"
     ],
     "Height" : "65mm",
-    "Last edited time" : "2025-09-28T06:28:36.492Z",
+    "Last edited time" : "2026-12-14T20:02:01.134Z",
     "Manufacturers" : "ProAim",
+    "Min. Weight" : "3.22 kg",
     "Name" : "Four-Way Leveller (Mitchell & Euro)",
     "Other Requirements" : [
       "Low Profile Tie Down Screw"
     ],
     "Payload" : "80kg",
     "Tilt Range" : "7°",
-    "WebsiteURL" : "https://proaim.co.uk/collections/mitchell-mounts-risers/products/proaim-4-way-leveller-mitchell-to-mitchell",
+    "WebsiteURL" : "https://www.proaim.co.uk/products/proaim-4-way-camera-leveller-mitchell-to-mitchell-euro-mount",
     "id" : "31BDF388-4E65-40A7-A993-863A44EDA7E9",
+    "pdfTitles" : [
+      "Manual"
+    ],
+    "pdfTypes" : [
+      "Manual"
+    ],
+    "pdfURLs" : [
+      "https://www.proaim.co.uk/cdn/shop/files/Proaim-4-Way-Camera-Leveller-LV-4WAY-01.pdf?v=12494694496579495261"
+    ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/four-way-leveller-mitchell-euro-07ed27c0a7.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/four-way-leveller-mitchell-euro-3558142992.heic",
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/four-way-leveller-mitchell-euro-3806f64ba8.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/four-way-leveller-mitchell-euro-c932766a1d.heic"
@@ -17907,8 +17989,16 @@
     "Category" : "Camera Support",
     "Created Date" : "2025-09-28T06:31:14.063Z",
     "DescriptionText" : "Frame your shots quickly and freely with Proaim Mitchell Wedge Tilt Camera Mount - An ultimate tilt & level solution to position your camera.\n\nSmartly designed for over & under-slung tracking & static shots. It has an adjustable centre of gravity for optimum camera balance and a flexible tilt range of 0°-105° with secure locking at all angles. It gives you Dutch Tilt, Underslung shots with low-angle views and let you control your fluid head more than you usually can. Proaim Camera Mount is constructed of High-grade Aluminum that allows it to hold a 100kg / 220lb payload; it has enough strength to accommodate the tilt positioning of heavier setups.\n\nProaim Wedge Tilt Camera mount is compatible with industry-standard Mitchell fluid heads and Proaim Mitchell to Bowl adapters for mounting Bowl fluid heads.\nThe multiple free holes on the base plate make it highly compatible with the standard grip-cheese plate.\nThe base mount also adapts Proaim Mitchell Castle Nut for additional setup needs.",
+    "Features" : [
+      "Works over or underslung",
+      "Locks at any angle, with the angles marked on both sides",
+      "Centre of gravity adjusts, to balance the camera",
+      "Takes Mitchell heads, or bowl heads with Proaim’s adaptor",
+      "Base bolts to a cheese plate, through 10 mm holes 4 × 8 in apart",
+      "Castle nut for a Mitchell mount isn’t included"
+    ],
     "Height" : "87mm",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-14T20:02:01.134Z",
     "Length" : "227mm",
     "Manufacturers" : "ProAim",
     "Min. Weight" : "3.19kg",
@@ -17918,6 +18008,15 @@
     "WebsiteURL" : "https://proaim.co.uk/products/proaim-mitchell-wedge-tilt-camera-mount",
     "Width" : "178mm",
     "id" : "01C6576E-E0E4-42FC-BEC6-D4C6005E35FD",
+    "pdfTitles" : [
+      "Manual"
+    ],
+    "pdfTypes" : [
+      "Manual"
+    ],
+    "pdfURLs" : [
+      "https://www.proaim.co.uk/cdn/shop/files/Proaim-Mitchell-Wedge-Tilt-Camera-Mount-P-MTCL-WP.pdf?v=7781034733254688879"
+    ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mitchell-wedge-tilt-camera-mount-3ca230146b.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/mitchell-wedge-tilt-camera-mount-978ba91563.heic",
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mitchell-wedge-tilt-camera-mount-61759a2db1.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/mitchell-wedge-tilt-camera-mount-547059bc7e.heic",
@@ -17937,7 +18036,15 @@
   {
     "Category" : "Camera Support",
     "Created Date" : "2025-09-28T06:35:27.294Z",
-    "Last edited time" : "2026-11-24T17:32:24.445Z",
+    "DescriptionText" : "Tri-Hat is a hi-hat with three sliding arms and legs, made by Proaim. It’s used for low angles, and where uneven ground rules out a tripod.",
+    "Features" : [
+      "Mitchell base; 100 mm and 150 mm bowls are extras",
+      "Comes with three 5 in legs and three 9 in legs",
+      "Leg sizes mix, for steps, slopes or the back seat of a car",
+      "Any 42 mm tube can replace its legs, to go higher",
+      "Bubble level built in"
+    ],
+    "Last edited time" : "2026-12-14T20:02:01.134Z",
     "Manufacturers" : "ProAim",
     "Max. Height" : "11.5in",
     "Min. Height" : "3in",
@@ -17946,6 +18053,15 @@
     "Payload" : "80kg",
     "WebsiteURL" : "https://proaim.co.uk/products/proaim-mitchell-cyrus-hi-hat-scaffold-hi-hat-versatile-camera-support",
     "id" : "7EC76E93-7BF5-47AD-B7D1-1D79C0C88090",
+    "pdfTitles" : [
+      "Manual"
+    ],
+    "pdfTypes" : [
+      "Manual"
+    ],
+    "pdfURLs" : [
+      "https://www.proaim.co.uk/cdn/shop/files/Proaim-Mitchell-Cyrus-Hi-Hat-Versatile-Camera-Support-THT-MTCL-01_5f077350-9a74-4a26-aa7b-3681b09717b3.pdf?v=16229997732028657820"
+    ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/tri-hat-32b8d65684.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/tri-hat-6434c9ad4b.heic",
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/tri-hat-52f46959b7.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/tri-hat-4ed7a85949.heic",
@@ -17967,10 +18083,18 @@
       "Grip"
     ],
     "DescriptionText" : "When it comes to your filmmaking endeavors, there's no room for settling. Your setup and filming needs deserve spot-on solutions that leave no room for compromise. Presenting master shapeshifter— our Marcus Dolly that effortlessly shapes itself to maneuver it from a tight corner of the room or spread its wings to provide supreme support to a wide range of payloads. From Hi-Hat and Bazooka Base to Tripod Base, Skater & Track Dolly, this versatile companion excels in every role it undertakes.\n\nWith a Bazooka base featuring a robust Mitchell base and an additional Euro adapter base, our camera dolly seamlessly adapts to your filming setup. Whether you prefer using a Euro or Mitchell-based setup, our dolly gives you the freedom to choose.\n\nTrust in the Bazooka Dolly's robust design. It can shoulder a whopping 453kg/1000lb of camera gear, offering you the sturdiest platform for your setups so you can create with no limitation.\n\nMarcus Dolly boasts a robust three-leg design crafted from high-grade CNC aluminum, offering excellent strength and rigidity, meeting the highest performance and reliability standards for professional filmmakers.\n\nAchieve Hollywood-quality tracking shots effortlessly. Our detachable track wheels ensure your camera glides gracefully, capturing every moment with utmost precision.\n\nThe red-colored cam wheel is designed to handle minor track imperfections and inconsistencies in wheel placement on the track by covering up any slight differences in the CD, making sure everything glides along seamlessly.\n\nYou can easily attach your spiked feet tripods to our Marcus Dolly by utilizing our specially designed spiked feet, featuring the convenience of secure locks to firmly fasten those spiked feet in place and confidently anchor your setup.\n\nIf wheels are not your preferred choice, you have the option to use height-adjustable feet that ensure you get the perfect shot, even on uneven surfaces.\n\nUtilize the 48mm rod provision in an included adapter to easily incorporate extra accessories and tailor your dolly to suit your specific configuration, whether it's for navigating staircases or exploring many other creative possibilities. Note: You need the included adapter to attach feet or wheels to your Bazooka dolly.\n\nThe Marcus Dolly collapses effortlessly, making it easy to pack and transport. Plus, you won't need any tools to set up and operate this shape shifter.",
-    "Last edited time" : "2025-09-28T06:42:17.803Z",
+    "Features" : [
+      "Works as a hi-hat, bazooka base, tripod base, skater or track dolly",
+      "Mitchell base, with a Euro/Elemac adaptor",
+      "Comes with castors, track wheels and spike feet",
+      "Runs on 24.5 in track with 38 to 50.8 mm rails",
+      "Cam track wheel takes up small differences in the track",
+      "Sets up and collapses without tools"
+    ],
+    "Last edited time" : "2026-12-14T20:02:01.134Z",
     "Manufacturers" : "ProAim",
     "Min. Weight" : "23.26kg",
-    "Name" : "Bazooka Base",
+    "Name" : "Marcus Camera Dolly",
     "Other Requirements" : [
       "Bazooka Risers",
       "Head"
@@ -17978,6 +18102,15 @@
     "Payload" : "453kg",
     "WebsiteURL" : "https://proaim.co.uk/products/proaim-marcus-camera-dolly-with-mitchell-euro-elemac-adapter-base-for-bazooka-tripod",
     "id" : "40E8A4E3-D1A1-4F76-A9E0-30CE4FF4473E",
+    "pdfTitles" : [
+      "Manual"
+    ],
+    "pdfTypes" : [
+      "Manual"
+    ],
+    "pdfURLs" : [
+      "https://www.proaim.co.uk/cdn/shop/files/Proaim-Marcus-Camera-Dolly-DL-MRCS-01_7fa4ff83-3c0a-48f2-ae58-16b1c586f199.pdf?v=855709382883598983"
+    ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/bazooka-base-0e610d5d0b.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/bazooka-base-79a6bb9b69.heic",
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/bazooka-base-679a5dda88.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/bazooka-base-e6e44ad3d5.heic",
@@ -21813,7 +21946,12 @@
     "Category" : "Specialist Rigging",
     "Created Date" : "2025-10-04T12:27:27.608Z",
     "DescriptionText" : "Pump it until a red marker disappears to create an amazing bond to non porous surfaces.",
-    "Last edited time" : "2025-10-09T21:25:18.744Z",
+    "Features" : [
+      "Red marker on the pump shows when it’s tight",
+      "Heavy-duty cup, the largest of Matthews’ three sizes",
+      "For non-porous surfaces such as car bonnets and doors"
+    ],
+    "Last edited time" : "2026-12-14T20:02:01.134Z",
     "Manufacturers" : "Matthews Studio Equipment Inc",
     "Name" : "10in Vacuum Cup with Cheese Plate",
     "Outside Diameter" : "10in",
@@ -21830,12 +21968,26 @@
     "Category" : "Specialist Rigging",
     "Created Date" : "2025-10-04T12:28:27.174Z",
     "DescriptionText" : "Pump it until a red marker disappears to create an amazing bond to non porous surfaces.",
-    "Last edited time" : "2025-10-09T21:25:18.744Z",
+    "Features" : [
+      "Red marker on the pump shows when it’s tight",
+      "For non-porous surfaces such as car bonnets and doors"
+    ],
+    "Last edited time" : "2026-12-14T20:02:01.134Z",
     "Manufacturers" : "Matthews Studio Equipment Inc",
+    "Min. Weight" : "1 lb",
     "Name" : "6in Vacuum Cup w/ 3/8\"-16 Studs",
     "Outside Diameter" : "6in",
     "WebsiteURL" : "https://www.msegrip.com/collections/camera-support/products/pump-cup-6-suction-cup-w-3-8-16-studs",
     "id" : "775901B2-6E0C-45DE-B70B-E224F3C34CAF",
+    "pdfTitles" : [
+      "Brochure"
+    ],
+    "pdfTypes" : [
+      "Brochure"
+    ],
+    "pdfURLs" : [
+      "https://cdn.shopify.com/s/files/1/1723/9805/files/2023-matthews-catalog-46.pdf"
+    ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/6in-vacuum-cup-w-3-8-16-studs-0845d5951a.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/6in-vacuum-cup-w-3-8-16-studs-8fc3961893.heic"
     },
@@ -21847,12 +21999,26 @@
     "Category" : "Specialist Rigging",
     "Created Date" : "2025-10-04T12:30:25.423Z",
     "DescriptionText" : "Pump until the red marker disappears to create an amazing bond to nonporous surfaces such as car hoods and doors. Use in conjunction with the 4-Way Tilt Plate for interesting camera angles and a camera tie down strap to ensure proper safety precautions.",
-    "Last edited time" : "2025-10-09T21:25:18.744Z",
+    "Features" : [
+      "Red marker on the pump shows when it’s tight",
+      "Matthews says to add a tie-down strap for safety",
+      "Works with the 4-Way Tilt Plate for other camera angles"
+    ],
+    "Last edited time" : "2026-12-14T20:02:01.134Z",
     "Manufacturers" : "Matthews Studio Equipment Inc",
     "Name" : "6in Vacuum Cup with 5/8\" Pin",
     "Outside Diameter" : "6in",
     "WebsiteURL" : "https://www.msegrip.com/collections/vacuum-cups/products/pump-cup-6-vacuum-cup-with-5-8-pin",
     "id" : "8EA0FDAB-F302-4065-B6F9-A6C97088E651",
+    "pdfTitles" : [
+      "Brochure"
+    ],
+    "pdfTypes" : [
+      "Brochure"
+    ],
+    "pdfURLs" : [
+      "https://cdn.shopify.com/s/files/1/1723/9805/files/2023-matthews-catalog-46.pdf"
+    ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/6in-vacuum-cup-with-5-8-pin-888c635927.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/6in-vacuum-cup-with-5-8-pin-3e85c12894.heic"
     },
@@ -21864,12 +22030,26 @@
     "Category" : "Specialist Rigging",
     "Created Date" : "2025-10-04T12:31:11.257Z",
     "DescriptionText" : "Pump until the red marker disappears to create an amazing bond to nonporous surfaces such as car hoods and doors. Use in conjunction with the 4-Way Tilt Plate for interesting camera angles and a camera tie down strap to ensure proper safety precautions.",
-    "Last edited time" : "2025-10-09T21:25:18.744Z",
+    "Features" : [
+      "Red marker on the pump shows when it’s tight",
+      "Goes where the 6 in and 10 in cups are too big",
+      "Takes a light or a camera"
+    ],
+    "Last edited time" : "2026-12-14T20:02:01.134Z",
     "Manufacturers" : "Matthews Studio Equipment Inc",
     "Name" : "4.5in Vacuum Cup with 5/8\" Pin",
     "Outside Diameter" : "4.5in",
     "WebsiteURL" : "https://www.msegrip.com/collections/vacuum-cups/products/pump-cup-4-5-vacuum-cup-with-5-8-pin",
     "id" : "7B9ACDFD-0871-468B-93E5-DAECD8A20D7E",
+    "pdfTitles" : [
+      "Brochure"
+    ],
+    "pdfTypes" : [
+      "Brochure"
+    ],
+    "pdfURLs" : [
+      "https://cdn.shopify.com/s/files/1/1723/9805/files/2023-matthews-catalog-46.pdf"
+    ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/4-5in-vacuum-cup-with-5-8-pin-40436c7cec.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/4-5in-vacuum-cup-with-5-8-pin-c8e5ccb27b.heic"
     },
