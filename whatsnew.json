@@ -5,7 +5,7 @@
   "counts" : {
     "added" : 0,
     "removed" : 0,
-    "updated" : 539
+    "updated" : 16
   },
   "date" : "2026-12-14",
   "notes" : [
@@ -14,19 +14,19 @@
   "removed" : [
 
   ],
-  "summary" : "Updated Docz Foot Stabiliser; Updated Monopod (Alana); Updated Cheese Plate; Updated Short Double Joint Arm; Updated Medium Double Joint Arm; Updated Long Double Joint Arm; Updated Double El-bo Arm; Updated Angled El-bo Arm; and 531 more",
+  "summary" : "Updated Foxy Pro; Updated Foxy Pro Air; Updated Fisher 23 Arm; Updated Small Adjustable Riser; Updated Large Adjustable Riser; Updated Neo Column; Updated Tri-Hat; Updated Dual Rotating Offset; and 8 more",
   "updated" : [
-    "Docz Foot Stabiliser",
-    "Monopod (Alana)",
-    "Cheese Plate",
-    "Short Double Joint Arm",
-    "Medium Double Joint Arm",
-    "Long Double Joint Arm",
-    "Double El-bo Arm",
-    "Angled El-bo Arm",
-    "El-bo Arm",
-    "Arrihead 2",
-    "… +529 more"
+    "Foxy Pro",
+    "Foxy Pro Air",
+    "Fisher 23 Arm",
+    "Small Adjustable Riser",
+    "Large Adjustable Riser",
+    "Neo Column",
+    "Tri-Hat",
+    "Dual Rotating Offset",
+    "Four-Way Leveller (Mitchell & Euro)",
+    "Mitchell Wedge Tilt Camera Mount",
+    "… +6 more"
   ],
-  "version" : "v2.0.12"
+  "version" : "v2.0.13"
 }
