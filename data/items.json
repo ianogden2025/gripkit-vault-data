@@ -3,9 +3,14 @@
     "Category" : "Camera Support",
     "Created Date" : "April 6, 2025 11:44 AM",
     "DescriptionText" : "The Docz Foot Stabiliser is a camera support accessory designed to enhance stability and prevent camera shake during filming. It is used in the TV and film industry to provide a solid base for tripods or cameras on uneven surfaces, ensuring smooth and steady shots.",
-    "Last edited time" : "2026-02-15T11:15:13.264Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length (Folded)" : "16.5 cm",
     "Manufacturers" : "3 Legged Thing",
+    "Max. Height" : "8.5 cm",
+    "Min. Weight" : "0.532 kg",
     "Name" : "Docz Foot Stabiliser",
+    "Outside Diameter" : "29.5 cm",
+    "Payload" : "20 kg",
     "WebsiteURL" : "https://www.3leggedthing.com/uk/docz2.html",
     "id" : "622CBF08-AC39-4D82-942B-21CC46065EAA",
     "photoCutouts" : {
@@ -246,22 +251,28 @@
   },
   {
     "Category" : "Dollies",
+    "Column/Jib Travel" : "28.7in",
     "Created Date" : "January 14, 2025 11:43 PM",
     "Crew Required" : [
       "Dolly Grip (lvl 2)"
     ],
     "DescriptionText" : "Robin is a dolly used in the TV and film industry to create smooth camera movements during shots. It requires a Dolly Grip to operate and is equipped with a head and leveller for precise positioning, essential for achieving professional-quality footage.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "49in",
     "Manufacturers" : "Cinetech Italiana SRL",
+    "Max. Column/Jib Height" : "45.6in",
     "Min. Transport Required" : [
       "Van"
     ],
+    "Min. Weight" : "222lb",
     "Name" : "Robin",
     "Other Requirements" : [
       "Head",
       "Three or Four Way Leveller"
     ],
+    "Payload" : "132lb",
     "WebsiteURL" : "https://www.cinetech.it/robin/",
+    "Width" : "26.7in",
     "id" : "14",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/robin-b6b1853435.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/robin-a390eceb59.heic"
@@ -272,21 +283,29 @@
   },
   {
     "Category" : "Dollies",
+    "Column/Jib Travel" : "27.5in",
     "Created Date" : "January 14, 2025 11:42 PM",
     "Crew Required" : [
       "Dolly Grip (lvl 2)"
     ],
     "DescriptionText" : "The Super Falcon II is a professional camera dolly used in the TV and film industry for smooth and stable movement during shooting. It requires a dolly grip for operation and is typically transported in a van. It is essential for capturing dynamic shots and enhancing production quality.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Cinetech Italiana SRL",
+    "Max. Column/Jib Height" : "44.4in",
+    "Max. Length" : "45.6in",
+    "Max. Width" : "34.6in",
+    "Min. Column/Jib Height" : "16.9in",
     "Min. Transport Required" : [
       "Van"
     ],
+    "Min. Weight" : "328lb",
+    "Min. Width" : "20.4in",
     "Name" : "Super Falcon II",
     "Other Requirements" : [
       "Head",
       "Three or Four Way Leveller"
     ],
+    "Payload" : "131lb",
     "WebsiteURL" : "https://www.cinetech.it/www.cinetech.it/super-falcon-ii/",
     "id" : "15",
     "photoCutouts" : {
@@ -298,21 +317,29 @@
   },
   {
     "Category" : "Dollies",
+    "Column/Jib Travel" : "41.7in",
     "Created Date" : "January 14, 2025 11:40 PM",
     "Crew Required" : [
       "Dolly Grip (lvl 2)"
     ],
     "DescriptionText" : "The Super Hawk Evolution is a professional camera dolly used in the TV and film industry for smooth and controlled camera movement. It requires a dolly grip to operate and is typically transported using a van. This equipment is essential for achieving dynamic shots and enhancing the visual storytelling of productions.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "50.3in",
     "Manufacturers" : "Cinetech Italiana SRL",
+    "Max. Column/Jib Height" : "59.4in",
+    "Max. Width" : "38in",
+    "Min. Column/Jib Height" : "17.7in",
     "Min. Transport Required" : [
       "Van"
     ],
+    "Min. Weight" : "480lb",
+    "Min. Width" : "23.6in",
     "Name" : "Super Hawk Evolution",
     "Other Requirements" : [
       "Head",
       "Three or Four Way Leveller"
     ],
+    "Payload" : "198lb",
     "WebsiteURL" : "https://www.cinetech.it/super-hawk-evolution/",
     "id" : "16",
     "photoCutouts" : {
@@ -324,22 +351,29 @@
   },
   {
     "Category" : "Dollies",
+    "Column/Jib Travel" : "30.7in",
     "Created Date" : "January 14, 2025 11:39 PM",
     "Crew Required" : [
       "Dolly Grip (lvl 2)"
     ],
     "DescriptionText" : "The Capinera Evolution is a specialized dolly used in the TV and film industry for smooth camera movement. It allows for stable tracking shots and can be adjusted with a head and leveller to ensure precise positioning on set.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "49.6in",
     "Manufacturers" : "Cinetech Italiana SRL",
+    "Max. Column/Jib Height" : "42.9in",
+    "Min. Column/Jib Height" : "12in",
     "Min. Transport Required" : [
       "Van"
     ],
+    "Min. Weight" : "264lb",
     "Name" : "Capinera Evolution",
     "Other Requirements" : [
       "Head",
       "Three or Four Way Leveller"
     ],
+    "Payload" : "131lb",
     "WebsiteURL" : "https://www.cinetech.it/capinera-evolution/",
+    "Width" : "26.7in",
     "id" : "17",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/capinera-evolution-a1a143d64c.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/capinera-evolution-a54226ffaf.heic"
@@ -350,21 +384,29 @@
   },
   {
     "Category" : "Dollies",
+    "Column/Jib Travel" : "80 cm",
     "Created Date" : "January 14, 2025 11:35 PM",
     "Crew Required" : [
       "Dolly Grip (lvl 2)"
     ],
     "DescriptionText" : "The Albatross is a professional dolly used in the TV and film industry for smooth camera movement during shooting. It requires a Dolly Grip (lvl 2) for operation and is essential for creating dynamic shots while maintaining stability.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "110 cm",
     "Manufacturers" : "Cinetech Italiana SRL",
+    "Max. Column/Jib Height" : "115 cm",
+    "Max. Width" : "88 cm",
+    "Min. Column/Jib Height" : "35 cm",
     "Min. Transport Required" : [
       "Van"
     ],
+    "Min. Weight" : "150 kg",
+    "Min. Width" : "58 cm",
     "Name" : "Albatross",
     "Other Requirements" : [
       "Head",
       "Three or Four Way Leveller"
     ],
+    "Payload" : "60 kg",
     "WebsiteURL" : "https://www.cinetech.it/albatross/",
     "id" : "18",
     "photoCutouts" : {
@@ -399,10 +441,15 @@
     "Category" : "Rickshaw",
     "Created Date" : "January 14, 2025 11:52 PM",
     "DescriptionText" : "The Raptor Rickshaw 3 is a specialized vehicle used in the TV and film industry for transporting crew and equipment on set, particularly in outdoor locations where traditional vehicles may struggle. Its unique design allows for easy maneuverability and access in various environments, making it an essential tool for production teams.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Height (Handle at 45°)" : "35.4in",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length (Handle at 45°)" : "63in",
     "Manufacturers" : "Custom Easy",
     "Name" : "Raptor Rickshaw 3",
-    "WebsiteURL" : "https://customeasy.org/raptor-rickshaw-3",
+    "Payload" : "330lb",
+    "WebsiteURL" : "https://customeasy.org/raptor-rickshaw-faq",
+    "Width (With Fat Wheels)" : "39.4in",
+    "Width (With Mini Spoke Wheels)" : "31.49in",
     "id" : "20",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/raptor-rickshaw-3-0bd51666f8.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/raptor-rickshaw-3-9c03ccf3c1.heic"
@@ -624,10 +671,11 @@
     "Category" : "Tape",
     "Created Date" : "January 1, 2025 7:40 PM",
     "DescriptionText" : "2” Gorilla Tape is a heavy-duty adhesive tape used in the TV & Film industry for securing equipment, props, and set pieces. Its strong hold and versatility make it ideal for quick fixes and temporary bonds during production.",
-    "Last edited time" : "2025-09-27T17:26:43.982Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Gorilla",
     "Name" : "2” Gorilla Tape",
-    "WebsiteURL" : "https://uk.gorillaglue.com/gorilla-tape-black/",
+    "Operating Temperature" : "0 to 65.5 °C",
+    "WebsiteURL" : "https://uk.gorillaglue.com/products/gorilla-tape-black",
     "id" : "28",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/2-gorilla-tape-ddcff9062f.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/2-gorilla-tape-462bc755c1.heic"
@@ -643,8 +691,9 @@
       "Grip"
     ],
     "DescriptionText" : "The Mitchell Plate (male) to Modulus-X™ is a grip accessory used in the TV and film industry to securely attach cameras and equipment to modular rigging systems, facilitating versatile and stable setups for various shooting angles and configurations.",
-    "Last edited time" : "2025-10-06T18:55:25.303Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Grip Factory Munich",
+    "Min. Weight" : "2.3 kg",
     "Name" : "Mitchell Plate (male) to Modulus-X™",
     "WebsiteURL" : "https://www.gripfactory.com/product/mitchell-plate-male-to-modulus-x",
     "id" : "29",
@@ -661,8 +710,9 @@
     "Category" : "Modtruss/Modulus-X",
     "Created Date" : "July 26, 2025 11:01 AM",
     "DescriptionText" : "The Mitchell Plate to Modulus-X™ is an adapter used in the TV and film industry to connect camera equipment to Modulus-X rigging systems, ensuring stable and versatile mounting options for various filming setups.",
-    "Last edited time" : "2025-10-06T18:55:25.303Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Grip Factory Munich",
+    "Min. Weight" : "0.6 kg",
     "Name" : "Mitchell Plate to Modulus-X™",
     "WebsiteURL" : "https://www.gripfactory.com/product/mitchell-plate-to-modulus-x",
     "id" : "30",
@@ -679,8 +729,9 @@
     "Category" : "Modtruss/Modulus-X",
     "Created Date" : "July 26, 2025 11:00 AM",
     "DescriptionText" : "The Mitchell Riser for Modulus-X™ is a versatile support system used in the TV and film industry to elevate and stabilize lighting and camera equipment. It allows for precise positioning and adjustment, facilitating optimal angles and angles for shots, ensuring seamless production workflows.",
-    "Last edited time" : "2025-10-06T18:55:25.303Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Grip Factory Munich",
+    "Min. Weight" : "1 kg",
     "Name" : "Mitchell Riser for Modulus-X™",
     "WebsiteURL" : "https://www.gripfactory.com/product/mitchell-riser-for-modulus-x",
     "id" : "31",
@@ -700,9 +751,12 @@
       "Grip"
     ],
     "DescriptionText" : "The Modulus-X™ Rotary Adapter is a round adapter from Grip Factory Munich for the Modulus-X system, letting equipment mounted on it turn all the way round. Its face is drilled with both 5/8\" and M16 holes around a large central bore, so it joins Modulus-X to other grip hardware.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Grip Factory Munich",
+    "Min. Weight" : "5.3 kg",
     "Name" : "Modulus-X™ Rotary Adapter",
+    "Payload (Overslung)" : "800 kg",
+    "Payload (Underslung)" : "500 kg",
     "WebsiteURL" : "https://www.gripfactory.com/product/modulus-x-rotary-adapter",
     "id" : "32",
     "photoCutouts" : {
@@ -718,8 +772,9 @@
     "Category" : "Modtruss/Modulus-X",
     "Created Date" : "July 26, 2025 10:57 AM",
     "DescriptionText" : "The Counterweight Rod Plate for Modulus-X™ is a mounting plate used in the TV and film industry to securely attach counterweights to the Modulus-X rigging system, providing stability and balance for suspended equipment during production.",
-    "Last edited time" : "2025-10-06T18:55:25.303Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Grip Factory Munich",
+    "Min. Weight" : "5.9 kg",
     "Name" : "Counterweight Rod Plate for Modulus-X™",
     "WebsiteURL" : "https://www.gripfactory.com/product/counterweight-rod-plate-for-modulus-x",
     "id" : "33",
@@ -736,8 +791,9 @@
     "Category" : "Modtruss/Modulus-X",
     "Created Date" : "July 26, 2025 10:56 AM",
     "DescriptionText" : "The Scaffold Clamp Plate for Modulus-X™ is a specialized component used in the TV and film industry to securely attach and stabilize scaffolding structures, ensuring safety and reliability during the setup of lighting and camera equipment on set.",
-    "Last edited time" : "2025-10-06T18:55:25.303Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Grip Factory Munich",
+    "Min. Weight" : "1.6 kg",
     "Name" : "Scaffold Clamp Plate for Modulus-X™",
     "WebsiteURL" : "https://www.gripfactory.com/product/scaffold-clamp-plate-for-modulus-x",
     "id" : "34",
@@ -754,8 +810,9 @@
     "Category" : "Modtruss/Modulus-X",
     "Created Date" : "July 26, 2025 10:50 AM",
     "DescriptionText" : "The Levelling Leg for Modulus-X™ is an adjustable support leg used in the TV and film industry to stabilize and level modular staging and truss systems, ensuring safe and secure setups for lighting and equipment.",
-    "Last edited time" : "2025-10-06T18:55:25.303Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Grip Factory Munich",
+    "Min. Weight" : "2.5 kg",
     "Name" : "Levelling Leg for Modulus-X™",
     "WebsiteURL" : "https://www.gripfactory.com/product/levelling-leg-for-modulus-x",
     "id" : "35",
@@ -772,8 +829,9 @@
     "Category" : "Modtruss/Modulus-X",
     "Created Date" : "July 26, 2025 10:45 AM",
     "DescriptionText" : "Grip Factory Munich's 45º Plates are a pair of bent plates that bolt either side of two Modulus-X sections to join them at 45 degrees. They're used to build angled structures into camera and lighting rigs, and belong to the maker's range of Modulus-X fittings, alongside its Mitchell plates and scaffold clamp plate.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Grip Factory Munich",
+    "Min. Weight" : "3.2 kg",
     "Name" : "45º Plates for Modulus-X™",
     "WebsiteURL" : "https://www.gripfactory.com/product/45-plates-for-modulus-x",
     "id" : "36",
@@ -795,8 +853,9 @@
       "Grip"
     ],
     "DescriptionText" : "The Turntable Rig Set for Modulus-X™ is a specialized equipment setup used in the TV and film industry to create smooth, controlled camera movements for dynamic shots. It allows filmmakers to achieve precise rotations and angles, enhancing the visual storytelling in scenes.",
-    "Last edited time" : "2025-09-27T17:05:38.719Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Grip Factory Munich",
+    "Min. Weight" : "8 kg",
     "Name" : "Turntable Rig Set for Modulus-X™",
     "WebsiteURL" : "https://www.gripfactory.com/product/turntable-rig-set-for-modulus-x",
     "id" : "37",
@@ -859,9 +918,13 @@
     "Category" : "Levelling Heads",
     "Created Date" : "April 6, 2025 10:46 AM",
     "DescriptionText" : "The Levelling Base is a crucial accessory in the TV & Film industry, used to stabilize and level equipment such as cameras and lights on uneven surfaces, ensuring precise positioning and alignment for optimal shot quality.",
-    "Last edited time" : "2025-09-27T16:29:28.894Z",
+    "Height" : "75 mm",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "gripfilm.com",
+    "Min. Weight" : "1.25 kg",
     "Name" : "Levelling Base",
+    "Payload" : "30 kg",
+    "Tilt Range" : "30°",
     "WebsiteURL" : "https://gripfilm.com/collections/leveling-base/products/leveling-base",
     "id" : "40",
     "photoCutouts" : {
@@ -884,10 +947,13 @@
       "High strength aluminium alloy",
       "Black anodized"
     ],
-    "Last edited time" : "2025-10-06T18:55:25.303Z",
+    "Height" : "19 mm",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "152 mm",
     "Manufacturers" : "gripfilm.com",
     "Name" : "Cheese Plate for ModulusX/ ModTtruss",
     "WebsiteURL" : "https://gripfilm.com/collections/chesse-plate-modulusx-modtruss-accessories/products/chesse-plate-modulusx-modtruss",
+    "Width" : "152 mm",
     "id" : "41",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/cheese-plate-for-modulusx-modttruss-8818e656bc.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/cheese-plate-for-modulusx-modttruss-382671571b.heic",
@@ -1099,10 +1165,13 @@
     "Category" : "Specialist Rigging",
     "Created Date" : "April 26, 2025 7:23 PM",
     "DescriptionText" : "The Mini Rigging Kit is the compact version of gripfilm.com's 16 millimetre rigging kit, for mounting cameras and lights on set. A single wheeled hard case with red foam holds clamps, fittings and boxes of small parts, alongside a set of black tubes in graduated lengths.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Height (Case)" : "279 mm",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length (Case)" : "832 mm",
     "Manufacturers" : "gripfilm.com",
     "Name" : "16mm (5/8) Mini Rigging Kit",
     "WebsiteURL" : "https://gripfilm.com/products/16mm-5-8-mini-rigging-kit",
+    "Width (Case)" : "466 mm",
     "id" : "48",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/16mm-5-8-mini-rigging-kit-633efede92.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/16mm-5-8-mini-rigging-kit-03e4bffa8b.heic",
@@ -1146,15 +1215,20 @@
     "Category" : "Sliders",
     "Created Date" : "January 19, 2025 2:34 PM",
     "DescriptionText" : "The GF-Slider Motor is a precision motor used in the TV and film industry to control slider movements, enabling smooth and dynamic camera tracking shots. It enhances production quality by allowing for automated, repeatable camera movements that contribute to professional cinematography.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "KFX Technology",
+    "Max. Speed" : "460 mm/sec",
+    "Min. Speed" : "1 mm/sec",
     "Min. Transport Required" : [
       "Car"
     ],
+    "Min. Weight" : "1 kg",
     "Name" : "GF-Slider Motor",
     "Other Requirements" : [
       "GF-Slider"
     ],
+    "Payload (20° Incline)" : "15 kg",
+    "Payload (Horizontal)" : "60 kg",
     "WebsiteURL" : "https://www.kfxtechnology.com/gfm-slider-motor/",
     "id" : "50",
     "photoCutouts" : {
@@ -1171,15 +1245,19 @@
     "Category" : "Sliders",
     "Created Date" : "January 15, 2025 1:58 PM",
     "DescriptionText" : "The Heavy Duty Ronford Baker Slider Motor is a specialized motor designed for use with Ronford Baker sliders in the TV and film industry. It enables smooth camera movement along a track, facilitating dynamic shots and enhancing production quality.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "KFX Technology",
+    "Max. Speed" : "50 cm/sec",
+    "Min. Speed" : "0.1 cm/sec",
     "Min. Transport Required" : [
       "Car"
     ],
+    "Min. Weight" : "4.2 kg",
     "Name" : "Heavy Duty Ronford Baker Slider Motor",
     "Other Requirements" : [
       "Ronford Baker Slider"
     ],
+    "Payload (Horizontal)" : "100 kg",
     "WebsiteURL" : "https://www.kfxtechnology.com/slider-motor-2-2/",
     "id" : "51",
     "photoCutouts" : {
@@ -1196,10 +1274,23 @@
       "Tech"
     ],
     "DescriptionText" : "Titan X is a motion control system used in the TV and film industry to achieve precise camera movements and automation. It allows filmmakers to create complex shots with repeatable precision, enhancing visual storytelling through advanced motion techniques.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Fulcrum to Long End" : "9.73 m",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "4.8 m",
     "Manufacturers" : "Mark Roberts Motion Control",
+    "Max. Lens Height" : "9.35 m",
+    "Max. Track Length" : "18 m",
+    "Min. Lens Height" : "0.25 m",
+    "Min. Weight" : "3572 kg",
     "Name" : "Titan X",
+    "Pan Range (Arm)" : "±360°",
+    "Pan Range (Head)" : "Unlimited",
+    "Payload" : "45 kg",
+    "Roll Range (Head)" : "Unlimited",
+    "Speed (At Camera)" : "5 m/s",
+    "Tilt Range (Head)" : "Unlimited",
     "WebsiteURL" : "https://www.mrmoco.com/motion-control/titan-x/",
+    "Width" : "2.11 m",
     "id" : "52",
     "photoKinds" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/titan-x-afc623609d.png" : "Spec Drawing"
@@ -1210,16 +1301,33 @@
     ]
   },
   {
+    "Arm Travel" : "6.9 m",
     "Category" : "Motion Control",
     "Created Date" : "January 14, 2025 9:18 PM",
     "Crew Required" : [
       "Tech"
     ],
     "DescriptionText" : "Titan is a motion control system used in the TV and film industry for precise camera movements and automation, enabling complex shots and seamless visual effects.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Fulcrum to Long End" : "9.06 m",
+    "Fulcrum to Short End" : "2.16 m",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length (With Head)" : "4.84 m",
+    "Length (Without Head)" : "4.2 m",
     "Manufacturers" : "Mark Roberts Motion Control",
+    "Max. Lens Height" : "8.7 m",
+    "Min. Height (With Track)" : "2.49 m",
+    "Min. Height (Without Track)" : "2.37 m",
     "Name" : "Titan",
+    "Pan Range (Arm)" : "Unlimited",
+    "Pan Range (Head)" : "Unlimited",
+    "Payload" : "45 kg",
+    "Roll Range (Head)" : "Unlimited",
+    "Speed (Arm Extend)" : "1.2 m/s",
+    "Speed (Track)" : "1.1 m/s",
+    "Tilt Range (Arm)" : "±45°",
+    "Tilt Range (Head)" : "290°",
     "WebsiteURL" : "https://www.mrmoco.com/motion-control/titan/",
+    "Width (Without Counterweights)" : "1.27 m",
     "id" : "53",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/titan-5851abd730.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/titan-f50adbe1e7.heic"
@@ -1236,16 +1344,27 @@
     ]
   },
   {
+    "Axis" : "8",
     "Category" : "Motion Control",
     "Created Date" : "January 14, 2025 9:17 PM",
     "Crew Required" : [
       "Tech"
     ],
     "DescriptionText" : "Talos is a motion control system used in the TV and film industry to create precise camera movements and automate complex shots, enhancing visual storytelling and production efficiency.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Fulcrum to Long End" : "2.15 m",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Mark Roberts Motion Control",
+    "Max. Lens Height" : "3.4 m",
+    "Max. Lens Height (Underslung)" : "2.5 m",
     "Name" : "Talos",
+    "Pan Range (Arm)" : "Unlimited",
+    "Pan Range (Head)" : "Unlimited",
+    "Payload" : "40 kg",
+    "Speed (Lift)" : "1 m/s",
+    "Speed (Track)" : "3 m/s",
+    "Tilt Range (Head)" : "Unlimited",
     "WebsiteURL" : "https://www.mrmoco.com/motion-control/talos/",
+    "Width" : "706 mm",
     "id" : "54",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/talos-0f1cd5315b.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/talos-7d10040931.heic",
@@ -1290,15 +1409,27 @@
     ]
   },
   {
+    "Arm Travel" : "1 m",
     "Category" : "Motion Control",
     "Created Date" : "January 14, 2025 9:15 PM",
     "Crew Required" : [
       "Tech"
     ],
     "DescriptionText" : "Milo is a motion control system used in the TV and film industry to achieve precise camera movements and automated shots, enhancing the creative possibilities for filmmakers and allowing for complex visual effects and seamless transitions.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Fulcrum to Long End" : "3.09 m",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Mark Roberts Motion Control",
+    "Max. Lens Height" : "4.1 m",
+    "Max. Lens Height (Long Arm)" : "6 m",
     "Name" : "Milo",
+    "Pan Range (Arm)" : "Unlimited",
+    "Pan Range (Head)" : "Unlimited",
+    "Payload" : "35 kg",
+    "Roll Range (Head)" : "Unlimited",
+    "Speed (Arm Extend)" : "38 cm/s",
+    "Speed (Track)" : "2 m/s",
+    "Tilt Range (Arm)" : "±45°",
+    "Tilt Range (Head)" : "290°",
     "WebsiteURL" : "https://www.mrmoco.com/motion-control/milo/",
     "id" : "56",
     "photoCutouts" : {
@@ -1313,15 +1444,32 @@
     ]
   },
   {
+    "Arm Travel" : "1 m",
     "Category" : "Motion Control",
     "Created Date" : "January 14, 2025 9:13 PM",
     "Crew Required" : [
       "Tech"
     ],
     "DescriptionText" : "Super Milo is a motion control system used in the TV and film industry for creating precise and repeatable camera movements. It allows filmmakers to achieve complex shots and visual effects, enhancing the storytelling experience through advanced automation.",
-    "Last edited time" : "2025-09-27T16:55:12.237Z",
+    "Fulcrum to Long End" : "3.1 m",
+    "Fulcrum to Long End (Long Arm)" : "6.1 m",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Mark Roberts Motion Control",
+    "Max. Lens Height" : "4.1 m",
+    "Max. Lens Height (Long Arm)" : "6.1 m",
+    "Max. Weight" : "1456 kg",
+    "Min. Lens Height" : "-0.75 m",
+    "Min. Weight" : "856 kg",
     "Name" : "Super Milo",
+    "Pan Range (Arm)" : "Unlimited",
+    "Pan Range (Head)" : "Unlimited",
+    "Payload" : "35 kg",
+    "Roll Range (Head)" : "Unlimited",
+    "Speed (Arm Extend)" : "0.8 m/s",
+    "Speed (Track and Rotate)" : "5 m/s",
+    "Speed (Track)" : "3 m/s",
+    "Tilt Range (Arm)" : "±45°",
+    "Tilt Range (Head)" : "Unlimited",
     "WebsiteURL" : "https://www.mrmoco.com/motion-control/super-milo/",
     "id" : "57",
     "photoCutouts" : {
@@ -1341,9 +1489,18 @@
       "Tech"
     ],
     "DescriptionText" : "The Bolt JR+ is a compact motion control system used in the TV and film industry for precise camera movements and automation. It allows for smooth tracking shots and complex camera moves, enhancing production quality and creativity in filmmaking.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Fulcrum to Long End" : "1.5 m",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Mark Roberts Motion Control",
+    "Max. Lens Height" : "2.5 m",
+    "Min. Lens Height" : "0 m",
+    "Min. Weight" : "318 kg",
     "Name" : "Bolt JR+",
+    "Pan Range (Arm)" : "±190°",
+    "Payload" : "10 kg",
+    "Speed (Arm and Track)" : "11 m/s",
+    "Speed (Arm)" : "6 m/s",
+    "Speed (Track)" : "5 m/s",
     "WebsiteURL" : "https://www.mrmoco.com/motion-control/bolt-jr-plus/",
     "id" : "58",
     "photoCutouts" : {
@@ -1361,15 +1518,25 @@
     ]
   },
   {
+    "Axis" : "6",
     "Category" : "Motion Control",
     "Created Date" : "January 14, 2025 9:12 PM",
     "Crew Required" : [
       "Tech"
     ],
     "DescriptionText" : "The Bolt is a motion control system used in the TV and film industry to create precise and repeatable camera movements, enhancing dynamic shots and visual storytelling. It allows filmmakers to automate complex camera moves, ensuring consistency and creativity in their productions.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Fulcrum to Long End" : "2 m",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Mark Roberts Motion Control",
+    "Max. Lens Height" : "3.5 m",
+    "Min. Lens Height" : "0 m",
+    "Min. Weight" : "600 kg",
     "Name" : "Bolt",
+    "Pan Range (Arm)" : "±160°",
+    "Payload" : "20 kg",
+    "Speed (Arm and Track)" : "12 m/s",
+    "Speed (Arm)" : "7 m/s",
+    "Speed (Track)" : "5 m/s",
     "WebsiteURL" : "https://www.mrmoco.com/motion-control/bolt/",
     "id" : "59",
     "photoCutouts" : {
@@ -1411,15 +1578,24 @@
     ]
   },
   {
+    "Axis (On Track)" : "7",
     "Category" : "Motion Control",
     "Created Date" : "January 14, 2025 9:08 PM",
     "Crew Required" : [
       "Tech"
     ],
     "DescriptionText" : "Cinebot Max is an advanced motion control system used in the TV and film industry for precise camera movements. It allows filmmakers to achieve complex shots with smooth, repeatable motion, enhancing the creative possibilities in cinematography.",
-    "Last edited time" : "2025-09-27T16:57:32.626Z",
+    "Fulcrum to Long End" : "1.75 m",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Mark Roberts Motion Control",
+    "Max. Lens Height (On Track)" : "3.2 m",
+    "Min. Lens Height" : "0 m",
     "Name" : "Cinebot Max",
+    "Pan Range (Arm)" : "±360°",
+    "Payload" : "20 kg",
+    "Speed (Arm and Track)" : "5.6 m/s",
+    "Speed (Arm)" : "3.6 m/s",
+    "Speed (Track)" : "2 m/s",
     "WebsiteURL" : "https://www.mrmoco.com/motion-control/cinebot-max/",
     "id" : "61",
     "photoCutouts" : {
@@ -1532,9 +1708,15 @@
     "Category" : "Camera Support",
     "Created Date" : "February 21, 2025 1:47 PM",
     "DescriptionText" : "The Matthews Lazy Suzy is a rotating camera support designed for smooth panning and tilting movements in film and TV production. It allows for dynamic shots by enabling cameras to rotate around a central point, enhancing creative flexibility and fluidity in capturing scenes.",
-    "Last edited time" : "2025-10-09T21:25:18.744Z",
+    "Height (With Mitchell Riser)" : "5.25in",
+    "Height (Without Mitchell Riser)" : "2.75in",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Matthews Studio Equipment Inc",
+    "Max. Weight" : "13lb",
+    "Min. Weight" : "11lb",
     "Name" : "Matthews Lazy Suzy",
+    "Operating Temperature" : "-40°F to 180°F",
+    "Payload" : "70lb",
     "WebsiteURL" : "https://www.msegrip.com/products/lazy-suzy?srsltid=AfmBOoozADrn1otEDLk8nnlpnGrd-rHi8muGZQBQcnzhgx3uay72T9dj",
     "id" : "65",
     "photoCutouts" : {
@@ -1640,17 +1822,30 @@
     ]
   },
   {
+    "Arm Travel" : "8.35 m",
     "Category" : "Telescopic Cranes",
+    "Column/Jib Travel" : "0.45 m",
     "Created Date" : "January 18, 2025 2:50 PM",
     "Crew Required" : [
       "2x Crane Grips (lvl 3)",
       "Crane Tech (lvl 2)"
     ],
     "DescriptionText" : "The MB35 is a telescopic crane used in the TV and film industry for lifting and positioning heavy equipment and cameras on set, enabling dynamic shots and smooth camera movements.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Fulcrum to Long End" : "10.5 m",
+    "Fulcrum to Rear" : "2.4 m",
+    "Height" : "1.95 m",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "4.45 m",
     "Manufacturers" : "MovieBird",
+    "Max. Lens Height (Overslung)" : "9.8 m",
+    "Max. Lens Height (Underslung)" : "8.8 m",
+    "Max. Weight" : "1880 kg",
     "Name" : "MB35",
+    "Payload" : "80 kg",
+    "Speed" : "2.05 m/s",
+    "Tilt Range" : "+45°",
     "WebsiteURL" : "https://moviebird.com/cranes-2/crane-mb35-3/",
+    "Width" : "1.55 m",
     "id" : "70",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mb35-0224e5fca3.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/mb35-ebccfe64f4.heic"
@@ -1715,9 +1910,10 @@
     "Category" : "Levelling Heads",
     "Created Date" : "April 6, 2025 10:43 AM",
     "DescriptionText" : "The Magic Ball is a versatile levelling head used in the TV and film industry to provide smooth and precise camera positioning. It allows for quick adjustments and stabilization on uneven surfaces, making it essential for achieving dynamic shots and maintaining the perfect angle during filming.",
-    "Last edited time" : "2025-09-27T16:30:19.106Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Novoflex",
     "Name" : "Magic Ball",
+    "Payload" : "22lb",
     "WebsiteURL" : "https://novoflex.co.uk/magicball-ballhead/",
     "id" : "72",
     "photoCutouts" : {
@@ -1830,8 +2026,9 @@
     "Category" : "Camera Support",
     "Created Date" : "January 18, 2025 3:08 PM",
     "DescriptionText" : "The Quick Change Portrait Plate is a camera support accessory used in the TV and film industry to facilitate rapid switching between landscape and portrait orientations for mounted cameras, ensuring efficient shooting setups during production.",
-    "Last edited time" : "2026-02-15T13:07:02.367Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Ratworks Engineering",
+    "Min. Weight" : "0.96 kg",
     "Name" : "Quick Change Portrait Plate",
     "Other Requirements" : [
       "Quick Release Plate"
@@ -2262,8 +2459,10 @@
       "Grip"
     ],
     "DescriptionText" : "The TwinTube Track is a slider system used in TV and film production to enable smooth camera movement along a predetermined path, enhancing the visual storytelling by providing dynamic shots and stable tracking.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "SolidGripSystems",
+    "Max. Length" : "300 cm",
+    "Min. Length" : "80 cm",
     "Name" : "TwinTube Track",
     "WebsiteURL" : "https://solidgripsystems.eu/product/twintube-2/",
     "id" : "108",
@@ -2339,10 +2538,12 @@
       "Dolly Grip (lvl 2)"
     ],
     "DescriptionText" : "The Centrefold BarTrack is a 2ft 6in track system used in the TV and film industry to facilitate smooth camera movements, particularly for dolly shots. It allows for precise tracking and stability during filming, enhancing the production quality.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "80 cm",
     "Manufacturers" : "SolidGripSystems",
     "Name" : "Centrefold BarTrack (2ft 6in)",
     "WebsiteURL" : "https://solidgripsystems.eu/product/centerfold-bartrack/",
+    "Width" : "710 mm",
     "id" : "112",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/centrefold-bartrack-2ft-6in-52aa0ac236.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/centrefold-bartrack-2ft-6in-cc98afcdb8.heic"
@@ -2358,10 +2559,12 @@
       "Dolly Grip (lvl 2)"
     ],
     "DescriptionText" : "The Centrefold BarTrack is a 3ft 2in track system used in the TV and film industry to facilitate smooth camera movement. It is essential for creating dynamic shots, allowing for precise dolly movements that enhance the visual storytelling of a production.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "100 cm",
     "Manufacturers" : "SolidGripSystems",
     "Name" : "Centrefold BarTrack (3ft 2in)",
     "WebsiteURL" : "https://solidgripsystems.eu/product/centerfold-bartrack/",
+    "Width" : "710 mm",
     "id" : "113",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/centrefold-bartrack-2ft-6in-52aa0ac236.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/centrefold-bartrack-2ft-6in-cc98afcdb8.heic"
@@ -2377,10 +2580,12 @@
       "Dolly Grip (lvl 2)"
     ],
     "DescriptionText" : "The Centrefold BarTrack (5ft) is a track system used in TV and film production to facilitate smooth camera movements. It is designed for use by a Dolly Grip (level 2) to enhance the stability and fluidity of shots, allowing for dynamic filming techniques.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "150 cm",
     "Manufacturers" : "SolidGripSystems",
     "Name" : "Centrefold BarTrack (5ft)",
     "WebsiteURL" : "https://solidgripsystems.eu/product/centerfold-bartrack/",
+    "Width" : "710 mm",
     "id" : "114",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/centrefold-bartrack-2ft-6in-52aa0ac236.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/centrefold-bartrack-2ft-6in-cc98afcdb8.heic"
@@ -2396,10 +2601,12 @@
       "Dolly Grip (lvl 2)"
     ],
     "DescriptionText" : "The Centrefold BarTrack (8ft) is a specialized track system used in the TV and film industry to facilitate smooth camera movements. It allows for dynamic dolly shots and is essential for achieving professional-quality cinematography.",
-    "Last edited time" : "2025-09-27T20:33:50.431Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "230 cm",
     "Manufacturers" : "SolidGripSystems",
     "Name" : "Centrefold BarTrack (8ft)",
     "WebsiteURL" : "https://solidgripsystems.eu/product/centerfold-bartrack/",
+    "Width" : "710 mm",
     "id" : "115",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/centrefold-bartrack-2ft-6in-52aa0ac236.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/centrefold-bartrack-2ft-6in-cc98afcdb8.heic"
@@ -3104,10 +3311,10 @@
       "Crane Tech (lvl 2)"
     ],
     "DescriptionText" : "The 32’ Hydrascope is a Chapman/Leonard telescopic camera crane, between the 20’ Hydrascope and the 40’ Hydrascope in the range. It carries a stabilised remote head for sweeping, elevated moves, and can be mounted on a driveable Chapman base with crew seats. Chapman/Leonard also offer it with sliding weights.",
-    "Fulcrum to Long End" : "33ft",
+    "Fulcrum to Long End" : "32ft",
     "Fulcrum to Rear" : "8ft 8in",
     "Fulcrum to Short End" : "9ft",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Length" : "6ft 2.5in",
     "Length (With Outriggers)" : "6ft 8in",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
@@ -3300,14 +3507,21 @@
     ]
   },
   {
+    "Arm Travel" : "4ft 8in",
     "Category" : "Telescopic Cranes",
     "Created Date" : "December 28, 2024 7:07 PM",
     "Crew Required" : [
       "Crane Tech (lvl 2)"
     ],
     "DescriptionText" : "The MiniScope 5 is a lightweight telescopic crane designed for use in the TV and film industry, allowing for dynamic camera movement and stable shots from various heights and angles, enhancing production flexibility and creativity.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Fulcrum to Long End" : "8ft 6in",
+    "Fulcrum to Rear" : "4ft 2in",
+    "Fulcrum to Short End" : "3ft 10in",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "8ft 6in",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
+    "Max. Lens Height (Overslung)" : "15ft 1in",
+    "Max. Lens Height (Underslung)" : "10ft 5in",
     "Min. Transport Required" : [
       "Van"
     ],
@@ -3316,6 +3530,9 @@
       "Comms",
       "Stabilised Remote Head"
     ],
+    "Payload" : "150lb",
+    "Speed" : "3.5ft/sec",
+    "Tilt Range" : "+58.5°",
     "WebsiteURL" : "https://www.chapman-leonard.com/product/miniscope-5/",
     "id" : "147",
     "photoCutouts" : {
@@ -3374,11 +3591,12 @@
       "Grip"
     ],
     "DescriptionText" : "The Universal Rolling Spider is a camera support device used in the TV and film industry to provide smooth, dynamic movement for cameras during shoots. It allows for versatile tracking shots and can be easily maneuvered by a grip, enhancing the overall production quality.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Transport Required" : [
       "Car"
     ],
+    "Min. Weight" : "6 kg",
     "Name" : "Universal Rolling Spider",
     "WebsiteURL" : "http://www.ronfordbaker.co.uk/products/rolling-spider/",
     "id" : "156",
@@ -3393,11 +3611,14 @@
       "Grip"
     ],
     "DescriptionText" : "The Short Tripod is a camera support device used in the TV and film industry to stabilize cameras during shooting, ensuring smooth and steady shots. It requires a head for mounting the camera and is typically transported in a car due to its minimum transport requirements.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Ronford Baker Engineering",
+    "Max. Height (Legs Spread 1ft 6in)" : "3ft",
+    "Min. Height (Legs Spread 1ft 6in)" : "1ft 8in",
     "Min. Transport Required" : [
       "Car"
     ],
+    "Min. Weight" : "18lb",
     "Name" : "Short Tripod",
     "Other Requirements" : [
       "Head"
@@ -3486,11 +3707,14 @@
       "Grip"
     ],
     "DescriptionText" : "The Tall Tripod is a robust camera support used in the TV and film industry to stabilize cameras during shoots, ensuring smooth and steady footage. It's essential for capturing high-quality shots, especially in dynamic environments.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Ronford Baker Engineering",
+    "Max. Height (Legs Spread 1ft 6in)" : "5ft 6in",
+    "Min. Height (Legs Spread 1ft 6in)" : "3ft",
     "Min. Transport Required" : [
       "Car"
     ],
+    "Min. Weight" : "22lb",
     "Name" : "Tall Tripod",
     "Other Requirements" : [
       "Head"
@@ -3602,13 +3826,13 @@
       "Grip"
     ],
     "DescriptionText" : "The Four-Way Leveller is a camera support device used in the TV and film industry to stabilize and level cameras on uneven surfaces, ensuring smooth and balanced shots during filming.",
-    "Last edited time" : "2026-02-15T13:10:26.669Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Transport Required" : [
       "Car"
     ],
     "Name" : "Four-Way Leveller",
-    "WebsiteURL" : "http://www.ronfordbaker.co.uk/products/general-accessories/",
+    "WebsiteURL" : "http://www.ronfordbaker.co.uk/products/billet-bazooka/",
     "id" : "166",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/four-way-leveller-9b85504648.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/four-way-leveller-8beaf8cb46.heic"
@@ -3650,11 +3874,12 @@
       "Grip"
     ],
     "DescriptionText" : "The Standard Rolling Spider is a camera support device used in the TV and film industry to facilitate smooth, dynamic movement of cameras. It is typically set up with a tripod and requires a car for transport, making it ideal for capturing fluid shots in various settings.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Transport Required" : [
       "Car"
     ],
+    "Min. Weight" : "7 kg",
     "Name" : "Standard Rolling Spider",
     "Other Requirements" : [
       "Tripod"
@@ -4028,8 +4253,10 @@
     "Category" : "Track",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "The 50' Technocrane Track is a specialized track system used in the TV and film industry to support Technocrane cameras, allowing for smooth and precise camera movements during shoots. It enables filmmakers to capture dynamic shots from various angles and heights, enhancing the visual storytelling.",
-    "Last edited time" : "2026-02-15T13:11:37.469Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Ronford Baker Engineering",
+    "Max. Length" : "8ft",
+    "Min. Length" : "2ft",
     "Name" : "50’ Technocrane Track",
     "Other Requirements" : [
       "Paganinis",
@@ -4037,6 +4264,7 @@
       "Wedges"
     ],
     "WebsiteURL" : "http://www.ronfordbaker.co.uk/products/track/",
+    "Width (Rail Centres)" : "2025 mm",
     "id" : "189",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/50-technocrane-track-1c018b6ea2.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/50-technocrane-track-705e06bc13.heic"
@@ -4068,8 +4296,10 @@
     "Category" : "Track",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "A 1m crane track is a specialized equipment used in the TV and film industry to create smooth, controlled camera movements. It allows cameras to glide along a fixed path, enhancing the production's visual storytelling by providing dynamic shots and angles.",
-    "Last edited time" : "2026-02-15T13:11:40.603Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Ronford Baker Engineering",
+    "Max. Length" : "8ft",
+    "Min. Length" : "4ft",
     "Name" : "1m Crane Track",
     "Other Requirements" : [
       "Paganinis",
@@ -4077,6 +4307,7 @@
       "Wedges"
     ],
     "WebsiteURL" : "http://www.ronfordbaker.co.uk/products/track/",
+    "Width (Rail Centres)" : "1 m",
     "id" : "191",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/50-technocrane-track-1c018b6ea2.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/50-technocrane-track-705e06bc13.heic"
@@ -4089,8 +4320,10 @@
     "Category" : "Track",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "The 30' Technocrane Track is a specialized track system used in the TV and film industry to support the movement of a Technocrane, allowing for smooth and controlled camera movements during filming. It enables dynamic shots and precise positioning, enhancing the visual storytelling of productions.",
-    "Last edited time" : "2026-02-15T13:11:45.019Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Ronford Baker Engineering",
+    "Max. Length" : "8ft",
+    "Min. Length" : "4ft",
     "Name" : "30’ Technocrane Track",
     "Other Requirements" : [
       "Paganinis",
@@ -4098,6 +4331,7 @@
       "Wedges"
     ],
     "WebsiteURL" : "http://www.ronfordbaker.co.uk/products/track/",
+    "Width (Rail Centres)" : "1446 mm",
     "id" : "192",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/50-technocrane-track-1c018b6ea2.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/50-technocrane-track-705e06bc13.heic"
@@ -4128,16 +4362,26 @@
     ]
   },
   {
+    "Axis" : "4",
     "Category" : "Stabilised Heads",
+    "Controls" : "Joystick, Pan Bar, Wheels",
     "Created Date" : "December 28, 2024 7:07 PM",
     "Crew Required" : [
       "Head Tech"
     ],
     "DescriptionText" : "The Oculus 4 Axis Head is a stabilised camera mount used in TV and film production to achieve smooth and controlled movements. It allows for dynamic shots by stabilizing the camera on four axes, making it ideal for capturing high-quality footage in motion.",
-    "Last edited time" : "2026-02-15T13:13:39.297Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Cinemoves",
+    "Min. Height" : "29.5in",
+    "Min. Length" : "8in",
+    "Min. Weight" : "69lb",
+    "Min. Width" : "24in",
     "Name" : "Oculus 4 axis Head",
-    "WebsiteURL" : "https://camerarevolution.com/equipment/oculus/",
+    "Operating Temperature" : "-20°F to 120°F",
+    "Pan Range" : "360°",
+    "Payload" : "100lb",
+    "Tilt Range" : "360°",
+    "WebsiteURL" : "https://cinemoves.com/equipment/oculus",
     "id" : "194",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/oculus-4-axis-head-9fe735fbc3.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/oculus-4-axis-head-8584f567b9.heic"
@@ -4251,10 +4495,13 @@
       "Bolero Technician"
     ],
     "DescriptionText" : "Bolero is a wireless intercom system from Riedel, used to keep a production's departments talking to each other. The kit is an antenna unit and beltpacks, each with a screen and keys for its talk channels. Riedel also makes the slimmer, lighter Bolero Mini, designed to stay out of sight.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Riedel",
+    "Max. Wireless Distance (Outdoors)" : "250 m",
+    "Min. Wireless Distance (Outdoors)" : "150 m",
     "Name" : "Bolero Comms Kit",
     "WebsiteURL" : "https://www.riedel.net/en/products-solutions/intercom/bolero-wireless-intercom",
+    "Wireless Distance (Indoors)" : "200 m",
     "id" : "198",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/bolero-comms-kit-85b9bcd4dd.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/bolero-comms-kit-74d6cbeda7.heic"
@@ -4273,8 +4520,10 @@
       "Crane Base Tech"
     ],
     "DescriptionText" : "The Scarab XL is a mobile crane base used in the TV and film industry for lifting and positioning heavy equipment on set, ensuring stable support for cameras and lighting during production.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "510 cm",
     "Manufacturers" : "Alpha Grip",
+    "Min. Height (MovieBird 60)" : "241.3 cm",
     "Min. Transport Required" : [
       "Articulated Truck"
     ],
@@ -4282,7 +4531,10 @@
     "Other Requirements" : [
       "Crane"
     ],
+    "Platform Height" : "102 cm",
+    "Speed" : "25mph",
     "WebsiteURL" : "https://www.sunbeltrentals.co.uk/film-tv-equipment/cranes/specialist-vehicles/the-scarab-xl-2070/",
+    "Width" : "205 cm",
     "id" : "218A7C45-C528-4D1B-888B-E02A40523DF2",
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/the-scarab-xl-7956d49c85.jpg",
@@ -4296,16 +4548,28 @@
       "Crane Base Tech"
     ],
     "DescriptionText" : "The Scarab is a specialized mobile crane base used in the TV and film industry for supporting heavy equipment and facilitating aerial shots. It provides a stable platform for cranes, enabling smooth camera movements and precise positioning during filming.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "450 cm",
     "Manufacturers" : "Alpha Grip",
+    "Max. Column/Jib Height" : "275 cm",
+    "Min. Column/Jib Height" : "166.5 cm",
+    "Min. Height (30' Techno)" : "232.3 cm",
+    "Min. Height (50' Techno)" : "249.3 cm",
+    "Min. Height (MovieBird 35/44)" : "249.3 cm",
+    "Min. Height (MovieBird 50XL)" : "262.4 cm",
+    "Min. Height (Scorpio 45)" : "270 cm",
     "Min. Transport Required" : [
       "Truck"
     ],
+    "Min. Weight" : "3250 kg",
     "Name" : "The Scarab",
     "Other Requirements" : [
       "Crane"
     ],
+    "Platform Height" : "102 cm",
+    "Speed" : "25mph",
     "WebsiteURL" : "https://www.sunbeltrentals.co.uk/film-tv-equipment/cranes/specialist-vehicles/the-scarab-2071/",
+    "Width" : "205 cm",
     "id" : "A2B199C3-6DDC-4E38-86B8-F12A51234EBA",
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/the-scarab-01eea879e9.jpg"
@@ -4340,9 +4604,11 @@
     "Category" : "Clamps",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "The Savior Clamp is a versatile clamping tool used in the TV and film industry to securely hold props, set pieces, and lighting equipment in place, ensuring stability during shoots and facilitating quick adjustments as needed.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "9.Solutions",
+    "Min. Weight" : "0.44 kg",
     "Name" : "Savior Clamp",
+    "Payload" : "30 kg",
     "WebsiteURL" : "https://www.9.solutions/portfolio-item/savior-clamp/",
     "id" : "202",
     "photoCutouts" : {
@@ -4362,9 +4628,11 @@
     "Category" : "Clamps",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "The Python Double Clamp is a versatile clamping tool used in the TV and film industry for securely holding and stabilizing equipment, props, and backdrops. Its design allows for quick adjustments and strong grip, making it ideal for various on-set applications.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "9.Solutions",
+    "Min. Weight" : "0.801 kg",
     "Name" : "Python Double Clamp",
+    "Payload" : "20 kg",
     "WebsiteURL" : "https://www.9.solutions/portfolio-item/python-clamp-double/",
     "id" : "203",
     "photoCutouts" : {
@@ -4380,8 +4648,9 @@
     "Category" : "Specialist Rigging",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "The 9.Solutions Gag Closed is a T-handled clamp sized for 5/8-inch rigging, used to lock equipment and rigging firmly in place on set. It has two knurled green collars and a closed lower jaw; its partner, the Gag Open, has an open hook-shaped jaw instead.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "9.Solutions",
+    "Min. Weight" : "0.165 kg",
     "Name" : "5/8”Gag Closed",
     "WebsiteURL" : "https://www.9.solutions/portfolio-item/58-gag-closed/",
     "id" : "204",
@@ -4396,9 +4665,11 @@
     "Category" : "Clamps",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "The Python Clamp is a versatile tool used in the TV and film industry for securing and holding various equipment and props in place during shoots, ensuring stability and flexibility in setups.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "9.Solutions",
+    "Min. Weight" : "0.41 kg",
     "Name" : "Python Clamp",
+    "Payload" : "20 kg",
     "WebsiteURL" : "https://www.9.solutions/portfolio-item/python-clamp-simple/",
     "id" : "205",
     "photoCutouts" : {
@@ -4414,9 +4685,11 @@
     "Category" : "Clamps",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "The Barracuda Clamp is a versatile tool used in the TV and film industry for securely attaching equipment to various surfaces. Its design allows for quick setup and adjustments, making it ideal for mounting lights, cameras, and other gear on set.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "9.Solutions",
+    "Min. Weight" : "0.55 kg",
     "Name" : "Barracuda Clamp",
+    "Payload" : "20 kg",
     "WebsiteURL" : "https://www.9.solutions/portfolio-item/barracuda-clamp/",
     "id" : "206",
     "photoCutouts" : {
@@ -4432,9 +4705,11 @@
     "Category" : "Clamps",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "The Python with Stud is a versatile clamp used in the TV and film industry for securing equipment, props, or scenery. Its design allows for quick adjustments and stable mounting, making it essential for setting up lighting, cameras, and other production elements.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "9.Solutions",
+    "Min. Weight" : "0.57 kg",
     "Name" : "Python with Stud",
+    "Payload" : "20 kg",
     "WebsiteURL" : "https://www.9.solutions/portfolio-item/python-with-stud-hd/",
     "id" : "207",
     "photoCutouts" : {
@@ -4450,8 +4725,9 @@
     "Category" : "Specialist Rigging",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "The 9.Solutions Gag Open is a T-handled clamp sized for 5/8-inch rigging, used to hold equipment, props or backdrops steady on set. Its lower jaw is an open hook, so it can go on from the side; the Gag Closed is the same clamp with a closed jaw.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "9.Solutions",
+    "Min. Weight" : "0.16 kg",
     "Name" : "5/8”Gag Open",
     "WebsiteURL" : "https://www.9.solutions/portfolio-item/58-gag-open/",
     "id" : "208",
@@ -4464,17 +4740,37 @@
   },
   {
     "Category" : "Dollies",
+    "Column/Jib Travel" : "68 cm",
+    "Column/Jib Travel (With Range Extender)" : "135 cm",
     "Created Date" : "January 2, 2025 9:00 PM",
     "Crew Required" : [
       "Dolly Grip (lvl 2)"
     ],
     "DescriptionText" : "The X-Type is a specialized dolly used in the TV and film industry to facilitate smooth camera movements during shoots. It is operated by a Dolly Grip (lvl 2) and requires a van for transportation, ensuring efficient setup and mobility on set.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Features" : [
+      "Splits into its column (67 kg) and its chassis (80 kg)"
+    ],
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Panther Europe",
+    "Max. Column/Jib Height" : "144 cm",
+    "Max. Column/Jib Height (Turnstile)" : "135 cm",
+    "Max. Column/Jib Height (With Range Extender)" : "197 cm",
+    "Min. Column/Jib Height" : "76 cm",
+    "Min. Column/Jib Height (Turnstile)" : "68 cm",
+    "Min. Column/Jib Height (With Range Extender)" : "5 cm",
     "Min. Transport Required" : [
       "Van"
     ],
+    "Min. Weight" : "147 kg",
     "Name" : "X-Type",
+    "Payload" : "250 kg",
+    "Payload (Dolly)" : "800 kg",
+    "Payload (With Range Extender)" : "80 kg",
+    "Steering Mode" : [
+      "Crab",
+      "Front",
+      "Rear"
+    ],
     "WebsiteURL" : "https://www.panther.tv/p/x-type",
     "id" : "209",
     "photoCutouts" : {
@@ -4593,7 +4889,7 @@
       "Crane Tech (lvl 2)"
     ],
     "DescriptionText" : "The Foxy Pro Air is a fixed arm crane used in the TV and film industry for smoothly capturing high-angle shots. It requires a minimum crew of two crane grips and a crane technician to operate, and is designed for use with remote heads to achieve precise camera movements.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Panther Europe",
     "Min. Transport Required" : [
       "Van"
@@ -4603,7 +4899,7 @@
       "Comms",
       "Remote Head"
     ],
-    "WebsiteURL" : "https://www.panther.tv/p/foxy-pro-air",
+    "WebsiteURL" : "https://www.panther.tv/p/foxy-pro",
     "id" : "213",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/foxy-pro-air-d3775072de.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/foxy-pro-air-e66b50451f.heic"
@@ -5213,8 +5509,9 @@
       "Rigger"
     ],
     "DescriptionText" : "The Knuckle is a versatile grip head used in the TV and film industry to securely hold and position various equipment, such as lights and cameras, on stands or rigs. It allows for precise adjustments and stability, essential for achieving the desired angles and setups during production.",
-    "Last edited time" : "2025-10-04T10:48:17.999Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Manfrotto/Avenger",
+    "Min. Weight" : "0.55 kg",
     "Name" : "5/8in Knuckle",
     "WebsiteURL" : "https://www.manfrotto.com/uk-en/grip-head-2-1-2-d200/",
     "id" : "233",
@@ -5234,8 +5531,9 @@
       "Rigger"
     ],
     "DescriptionText" : "The Avenger F808 baby wall plate is a chrome-plated steel plate with a fixed baby pin 9 inches long, the longest of Avenger's three, so it holds a light further off the surface. It screws to a set wall or other flat surface through its eight holes, so a light can be mounted without a stand or clamp.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Manfrotto/Avenger",
+    "Min. Weight" : "0.85 kg",
     "Name" : "Wall Plate, Baby w/16mm/5/8in Fixed Spigot 9in/23cm",
     "WebsiteURL" : "https://www.manfrotto.com/uk-en/9-baby-plate-with-16mm-spigot-f808/",
     "id" : "234",
@@ -5253,8 +5551,9 @@
       "Rigger"
     ],
     "DescriptionText" : "The Avenger F800 baby wall plate is a chrome-plated steel plate with a fixed baby pin 3 inches long. It screws to a set wall or other flat surface through its eight holes, so a light can be mounted without a stand or clamp. It's the shortest of Avenger's baby wall plates; the F805 and F808 have longer pins.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Manfrotto/Avenger",
+    "Min. Weight" : "0.4 kg",
     "Name" : "Wall Plate, Baby w/16mm/ 5/8in Fixed Spigot 3in/8cm",
     "WebsiteURL" : "https://www.manfrotto.com/uk-en/3-baby-plate-with-16mm-spigot-f800/",
     "id" : "235",
@@ -5424,8 +5723,9 @@
       "8 precision holes located on plate for secure mounting",
       "Add a safety cable for additional mounting security of items"
     ],
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Manfrotto/Avenger",
+    "Min. Weight" : "0.72 kg",
     "Name" : "Wall Plate, Baby w/16mm/ 5/8in Fixed Spigot 6in/15cm",
     "WebsiteURL" : "https://www.manfrotto.com/uk-en/6-baby-plate-with-16mm-spigot-f805/",
     "id" : "242",
@@ -5450,8 +5750,9 @@
       "Normally used in combination with D200 grip head & C-Stands",
       "Arm length is 51 cm/20''. Used with lights, scrims and flags"
     ],
-    "Last edited time" : "2025-10-02T17:15:14.144Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Manfrotto/Avenger",
+    "Min. Weight" : "2.35 kg",
     "Name" : "Jumbo Grip Head",
     "WebsiteURL" : "https://www.manfrotto.com/uk-en/jumbo-grip-head-4-5-d400/",
     "id" : "243",
@@ -5636,16 +5937,21 @@
     ]
   },
   {
+    "Axis" : "3",
     "Category" : "Stabilised Heads",
+    "Controls" : "Handheld, Joystick, Pan Bar, Wheels",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "The Underwater Libra is a stabilised head used in the TV and film industry for underwater filming. It ensures smooth and stable camera movements while capturing dynamic shots beneath the water's surface, enhancing the visual quality of underwater scenes.",
-    "Last edited time" : "2026-02-15T13:16:57.042Z",
+    "Features" : [
+      "Watertight to a depth of 12 m"
+    ],
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Libra Remotes",
     "Min. Transport Required" : [
       "Van"
     ],
     "Name" : "Underwater Libra",
-    "WebsiteURL" : "https://www.camerarevolution.com",
+    "WebsiteURL" : "https://www.camerarevolution.com/equipment/underwater-libra/",
     "id" : "253",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/underwater-libra-6d9bd6f924.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/underwater-libra-9b725d68f4.heic"
@@ -5731,13 +6037,17 @@
       "Dolly Grip (lvl 2)"
     ],
     "DescriptionText" : "The Proaim Quad Plus Film Camera Doorway Dolly is a versatile camera support system designed for smooth tracking shots in film and TV production. It allows for easy movement of the camera across various surfaces, enhancing dynamic storytelling by enabling precise camera angles and fluid movement within scenes.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length (Platform)" : "40in",
     "Manufacturers" : "ProAim",
     "Min. Transport Required" : [
       "Van"
     ],
     "Name" : "Proaim Quad Plus Film Camera Doorway Dolly",
+    "Payload" : "200 kg",
+    "Platform Height" : "14.5 cm",
     "WebsiteURL" : "https://proaim.co.uk/products/proaim-quad-plus-film-camera-doorway-dolly",
+    "Width (Platform)" : "23in",
     "id" : "259",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/proaim-quad-plus-film-camera-doorway-dol-c0730974b4.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/proaim-quad-plus-film-camera-doorway-dol-9540f4ccb2.heic"
@@ -5818,15 +6128,22 @@
     ]
   },
   {
+    "Axis" : "3",
     "Category" : "Stabilised Heads",
     "Created Date" : "December 28, 2024 7:07 PM",
     "Crew Required" : [
       "Head Tech"
     ],
     "DescriptionText" : "The Shotover G1 is a high-performance stabilized head used in the TV and film industry for capturing smooth, stable shots, particularly during dynamic filming conditions. It is designed to enhance camera stability and control, allowing for precise movements and high-quality footage.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Shotover",
+    "Min. Weight" : "8.8 kg",
     "Name" : "Shotover G1",
+    "Operating Temperature" : "-20 to 50 °C",
+    "Pan Range" : "360°",
+    "Roll Range" : "±65°",
+    "Speed" : "100°/sec",
+    "Tilt Range" : "-99° to +54°",
     "WebsiteURL" : "http://shotover.com/products/g1",
     "id" : "265",
     "photoCutouts" : {
@@ -5845,10 +6162,12 @@
     "Category" : "Comms",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "The EarTec Comms Kit is a wireless communication system designed for seamless communication among crew members in the TV and film industry, enabling efficient coordination on set without the need for handheld radios.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "EarTec",
     "Name" : "UltraLITE HD Comms Kit",
+    "Operating Temperature" : "0 to 40 °C",
     "WebsiteURL" : "https://eartec.com/ultralite/",
+    "Wireless Distance" : "900ft",
     "id" : "266",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/ultralite-hd-comms-kit-4bc3511049.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/ultralite-hd-comms-kit-fd057335d2.heic"
@@ -6087,7 +6406,8 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Mercedes GLC63s High Speed Camera Car is a specialized vehicle used in the TV and film industry to capture high-speed action shots with precision. It requires a skilled precision driver to maneuver during filming, allowing for dynamic and fluid camera movements that enhance visual storytelling.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Horse Power" : "503 BHP",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "Mercedes GLC63s High Speed Camera Car",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/merc-glc-63s-high-speed-camera-car/",
@@ -6123,10 +6443,17 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Panther 4X4 Elite is a specialized tracking vehicle used in the TV and film industry for capturing dynamic shots in challenging terrains. It requires a precision driver to navigate various landscapes while ensuring stability and safety during filming.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Height" : "2 m",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "3 m",
     "Manufacturers" : "Bickers Action",
+    "Min. Weight" : "600 kg",
     "Name" : "Panther 4X4 Elite",
+    "Riders (Plus Driver)" : "4",
+    "Road Legal" : true,
+    "Speed" : "40mph",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/panther-4x4-elite/",
+    "Width" : "1.5 m",
     "id" : "277",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/panther-4x4-elite-f1637ce53c.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/panther-4x4-elite-42a79838e3.heic"
@@ -6144,10 +6471,16 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Audi RS4 High Speed is a high-performance vehicle used in the TV and film industry for tracking shots, requiring a precision driver to capture dynamic scenes and high-speed action with stability and agility.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Height" : "1.6 m",
+    "Horse Power" : "420 BHP",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "4.6 m",
     "Manufacturers" : "Bickers Action",
+    "Min. Weight" : "1900 kg",
     "Name" : "Audi RS4 High Speed",
+    "Riders (Plus Driver)" : "3",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/audi-rs4-high-speed/",
+    "Width" : "1.9 m",
     "id" : "278",
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/audi-rs4-high-speed-5565ce96ff.jpg",
@@ -6161,10 +6494,16 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Air-Ride Low Loader No.1 is a specialized tracking vehicle used in the TV and film industry to transport equipment and crew on set, ensuring stability and precision during filming. It requires a skilled precision driver for optimal operation.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Height" : "3.5 m",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length (With Towing Vehicle)" : "13 m",
+    "Length (Working Deck)" : "6.8 m",
     "Manufacturers" : "Bickers Action",
     "Name" : "Air-Ride Low Loader No.1",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/low-loader-elite-no-1/",
+    "Width" : "2.55 m",
+    "Width (Platform Out One Side)" : "3.2 m",
+    "Width (Working Deck)" : "2.55 m",
     "id" : "279",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/air-ride-low-loader-no-1-50562d210f.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/air-ride-low-loader-no-1-d539099560.heic"
@@ -6181,10 +6520,16 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Twizzy Elite Compact is an electric vehicle designed for precise tracking in the TV and film industry, often used for capturing dynamic shots in tight spaces thanks to its compact size and air suspension system.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Height (Rigging Plate)" : "700 mm",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "2.4 m",
     "Manufacturers" : "Bickers Action",
     "Name" : "Twizzy Elite Compact - ETV Air Suspension",
+    "Riders (Plus Driver)" : "3",
+    "Road Legal" : true,
+    "Speed" : "80 km/h",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/renault-twizy-compact-electric/",
+    "Width" : "1.3 m",
     "id" : "280",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/twizzy-elite-compact-etv-air-suspension-863966e5b3.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/twizzy-elite-compact-etv-air-suspension-b48b26f821.heic"
@@ -6221,10 +6566,13 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Video Pursuit Elite is a specialized playback vehicle used in the TV and film industry for tracking and capturing high-speed action scenes. It requires a precision driver to maneuver effectively while ensuring that camera operators can view and record footage seamlessly during dynamic shoots.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Height" : "2.8 m",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "6.5 m",
     "Manufacturers" : "Bickers Action",
     "Name" : "Video Pursuit Elite - Playback GMC",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/video-pursuit-elite-playback-vehicle/",
+    "Width" : "2.1 m",
     "id" : "282",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/video-pursuit-elite-playback-gmc-0ae7e023b0.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/video-pursuit-elite-playback-gmc-e4bcc37a64.heic"
@@ -6270,10 +6618,13 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Video Pursuit Elite - Playback Sprinter is a specialized vehicle used in the TV and film industry for tracking and capturing high-speed action shots. It requires a precision driver to maneuver effectively while filming, ensuring dynamic and fluid movement during production.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Height" : "2.85 m",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "7 m",
     "Manufacturers" : "Bickers Action",
     "Name" : "Video Pursuit Elite - Playback Sprinter",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/video-pursuit-elite-2-playback-vehicle/",
+    "Width" : "2.1 m",
     "id" : "284",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/video-pursuit-elite-playback-sprinter-1a6cf2fd72.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/video-pursuit-elite-playback-sprinter-2e88e21f85.heic"
@@ -6348,10 +6699,15 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The F-150 Lightning Elite is a high-speed tracking plate vehicle used in the TV and film industry to capture dynamic shots with precision. It requires a skilled precision driver to navigate and maneuver the vehicle during filming, ensuring smooth and accurate camera movement.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Height" : "2 m",
+    "Horse Power" : "380 BHP",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "5.2 m",
     "Manufacturers" : "Bickers Action",
+    "Max. Weight" : "3500 kg",
     "Name" : "F-150 Lightning Elite",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/lightning-f150-high-speed-tracking-plate-vehicle/",
+    "Width" : "2.1 m",
     "id" : "288",
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/f-150-lightning-elite-499f21eeaa.jpg",
@@ -6366,10 +6722,14 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Dominator Quad is an electric quad used in the TV and film industry for tracking shots, providing a quiet and efficient means of transporting crew and equipment across various terrains while ensuring precise driving for optimal cinematography.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Horse Power" : "47 HP",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "Dominator Quad - ETV",
-    "WebsiteURL" : "https://www.bickers.co.uk/tracking-equipment/",
+    "Riders (Plus Driver)" : "2",
+    "Road Legal" : true,
+    "Speed" : "45mph",
+    "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/new-dominator-high-speed-electric-quad/",
     "id" : "289",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/dominator-quad-etv-081c8b82d5.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/dominator-quad-etv-4b34c05117.heic"
@@ -6385,10 +6745,16 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Dodge Ram Elite is a high-performance tracking vehicle used in the TV and film industry for precision driving and capturing dynamic action shots. Its robust design and advanced tracking capabilities make it ideal for filming scenes that require high mobility and stability.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Height" : "2.6 m",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "6.5 m",
     "Manufacturers" : "Bickers Action",
+    "Max. Weight" : "4900 kg",
     "Name" : "Dodge Ram Elite",
+    "Riders (Cab)" : "3",
+    "Riders (Working Deck)" : "6",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/dodge-ram-elite/",
+    "Width" : "2.1 m",
     "id" : "290",
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/dodge-ram-elite-790cce8552.jpg",
@@ -6420,10 +6786,17 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Explorer Elite Long Wheel Base Tracking Vehicle is a specialized vehicle used in the TV and film industry for precise tracking shots. Its design allows for smooth movement and stability, enabling filmmakers to capture dynamic scenes while following action on set.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Height" : "2.3 m",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length (Without Rear Platform)" : "5.5 m",
+    "Length (Working Deck)" : "2 m",
     "Manufacturers" : "Bickers Action",
     "Name" : "Explorer Elite Long Wheel Base Tracking Vehicle",
+    "Riders (Cab)" : "3",
+    "Riders (Working Deck)" : "5",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/explorer-elite-compact-4x4/",
+    "Width" : "2.1 m",
+    "Width (Working Deck)" : "2.1 m",
     "id" : "292",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/explorer-elite-long-wheel-base-tracking-784de65f46.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/explorer-elite-long-wheel-base-tracking-97cb6a8739.heic"
@@ -6441,10 +6814,18 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Petrol Trojan Elite (Panther) is a tracking vehicle used in the TV and film industry to precisely follow and monitor action sequences or stunts. It requires a precision driver to ensure smooth operation and accurate tracking of moving subjects during shoots.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Height (Frame Attached)" : "1.8 m",
+    "Height (Rigging Plate)" : "850 mm",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "3 m",
     "Manufacturers" : "Bickers Action",
+    "Min. Weight" : "850 kg",
     "Name" : "Petrol Trojan Elite (Panther)",
+    "Riders (Plus Driver)" : "3",
+    "Road Legal" : true,
+    "Speed" : "50mph",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/petrol-trojan-elite/",
+    "Width" : "1.6 m",
     "id" : "293",
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/petrol-trojan-elite-panther-0a9121f1cf.jpg",
@@ -6465,9 +6846,16 @@
     "Features" : [
       "Long arm: 8.5m"
     ],
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Fulcrum to Long End" : "3.6 m",
+    "Fulcrum to Rear" : "1.1 m",
+    "Horse Power" : "172 BHP",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Bickers Action",
+    "Max. Lens Height (Underslung)" : "3.3 m",
+    "Min. Lens Height" : "-0.2 m",
     "Name" : "U-Crane Dynamic Extreme Can-Am Maverick - Bickers Action",
+    "Pan Range" : "360°",
+    "Tilt Range" : "-25° to +40°",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/u-crane-dynamic-can-am/",
     "id" : "294",
     "photoCutouts" : {
@@ -6487,10 +6875,16 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Air-Ride Combination Process Low Loader Tracking Trailer is a specialized vehicle designed for transporting heavy equipment and sets in the TV and film industry. It features an air-ride suspension system that ensures smooth transport, minimizing vibrations and damage to sensitive equipment during location shoots.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Height" : "2.8 m",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length (With Towing Vehicle)" : "13 m",
+    "Length (Working Deck)" : "5.3 m",
     "Manufacturers" : "Bickers Action",
     "Name" : "Air-Ride Combination Process Low Loader Tracking Trailer",
+    "Riders (Crew Compartment)" : "6",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/air-ride-low-loader-2-4/",
+    "Width" : "2.55 m",
+    "Width (Working Deck)" : "2.55 m",
     "id" : "295",
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/air-ride-combination-process-low-loader-6feccfe41d.jpg",
@@ -6504,10 +6898,16 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Air-Ride Low Loader No.2 is a specialized tracking vehicle designed for the TV and film industry, used to transport equipment and crew smoothly across varied terrains while maintaining stability and precision, essential for capturing high-quality footage.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Height" : "3.7 m",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length (With Towing Vehicle)" : "13.8 m",
+    "Length (Working Deck)" : "7 m",
     "Manufacturers" : "Bickers Action",
     "Name" : "Air-Ride Low Loader No.2",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/air-ride-low-loader-tracking-trailer-no-2-now-2x-available/",
+    "Width" : "2.55 m",
+    "Width (Platform Out One Side)" : "3 m",
+    "Width (Working Deck)" : "2.55 m",
     "id" : "296",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/air-ride-low-loader-no-2-328a3b5f86.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/air-ride-low-loader-no-2-fc6f516626.heic",
@@ -6581,10 +6981,14 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Rubicon Quad is a specialized tracking vehicle used in the TV and film industry for capturing dynamic shots from various angles. It requires a precision driver to navigate complex terrains while ensuring smooth movement and stability during filming.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Height (Frame Attached)" : "1.5 m",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "2.3 m",
     "Manufacturers" : "Bickers Action",
+    "Min. Weight" : "320 kg",
     "Name" : "Rubicon Quad",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/rubicon-quad-x3/",
+    "Width" : "1.2 m",
     "id" : "298",
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/rubicon-quad-535e53aef6.jpg",
@@ -6634,10 +7038,17 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The E-Trike Elite is an electric-assisted tricycle designed for tracking vehicles in the TV and film industry. It allows precision drivers to maneuver quickly and quietly on set, facilitating seamless filming of moving scenes while ensuring minimal disturbance to the environment and crew.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Height" : "119 cm",
+    "Height (Rigging Plate)" : "85 cm",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "1.85 m",
     "Manufacturers" : "Bickers Action",
+    "Min. Weight" : "40 kg",
     "Name" : "E- Trike Elite",
+    "Road Legal" : true,
+    "Speed" : "18mph",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/electric-assisted-tricycle/",
+    "Width" : "79 cm",
     "id" : "301",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/e-trike-elite-f1eb5e6a6e.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/e-trike-elite-97c1546337.heic"
@@ -6725,9 +7136,11 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Globetrotter - Heavy Duty / A-Frame is a specialized tracking vehicle used in the TV and film industry to capture dynamic shots while following moving subjects. Its design allows for stable and precise tracking, ensuring high-quality footage during production.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "Globetrotter - Heavy Duty / A-Frame",
+    "Payload" : "4 t",
+    "Riders (Working Deck)" : "9",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/globetrotter-hd-a-frame/",
     "id" : "304",
     "photoURLs" : [
@@ -6742,10 +7155,18 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Trojan Elite Compact is a specialized tracking vehicle equipped with air suspension, designed for precision driving in the TV and film industry. It is used to capture smooth and stable shots while following moving subjects, enhancing the overall production quality.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Height (Frame Attached)" : "1.5 m",
+    "Height (Rigging Plate)" : "850 mm",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "3 m",
     "Manufacturers" : "Bickers Action",
+    "Min. Weight" : "980 kg",
     "Name" : "Trojan Elite Compact - ETV Air Suspension",
+    "Riders (Plus Driver)" : "3",
+    "Road Legal" : true,
+    "Speed" : "50 km/h",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/trojan-elite-compact-electric/",
+    "Width" : "1.5 m",
     "id" : "305",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/trojan-elite-compact-etv-air-suspension-86889a7eff.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/trojan-elite-compact-etv-air-suspension-618867d5cd.heic"
@@ -6763,10 +7184,18 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Silverado Elite 6 Wheeler is a specialized tracking vehicle used in the TV and film industry, designed for precision driving to capture dynamic shots and follow action sequences effectively.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Height" : "2.3 m",
+    "Height (Working Deck)" : "850 mm",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length (Without Rear Platform)" : "7.3 m",
+    "Length (Working Deck)" : "3.5 m",
     "Manufacturers" : "Bickers Action",
     "Name" : "Silverado Elite 6 Wheeler",
+    "Riders (Cab)" : "3",
+    "Riders (Working Deck)" : "6",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/the-silverado-elite-1/",
+    "Width" : "2.1 m",
+    "Width (Working Deck)" : "2.1 m",
     "id" : "306",
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/silverado-elite-6-wheeler-7a303e8031.jpg",
@@ -6781,10 +7210,17 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Atlas E-Bike Motorcycle is a tracking vehicle used in the TV and film industry for precise and efficient movement during shoots, often requiring a skilled precision driver to maneuver through various terrains and settings.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Height (Rigging Plate)" : "1 m",
+    "Horse Power" : "46 HP",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "1.9 m",
     "Manufacturers" : "Bickers Action",
+    "Max. Weight (With Camera Equipment)" : "190 kg",
     "Name" : "Atlas E-Bike Motorcycle",
+    "Speed" : "98mph",
+    "Speed (Sustained)" : "80mph",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/2585/",
+    "Width" : "0.8 m",
     "id" : "307",
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/atlas-e-bike-motorcycle-69f554632d.jpg",
@@ -6816,10 +7252,20 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Bickers 'Tiger' R6 High Speed is a precision tracking vehicle used in the TV and film industry for capturing dynamic shots. It allows operators to achieve high-speed movements while maintaining stability and precision, essential for action sequences and moving shots.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Height (Front Plate)" : "210 mm",
+    "Height (Rear Plate)" : "300 mm",
+    "Horse Power" : "200 BHP",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "3.7 m",
     "Manufacturers" : "Bickers Action",
+    "Min. Height (Moy Plate)" : "950 mm",
+    "Min. Weight" : "550 kg",
     "Name" : "Bickers 'Tiger' R6 High Speed",
+    "Riders (Plus Driver)" : "1",
+    "Road Legal" : true,
+    "Speed" : "130mph",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/bickers-tiger-r6-high-speed/",
+    "Width" : "1.7 m",
     "id" : "309",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/bickers-tiger-r6-high-speed-1f49193d5f.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/bickers-tiger-r6-high-speed-1dcf81d94c.heic"
@@ -6837,13 +7283,30 @@
       "Gimbal Tech"
     ],
     "DescriptionText" : "The DJI RS 3 Mini is a compact, lightweight handheld gimbal for steadying a camera when shooting on the move. Like the larger RS 3, it has a single handgrip with its controls, a small tripod foot and a plate on top for mounting the camera.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Height" : "296 mm",
+    "Height (Folded)" : "98 mm",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "180 mm",
+    "Length (Folded)" : "323 mm",
     "Manufacturers" : "DJI",
+    "Max. Payload" : "2 kg",
+    "Max. Weight" : "0.85 kg",
+    "Min. Payload" : "0.4 kg",
     "Min. Transport Required" : [
       "Car"
     ],
+    "Min. Weight" : "0.795 kg",
     "Name" : "RS 3 Mini",
+    "Operating Temperature" : "-10 to 45 °C",
+    "Pan Range" : "360° Continuous",
+    "Roll Range" : "-95° to +240°",
+    "Speed (Pan)" : "360°/sec",
+    "Speed (Roll)" : "360°/sec",
+    "Speed (Tilt)" : "360°/sec",
+    "Tilt Range" : "-110° to +210°",
     "WebsiteURL" : "https://store.dji.com/uk/product/dji-rs-3-mini?from=site-nav&_gl=1%2Agw5aqt%2A_up%2AMQ..%2A_gs%2AMQ..&gclid=EAIaIQobChMIiuzAwdLaigMVaZhQBh0SMhH0EAAYAiAAEgKXB_D_BwE&gbraid=0AAAAADO_H_dccs223eLMH9F5cN3HtCvK0&vid=130881",
+    "Width" : "159 mm",
+    "Width (Folded)" : "195 mm",
     "id" : "310",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/rs-3-mini-a55c53d5e6.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/rs-3-mini-612d67f520.heic"
@@ -6859,13 +7322,27 @@
       "Gimbal Tech"
     ],
     "DescriptionText" : "The RS 4 Pro is a high-performance gimbal used in the TV and film industry to stabilize cameras during shooting, allowing for smooth and dynamic motion capture, enhancing the overall quality of video production.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Height" : "415 mm",
+    "Height (Folded, Without Grip)" : "267 mm",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "267.8 mm",
+    "Length (Folded, Without Grip)" : "289.5 mm",
     "Manufacturers" : "DJI",
     "Min. Transport Required" : [
       "Car"
     ],
     "Name" : "RS 4 Pro",
+    "Operating Temperature" : "-20 to 45 °C",
+    "Pan Range" : "360° Continuous",
+    "Payload" : "4.5 kg",
+    "Roll Range" : "-95° to +240°",
+    "Speed (Pan)" : "360°/sec",
+    "Speed (Roll)" : "360°/sec",
+    "Speed (Tilt)" : "360°/sec",
+    "Tilt Range" : "-112° to +214°",
     "WebsiteURL" : "https://store.dji.com/uk/product/dji-rs-4-pro?vid=163971&_gl=1%2A1asbepf%2A_up%2AMQ..%2A_gs%2AMQ..&gclid=EAIaIQobChMIiuzAwdLaigMVaZhQBh0SMhH0EAAYAiAAEgKXB_D_BwE&gbraid=0AAAAADO_H_dccs223eLMH9F5cN3HtCvK0",
+    "Width" : "201.9 mm",
+    "Width (Folded, Without Grip)" : "167.3 mm",
     "id" : "311",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/rs-4-pro-94003f45d1.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/rs-4-pro-5e897d9b9f.heic"
@@ -6875,19 +7352,36 @@
     ]
   },
   {
+    "Axis" : "3",
     "Category" : "Gimbals",
     "Created Date" : "December 28, 2024 7:07 PM",
     "Crew Required" : [
       "Gimbal Tech"
     ],
     "DescriptionText" : "The Ronin 2 is a professional gimbal used in the TV and film industry to stabilize cameras during shooting, allowing for smooth and dynamic footage, even in motion. It is essential for capturing high-quality shots in various filming scenarios.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Height" : "530 mm",
+    "Height (With Handle Bar)" : "720 mm",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "416 mm",
     "Manufacturers" : "DJI",
+    "Max. Weight" : "14lb",
     "Min. Transport Required" : [
       "Car"
     ],
+    "Min. Weight" : "11lb",
     "Name" : "Ronin 2",
+    "Operating Temperature" : "-20 to 50 °C",
+    "Pan Range" : "360° Continuous",
+    "Payload" : "13.6 kg",
+    "Roll Range (Controlled)" : "±30°",
+    "Roll Range (Mechanical)" : "±220°",
+    "Speed (Pan)" : "400°/sec",
+    "Speed (Roll)" : "360°/sec",
+    "Speed (Tilt)" : "360°/sec",
+    "Tilt Range" : "±135°",
     "WebsiteURL" : "https://www.dji.com/uk/ronin-2",
+    "Width" : "350 mm",
+    "Width (With Handle Bar)" : "630 mm",
     "id" : "312",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/ronin-2-cba034c128.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/ronin-2-4cc0b760a9.heic"
@@ -7041,10 +7535,23 @@
       "Stagehand"
     ],
     "DescriptionText" : "The 17 Metre Telehandler is a JCB telehandler: a wheeled machine with a telescopic boom, front stabiliser legs and a fork carriage. On set it lifts heavy equipment, lighting and rigging up to height. The 20 Metre Telehandler is the next size up, and JCB's 360 telehandlers add a boom that slews a full circle.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Height (Boom Down)" : "2.69 m",
+    "Horizontal Reach" : "12.5 m",
+    "Horizontal Reach (Stabilisers In)" : "9.04 m",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length (Without Forks)" : "6.36 m",
     "Manufacturers" : "JCB",
+    "Max. Height" : "16.7 m",
+    "Max. Height (Stabilisers In)" : "11.57 m",
+    "Min. Weight" : "12060 kg",
     "Name" : "17 Metre Telehandler",
+    "Payload" : "4000 kg",
+    "Payload (Full Height, Stabilisers Out)" : "2500 kg",
+    "Payload (Full Reach, Stabilisers Out)" : "800 kg",
+    "Speed" : "29 km/h",
     "WebsiteURL" : "https://www.cwplant.co.uk/product/17-metre-telehandler/",
+    "Width" : "2.44 m",
+    "Width (Stabilisers Out)" : "3.55 m",
     "id" : "317",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/17-metre-telehandler-6452440532.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/17-metre-telehandler-761bd54147.heic"
@@ -7064,10 +7571,23 @@
       "Stagehand"
     ],
     "DescriptionText" : "The 20 Metre Telehandler is a JCB telehandler with a telescopic boom and forks, the next size up from the 17 Metre Telehandler. On location or in a studio it lifts equipment, set pieces and props up to height. Unlike JCB's 360 telehandlers, its boom is fixed to the chassis rather than slewing.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Height (Boom Down)" : "2.72 m",
+    "Horizontal Reach" : "15.9 m",
+    "Horizontal Reach (Stabilisers In)" : "9.63 m",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length (Without Forks)" : "6.81 m",
     "Manufacturers" : "JCB",
+    "Max. Height" : "20 m",
+    "Max. Height (Stabilisers In)" : "10.27 m",
+    "Min. Weight" : "12985 kg",
     "Name" : "20 Metre Telehandler",
+    "Payload" : "4000 kg",
+    "Payload (Full Height, Stabilisers Out)" : "1500 kg",
+    "Payload (Full Reach, Stabilisers Out)" : "200 kg",
+    "Speed" : "29 km/h",
     "WebsiteURL" : "https://www.cwplant.co.uk/product/20-metre-telehandler/",
+    "Width" : "2.44 m",
+    "Width (Stabilisers Out)" : "3.82 m",
     "id" : "318",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/20-metre-telehandler-e39fee5ad8.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/20-metre-telehandler-88748fbab9.heic"
@@ -7289,9 +7809,16 @@
       "Tech"
     ],
     "DescriptionText" : "AGITO SkyTrax is a remote camera tracking system used in the TV and film industry to create dynamic, smooth camera movements for live events and productions. It allows operators to remotely control camera rigs, enhancing the versatility and creativity of shots while ensuring precise movement and stability.",
-    "Last edited time" : "2025-09-27T17:32:26.885Z",
+    "Height (Chassis)" : "201 mm",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length (Chassis)" : "1110 mm",
     "Manufacturers" : "Motion Impossible",
+    "Max. Speed" : "7mph",
+    "Max. Width (Chassis)" : "490 mm",
+    "Min. Speed" : "0.1mph",
+    "Min. Width (Chassis)" : "380 mm",
     "Name" : "AGITO SkyTrax",
+    "Payload (Underslung)" : "100 kg",
     "WebsiteURL" : "https://motion-impossible.com/products/agito/skytrax/",
     "id" : "326",
     "photoURLs" : [
@@ -7305,9 +7832,21 @@
       "Tech"
     ],
     "DescriptionText" : "AGITO Trax is a remote control system used in the TV and film industry to create dynamic camera movements. It allows for precise tracking and movement of cameras on set, enhancing the production quality by enabling smooth and controlled shots.",
-    "Last edited time" : "2025-09-27T17:33:58.712Z",
+    "Height (Chassis)" : "201 mm",
+    "Height (Mitchell Mount)" : "210 mm",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "1110 mm",
     "Manufacturers" : "Motion Impossible",
+    "Max. Column/Jib Height (Tower)" : "1445 mm",
+    "Max. Height (V-Con Pro)" : "380 mm",
+    "Max. Speed" : "7mph",
+    "Max. Width" : "490 mm",
+    "Min. Column/Jib Height (Tower)" : "735 mm",
+    "Min. Height (V-Con Pro)" : "260 mm",
+    "Min. Speed" : "0.1mph",
+    "Min. Width" : "380 mm",
     "Name" : "AGITO Trax",
+    "Payload" : "100 kg",
     "WebsiteURL" : "https://motion-impossible.com/products/agito/agito-trax/",
     "id" : "327",
     "photoCutouts" : {
@@ -7324,9 +7863,12 @@
       "Tech"
     ],
     "DescriptionText" : "AGITO MagTrax is a remote-controlled tracking system designed for the TV and film industry, allowing seamless camera movement along a magnetic track for dynamic shots and smooth transitions in filming.",
-    "Last edited time" : "2025-09-27T17:32:59.761Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Motion Impossible",
+    "Max. Speed" : "10mph",
+    "Min. Speed" : "0.23mph",
     "Name" : "AGITO MagTrax",
+    "Payload" : "75 kg",
     "WebsiteURL" : "https://motion-impossible.com/products/agito/magtrax/",
     "id" : "328",
     "photoCutouts" : {
@@ -7343,10 +7885,25 @@
       "Tech"
     ],
     "DescriptionText" : "AGITO Sports is a remote-controlled camera system designed for dynamic filming in the TV and film industry. It allows for smooth, precise movements to capture action shots and enhance the production quality of sports and other fast-paced scenes.",
-    "Last edited time" : "2025-09-27T17:34:31.744Z",
+    "Height (Mitchell Mount)" : "245 mm",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "952 mm",
     "Manufacturers" : "Motion Impossible",
+    "Max. Column/Jib Height (Tower)" : "1480 mm",
+    "Max. Height (V-Con Pro)" : "415 mm",
+    "Max. Speed" : "27mph",
+    "Min. Column/Jib Height (Tower)" : "770 mm",
+    "Min. Height (V-Con Pro)" : "295 mm",
+    "Min. Speed" : "0.03mph",
     "Name" : "AGITO Sports",
+    "Payload" : "75 kg",
+    "Steering Mode" : [
+      "Crab",
+      "Front",
+      "Round"
+    ],
     "WebsiteURL" : "https://motion-impossible.com/products/agito/agito-sports/",
+    "Width" : "625 mm",
     "id" : "329",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/agito-sports-ef6b59e0d3.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/agito-sports-f7d1e1a082.heic"
@@ -7357,14 +7914,20 @@
   },
   {
     "Category" : "Remote Systems",
+    "Column/Jib Travel (AGITO Column)" : "600 mm",
     "Created Date" : "December 28, 2024 7:07 PM",
     "Crew Required" : [
       "Tech"
     ],
     "DescriptionText" : "AGITO Cine is a remote camera system used in the TV and film industry for dynamic, precise camera movements. It allows filmmakers to create smooth, controlled shots from a distance, enhancing production quality and versatility in various shooting environments.",
-    "Last edited time" : "2025-09-27T17:35:14.487Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Motion Impossible",
+    "Max. Speed" : "17mph",
+    "Min. Speed" : "0.5cm/s",
     "Name" : "AGITO Cine",
+    "Payload" : "150 kg",
+    "Payload (AGITO Column)" : "45 kg",
+    "Payload (V-Con MAX)" : "64 kg",
     "WebsiteURL" : "https://motion-impossible.com/products/agito-cine/",
     "id" : "330",
     "photoCutouts" : {
@@ -7490,9 +8053,9 @@
     "DescriptionText" : "The Technocrane10+ is a telescopic crane used in the TV and film industry for capturing dynamic shots from various heights and angles. It allows camera operators to achieve smooth, high-angle movements with precise control, enhancing the visual storytelling of a production.",
     "Fulcrum to Long End" : "11ft 6in",
     "Fulcrum to Rear" : "4ft 1in",
-    "Fulcrum to Short End" : "2ft 7in",
+    "Fulcrum to Short End" : "3ft 3in",
     "Height" : "6ft 11in",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Length" : "15ft 7in",
     "Manufacturers" : "Supertechno",
     "Max. Lens Height (Overslung)" : "17ft 5in",
@@ -7537,9 +8100,9 @@
     ],
     "DescriptionText" : "The Supertechno 50+ is a telescopic crane used in the TV and film industry for high-angle shots and dynamic camera movements. It requires a crew of two crane technicians and two grips for operation, ensuring stable and precise control during shoots.",
     "Fulcrum to Long End" : "48ft 6in",
-    "Fulcrum to Rear" : "12ft 11in",
-    "Fulcrum to Short End" : "10ft 7in",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Fulcrum to Rear" : "12ft 1in",
+    "Fulcrum to Short End" : "11ft 4in",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Supertechno",
     "Max. Column/Jib Height" : "11ft 10in",
     "Max. Lens Height (Overslung)" : "53ft 6in",
@@ -7610,15 +8173,25 @@
     ]
   },
   {
+    "Arm Travel" : "4.72 m",
     "Category" : "Telescopic Cranes",
+    "Column/Jib Travel" : "0.36 m",
     "Created Date" : "December 28, 2024 7:07 PM",
     "Crew Required" : [
       "2x Crane Grips (lvl 3)",
       "Crane Tech (lvl 2)"
     ],
     "DescriptionText" : "The Technocrane22+ is a telescopic crane used in the TV and film industry for capturing dynamic and high-angle shots. It allows for smooth camera movements and precise control, making it ideal for complex scenes and creative cinematography.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Fulcrum to Long End" : "6.33 m",
+    "Fulcrum to Rear" : "1.91 m",
+    "Fulcrum to Short End" : "1.61 m",
+    "Height" : "1.79 m",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "3.52 m",
     "Manufacturers" : "Supertechno",
+    "Max. Lens Height (Overslung)" : "7.6 m",
+    "Max. Lens Height (Underslung)" : "6.7 m",
+    "Max. Weight" : "432 kg",
     "Min. Transport Required" : [
       "Truck"
     ],
@@ -7627,7 +8200,11 @@
       "Comms",
       "Stabilised Remote Head"
     ],
+    "Payload" : "25 kg",
+    "Speed" : "1.5 m/s",
+    "Tilt Range" : "+60°",
     "WebsiteURL" : "https://www.supertechno.com/technocrane-22",
+    "Width" : "0.78 m",
     "id" : "337",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/technocrane22-7c64480236.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/technocrane22-365171a12e.heic",
@@ -7644,15 +8221,25 @@
     ]
   },
   {
+    "Axis" : "3",
     "Category" : "Stabilised Heads",
+    "Controls" : "Joystick, Pan Bar, Wheels",
     "Created Date" : "December 28, 2024 7:07 PM",
     "Crew Required" : [
       "Head Tech"
     ],
     "DescriptionText" : "The Flight Head Colibri is a stabilized camera head used in the TV and film industry for smooth and dynamic shots, allowing operators to capture high-quality footage with reduced vibrations and shakes while moving.",
-    "Last edited time" : "2026-02-15T13:21:10.061Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Filmotechnic",
+    "Min. Weight" : "10 kg",
     "Name" : "Flight Head Colibri",
+    "Operating Temperature" : "-20 to 40 °C",
+    "Pan Range" : "360°",
+    "Payload" : "20 kg",
+    "Payload (On a Tracking Vehicle)" : "15 kg",
+    "Roll Range" : "±60°",
+    "Speed" : "120°/sec",
+    "Tilt Range" : "-70° to +250°",
     "WebsiteURL" : "https://filmotechnic.nl/colibri/",
     "id" : "338",
     "photoCutouts" : {
@@ -7669,9 +8256,14 @@
       "Head Tech"
     ],
     "DescriptionText" : "The Flight Head Mini is a compact stabilized camera head used in the TV and film industry for smooth and precise camera movement. It is typically mounted on a tripod or rig, enabling operators to achieve dynamic shots with minimal vibrations, enhancing the visual quality of productions.",
-    "Last edited time" : "2026-02-15T13:21:32.106Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Filmotechnic",
+    "Min. Weight" : "11 kg",
     "Name" : "Flight Head Mini",
+    "Pan Range" : "360°",
+    "Payload" : "15 kg",
+    "Roll Range" : "270°",
+    "Tilt Range" : "200°",
     "WebsiteURL" : "https://filmotechnic.nl/flight-head-mini/",
     "id" : "339",
     "photoCutouts" : {
@@ -7688,10 +8280,11 @@
       "Grip"
     ],
     "DescriptionText" : "The 2'4” GF-Slider is a compact sliding mechanism used in the TV and film industry to create smooth camera movements. It is essential for achieving dynamic shots and enhancing the visual storytelling in productions.",
-    "Last edited time" : "2025-09-28T06:53:37.695Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "70 cm",
     "Manufacturers" : "Grip Factory Munich",
     "Name" : "2'4” GF-Slider",
-    "WebsiteURL" : "https://www.gripfactory.com/gf-slider",
+    "WebsiteURL" : "https://www.gripfactory.com/products/tracking-sliders/gf-slider",
     "id" : "340",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/2-4-gf-slider-c250413696.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/2-4-gf-slider-3eed754c53.heic"
@@ -8236,17 +8829,20 @@
     "Category" : "Jib Arms",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "The GF-Jib Slider is a specialized jib arm used in the TV and film industry to create smooth, dynamic camera movements. It allows for the remote control of camera angles and positions, enhancing the visual storytelling by adding fluid motion to shots.",
-    "Last edited time" : "2025-09-27T16:24:18.764Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "68 cm",
     "Manufacturers" : "Grip Factory Munich",
     "Min. Transport Required" : [
       "Van"
     ],
+    "Min. Weight" : "12 kg",
     "Name" : "GF-Jib Slider",
     "Other Requirements" : [
       "Comms",
       "Remote Head"
     ],
     "WebsiteURL" : "https://www.gripfactory.com/gf-jib-slider",
+    "Width" : "25.5 cm",
     "id" : "359",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/gf-jib-slider-269d8ca4f6.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/gf-jib-slider-3f37640d89.heic"
@@ -8504,9 +9100,13 @@
     "Category" : "Vibration Isolators",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "The GF-Mini Shock Absorber is a compact device used in the TV and Film industry to stabilize and dampen vibrations in camera rigs and mounting equipment, ensuring smooth and steady shots during filming.",
-    "Last edited time" : "2025-10-02T20:17:24.375Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Grip Factory Munich",
+    "Max. Payload" : "65 kg",
+    "Min. Payload" : "10 kg",
+    "Min. Weight" : "9.8 kg",
     "Name" : "GF-Mini Shock Absorber",
+    "Operating Temperature" : "-20 to 50 °C",
     "WebsiteURL" : "https://www.gripfactory.com/gf-mini-shock-absorber",
     "id" : "366",
     "photoCutouts" : {
@@ -8520,10 +9120,16 @@
     "Category" : "Vibration Isolators",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "The GF-Iso Dampener is a specialized device used in the TV and film industry to reduce vibrations and prevent unwanted noise during filming. It is particularly useful in stabilizing camera equipment and ensuring smooth operation, enhancing audio and visual quality in production settings.",
-    "Last edited time" : "2025-10-02T20:17:24.375Z",
+    "Height" : "22 cm",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "42 cm",
     "Manufacturers" : "Grip Factory Munich",
+    "Min. Weight" : "9.1 kg",
     "Name" : "GF-Iso Dampener - GFM",
+    "Operating Temperature" : "-20 to 50 °C",
+    "Payload" : "85 kg",
     "WebsiteURL" : "https://www.gripfactory.com/gf-iso-dampener",
+    "Width" : "42 cm",
     "id" : "367",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/gf-iso-dampener-gfm-aa0c35fc78.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/gf-iso-dampener-gfm-b27a578d43.heic"
@@ -8536,9 +9142,13 @@
     "Category" : "Vibration Isolators",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "The GF-Vibration Isolator is a device used in the TV and Film industry to minimize vibrations and shocks that can adversely affect camera stability and sound recording quality, ensuring smoother shots and clearer audio during filming.",
-    "Last edited time" : "2025-10-02T20:17:24.375Z",
+    "Height" : "14.5 cm",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Grip Factory Munich",
+    "Min. Weight" : "10.6 kg",
     "Name" : "GF-Vibration Isolator",
+    "Operating Temperature" : "-20 to 50 °C",
+    "Payload" : "85 kg",
     "WebsiteURL" : "https://www.gripfactory.com/gf-vibration-isolator",
     "id" : "368",
     "photoCutouts" : {
@@ -8552,9 +9162,13 @@
     "Category" : "Vibration Isolators",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "The GF-Maxi Shock Absorber is a specialized device used in the TV and film industry to reduce vibrations and impacts in camera equipment, ensuring smooth and stable shots during production.",
-    "Last edited time" : "2025-10-02T20:17:24.375Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Grip Factory Munich",
+    "Min. Weight" : "41 kg",
     "Name" : "GF-Maxi Shock Absorber",
+    "Operating Temperature" : "-20 to 50 °C",
+    "Payload" : "100 kg",
+    "Travel" : "30 cm",
     "WebsiteURL" : "https://www.gripfactory.com/gf-maxi-shock-absorber",
     "id" : "369",
     "photoCutouts" : {
@@ -8571,10 +9185,11 @@
       "Grip"
     ],
     "DescriptionText" : "The 2m GF-Slider is a specialized equipment used in the TV and Film industry for smooth camera movements. It allows filmmakers to achieve precise and controlled sliding shots, enhancing the visual storytelling by creating dynamic perspectives and transitions.",
-    "Last edited time" : "2025-09-28T06:53:37.652Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "200 cm",
     "Manufacturers" : "Grip Factory Munich",
     "Name" : "2m GF-Slider",
-    "WebsiteURL" : "https://www.gripfactory.com/gf-slider",
+    "WebsiteURL" : "https://www.gripfactory.com/products/tracking-sliders/gf-slider",
     "id" : "370",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/2-4-gf-slider-c250413696.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/2-4-gf-slider-3eed754c53.heic"
@@ -8593,10 +9208,11 @@
       "Grip"
     ],
     "DescriptionText" : "The 2.5m GF-Slider is a camera slider used in the TV and film industry to create smooth, controlled horizontal movements for dynamic shots, enhancing visual storytelling and production quality.",
-    "Last edited time" : "2025-09-28T06:53:37.652Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "250 cm",
     "Manufacturers" : "Grip Factory Munich",
     "Name" : "2.5m GF-Slider",
-    "WebsiteURL" : "https://www.gripfactory.com/gf-slider",
+    "WebsiteURL" : "https://www.gripfactory.com/products/tracking-sliders/gf-slider",
     "id" : "371",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/2-4-gf-slider-c250413696.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/2-4-gf-slider-3eed754c53.heic"
@@ -8615,10 +9231,11 @@
       "Grip"
     ],
     "DescriptionText" : "The 3m GF-Slider is a professional sliding device used in the TV and film industry to achieve smooth camera movements, enhancing the quality of shots during filming. It allows for precise control over the camera's motion, enabling dynamic and fluid scenes.",
-    "Last edited time" : "2025-09-28T06:53:37.652Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "300 cm",
     "Manufacturers" : "Grip Factory Munich",
     "Name" : "3m GF-Slider",
-    "WebsiteURL" : "https://www.gripfactory.com/gf-slider",
+    "WebsiteURL" : "https://www.gripfactory.com/products/tracking-sliders/gf-slider",
     "id" : "372",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/2-4-gf-slider-c250413696.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/2-4-gf-slider-3eed754c53.heic"
@@ -8637,10 +9254,11 @@
       "Grip"
     ],
     "DescriptionText" : "The 4’ GF-Slider is a compact slider used in the TV and film industry to achieve smooth, controlled camera movements for dynamic shots. It allows filmmakers to create professional-looking tracking shots with ease, enhancing the visual storytelling of scenes.",
-    "Last edited time" : "2025-09-28T06:53:37.652Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "120 cm",
     "Manufacturers" : "Grip Factory Munich",
     "Name" : "4’ GF-Slider",
-    "WebsiteURL" : "https://www.gripfactory.com/gf-slider",
+    "WebsiteURL" : "https://www.gripfactory.com/products/tracking-sliders/gf-slider",
     "id" : "373",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/2-4-gf-slider-c250413696.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/2-4-gf-slider-3eed754c53.heic"
@@ -8659,10 +9277,11 @@
       "Grip"
     ],
     "DescriptionText" : "The 5’3” GF-Slider is a compact camera slider used in the TV and film industry to achieve smooth, controlled camera movements for cinematic shots, enhancing production quality and visual storytelling.",
-    "Last edited time" : "2025-09-28T06:53:37.652Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "160 cm",
     "Manufacturers" : "Grip Factory Munich",
     "Name" : "5’3” GF-Slider",
-    "WebsiteURL" : "https://www.gripfactory.com/gf-slider",
+    "WebsiteURL" : "https://www.gripfactory.com/products/tracking-sliders/gf-slider",
     "id" : "374",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/2-4-gf-slider-c250413696.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/2-4-gf-slider-3eed754c53.heic"
@@ -8681,10 +9300,11 @@
       "Grip"
     ],
     "DescriptionText" : "The 1m GF-Slider is a camera slider used in the TV and film industry to create smooth, controlled camera movements for dynamic shots. Designed for ease of use, it enhances the visual storytelling by allowing filmmakers to achieve professional-grade sliding shots without the need for complex equipment setups.",
-    "Last edited time" : "2025-09-28T06:53:37.652Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "100 cm",
     "Manufacturers" : "Grip Factory Munich",
     "Name" : "1m GF-Slider",
-    "WebsiteURL" : "https://www.gripfactory.com/gf-slider",
+    "WebsiteURL" : "https://www.gripfactory.com/products/tracking-sliders/gf-slider",
     "id" : "375",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/2-4-gf-slider-c250413696.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/2-4-gf-slider-3eed754c53.heic"
@@ -8703,10 +9323,11 @@
       "Grip"
     ],
     "DescriptionText" : "The 2' GF-Slider is a compact camera slider used in the TV and film industry to create smooth, controlled camera movements. It allows filmmakers to achieve professional-looking tracking shots and cinematic effects, enhancing the visual storytelling of their projects.",
-    "Last edited time" : "2025-09-28T06:53:37.652Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "60 cm",
     "Manufacturers" : "Grip Factory Munich",
     "Name" : "2' GF-Slider",
-    "WebsiteURL" : "https://www.gripfactory.com/gf-slider",
+    "WebsiteURL" : "https://www.gripfactory.com/products/tracking-sliders/gf-slider",
     "id" : "376",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/2-4-gf-slider-c250413696.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/2-4-gf-slider-3eed754c53.heic"
@@ -9038,12 +9659,15 @@
     "Category" : "Dollies",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "The Doorway Dolly is a specialized equipment used in the TV and film industry for smoothly transporting cameras and gear through doorways and tight spaces, enabling seamless movement during shoots.",
-    "Last edited time" : "2025-10-09T21:25:18.744Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length (Platform)" : "51in",
     "Manufacturers" : "Matthews Studio Equipment Inc",
     "Min. Transport Required" : [
       "Van"
     ],
+    "Min. Weight" : "117lb",
     "Name" : "Doorway Dolly",
+    "Payload" : "800lb",
     "WebsiteURL" : "https://www.msegrip.com/collections/dollies-track/products/doorway-dolly",
     "id" : "385",
     "photoCutouts" : {
@@ -9076,10 +9700,13 @@
     "Category" : "Woodwork",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "Finger wedges are wooden tools used in the TV and film industry for precise alignment and stabilization of various set pieces and props during filming. They help ensure that items remain securely in place, allowing for smoother shots and reducing the need for post-production adjustments.",
-    "Last edited time" : "2026-02-15T13:21:47.496Z",
+    "Height" : "5 mm",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "100 mm",
     "Manufacturers" : "Setgear",
     "Name" : "Finger Wedges",
     "WebsiteURL" : "https://www.setgear.co.uk/products/wedge-finger",
+    "Width" : "20 mm",
     "id" : "387",
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/finger-wedges-72de5b8472.jpg"
@@ -9105,10 +9732,13 @@
     "Category" : "Woodwork",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "Large wedges are commonly used in the TV and film industry for set construction and staging. They provide stability and support for props, set pieces, and equipment, ensuring safety and proper alignment during production.",
-    "Last edited time" : "2026-02-15T13:22:05.148Z",
+    "Height" : "40 mm",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "230 mm",
     "Manufacturers" : "Setgear",
     "Name" : "Large Wedges",
     "WebsiteURL" : "https://www.setgear.co.uk/collections/grip-kit/products/wedges",
+    "Width" : "67 mm",
     "id" : "389",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/large-wedges-99b15547bc.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/large-wedges-78d906a672.heic"
@@ -9289,10 +9919,16 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The VW Amarok 4x4 is a versatile pickup truck used in the TV and film industry for tracking and transporting equipment or crew across various terrains. Its precision driving capabilities make it ideal for on-set mobility and logistics.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Height" : "2.6 m",
+    "Horse Power" : "248 HP",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "6.2 m",
     "Manufacturers" : "Action 99 Cars",
     "Name" : "VW Amarok 4x4",
+    "Riders" : "7",
+    "Speed" : "137mph",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/vw-amarok-4x4/",
+    "Width" : "2.2 m",
     "id" : "399",
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/vw-amarok-4x4-872de2432f.jpg"
@@ -9305,7 +9941,8 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Silverado is a versatile vehicle commonly used in the TV and film industry for transporting crew, equipment, and props on set, especially in rugged terrains where precision driving is required.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "7 m",
     "Manufacturers" : "Action 99 Cars",
     "Name" : "Silverado",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/silverado/",
@@ -9321,7 +9958,8 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The VW Amarok with 150mm Column is Action 99 Cars' Volkswagen Amarok pickup, set up as a tracking vehicle with a column for mounting the camera. Driven by a precision driver, it gives smooth, controlled tracking shots. It sits alongside the firm's VW Amarok 4x4 and VW Amarok UltraArm.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Horse Power" : "378 BHP",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Action 99 Cars",
     "Name" : "VW Amarok with 150mm Column",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/vw-amarok-with-150mm-column/",
@@ -9337,10 +9975,15 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Polaris EV Elite 4x4 is an electric all-terrain vehicle used in the TV and film industry for tracking scenes in rugged environments. Its precision driving capabilities make it ideal for capturing dynamic shots in outdoor settings.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Horse Power" : "30 HP",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "2.8 m",
     "Manufacturers" : "Action 99 Cars",
     "Name" : "Polaris EV Elite 4x4",
+    "Road Legal" : true,
+    "Speed" : "30mph",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/polaris-electric-elite/",
+    "Width" : "1.4 m",
     "id" : "402",
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/polaris-ev-elite-4x4-712561a87a.jpg"
@@ -9375,9 +10018,14 @@
       "U-Crane Operator"
     ],
     "DescriptionText" : "The Polaris RZR Ultra Arm is a specialized tracking vehicle used in the TV and film industry for dynamic shots and precision driving. It is equipped with advanced technology and operated by a crew that includes a head technician, precision driver, and crane operators, allowing for smooth and stable camera movements during filming.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Fulcrum to Long End" : "12ft",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length (Arm)" : "16ft",
     "Manufacturers" : "Action 99 Cars",
     "Name" : "Polaris RZR Ultra Arm",
+    "Operating Temperature" : "-34 to 43 °C",
+    "Pan Range" : "360°",
+    "Speed" : "85mph",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/polaris-rzr-ultra-arm/",
     "id" : "404",
     "photoURLs" : [
@@ -9391,9 +10039,12 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Electric Quad 4x4 is an all-terrain vehicle commonly used in the TV and film industry for tracking shots and off-road scenes. Its precision driving capabilities make it ideal for capturing dynamic action sequences in challenging environments.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "2.25 m",
     "Manufacturers" : "Action 99 Cars",
     "Name" : "Electric Quad 4x4",
+    "Road Legal" : true,
+    "Speed" : "45mph",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/electric-quad-4x4/",
     "id" : "405",
     "photoCutouts" : {
@@ -9413,9 +10064,14 @@
       "U-Crane Operator"
     ],
     "DescriptionText" : "The Polaris Electric Elite Ultra Arm is a specialized tracking vehicle used in the TV and film industry for capturing dynamic shots with precision. It requires a crew of professionals, including a Head Tech, Precision Driver, U-Crane Driver, and U-Crane Operator, to operate effectively, facilitating smooth and controlled movement during filming.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Fulcrum to Long End" : "12ft",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length (Arm)" : "16ft",
     "Manufacturers" : "Action 99 Cars",
     "Name" : "Polaris Electric Elite Ultra Arm",
+    "Operating Temperature" : "-34 to 43 °C",
+    "Pan Range" : "360°",
+    "Speed" : "38mph",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/polaris-electric-elite-ultra-arm/",
     "id" : "406",
     "photoURLs" : [
@@ -9432,9 +10088,12 @@
       "U-Crane Operator"
     ],
     "DescriptionText" : "The VW Amarok UltraArm is a specialized vehicle used in the TV and film industry for tracking shots. It is equipped with advanced mounting systems that allow cameras to capture dynamic footage while following action sequences or moving subjects, enhancing the visual storytelling in productions.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Fulcrum to Long End" : "12ft",
+    "Horse Power" : "378 BHP",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Action 99 Cars",
     "Name" : "VW Amarok UltraArm",
+    "Pan Range" : "360°",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/amarok/",
     "id" : "407",
     "photoURLs" : [
@@ -9448,10 +10107,13 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Lariat is a specialized vehicle used in the TV and film industry, typically requiring a precision driver for stunts or intricate scenes, providing versatility in capturing dynamic action sequences.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Horse Power" : "420 BHP",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length (Working Deck)" : "3.81 m",
     "Manufacturers" : "Action 99 Cars",
     "Name" : "Lariat",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/lariat/",
+    "Width (Working Deck)" : "2.44 m",
     "id" : "408",
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/lariat-f674bb2650.jpg"
@@ -9464,9 +10126,11 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Quad 4x4 is a versatile all-terrain vehicle used in the TV and film industry for tracking shots and navigating challenging landscapes, allowing filmmakers to capture dynamic scenes in remote locations.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "2.25 m",
     "Manufacturers" : "Action 99 Cars",
     "Name" : "Quad 4x4",
+    "Road Legal" : true,
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/quad-4x4/",
     "id" : "409",
     "photoCutouts" : {
@@ -9483,9 +10147,12 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Golf GTI with 150mm Column is Action 99 Cars' VW Golf GTI set up as a high-speed tracking vehicle, with a column for mounting the camera. Driven by a precision driver, it follows fast action. Action 99 Cars also run a VW Golf GTI Ultra Arm and a VW Amarok with 150mm Column.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Action 99 Cars",
+    "Max. Column/Jib Height" : "6ft",
+    "Min. Column/Jib Height" : "3ft",
     "Name" : "Golf GTI with 150mm Column",
+    "Speed" : "140mph",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/golf-gti-150mm-column-high-speed-tracking/",
     "id" : "410",
     "photoURLs" : [
@@ -9499,10 +10166,12 @@
       "Precision Driver"
     ],
     "DescriptionText" : "A low loader is a specialized transport vehicle used in the TV and film industry to move heavy equipment, vehicles, and sets. It features a low deck for easy loading and unloading, making it ideal for transporting large production items safely and efficiently.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length (Working Deck)" : "7 m",
     "Manufacturers" : "Action 99 Cars",
     "Name" : "Low Loader",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/low-loader-1/",
+    "Width" : "2.44 m",
     "id" : "411",
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/low-loader-0bcd318510.jpg"
@@ -9515,10 +10184,15 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Polaris EV 4x4 is an electric all-terrain vehicle used in the TV and film industry for tracking shots and transporting crew and equipment across rugged landscapes, providing a silent and eco-friendly alternative to traditional gas-powered vehicles.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Horse Power" : "30 HP",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "2.8 m",
     "Manufacturers" : "Action 99 Cars",
     "Name" : "Polaris EV 4x4",
+    "Road Legal" : true,
+    "Speed" : "30mph",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/polaris/",
+    "Width" : "1.4 m",
     "id" : "412",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/polaris-ev-4x4-be75f2b392.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/polaris-ev-4x4-8cd4f9b6d4.heic"
@@ -9537,9 +10211,13 @@
       "U-Crane Operator"
     ],
     "DescriptionText" : "The Porsche Ultra Arm is a high-performance camera rig used in the TV and film industry for tracking vehicles. It allows for smooth and precise camera movements while capturing dynamic shots of moving cars, enhancing the visual storytelling in action sequences.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Fulcrum to Long End" : "12ft",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length (Arm)" : "16ft",
     "Manufacturers" : "Action 99 Cars",
     "Name" : "Porsche Ultra Arm",
+    "Operating Temperature" : "-34 to 43 °C",
+    "Pan Range" : "360°",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/porsche/",
     "id" : "413",
     "photoURLs" : [
@@ -9553,9 +10231,12 @@
       "Precision Driver"
     ],
     "DescriptionText" : "The Polaris RZR 4x4 is an all-terrain vehicle used in the TV & Film industry for dynamic outdoor scenes, providing mobility over rugged landscapes while enabling filmmakers to capture action sequences and chase scenes effectively.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Action 99 Cars",
+    "Max. Column/Jib Height" : "6ft",
+    "Min. Column/Jib Height" : "3ft",
     "Name" : "Polaris RZR 4x4",
+    "Speed" : "85mph",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/polaris-rzr-4x4/",
     "id" : "414",
     "photoURLs" : [
@@ -9572,9 +10253,13 @@
       "U-Crane Operator"
     ],
     "DescriptionText" : "The VW Golf GTI Ultra Arm is a specialized vehicle used in the TV & Film industry for tracking shots. It is equipped with advanced technology that allows for smooth camera movements, making it ideal for capturing dynamic scenes while maintaining precision control during filming.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Fulcrum to Long End" : "12ft",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length (Arm)" : "16ft",
     "Manufacturers" : "Action 99 Cars",
     "Name" : "VW Golf GTI Ultra Arm",
+    "Operating Temperature" : "-34 to 43 °C",
+    "Pan Range" : "360°",
     "WebsiteURL" : "https://www.99cars.co.uk/vehicle/vw-golf-gti/",
     "id" : "415",
     "photoURLs" : [
@@ -9583,11 +10268,15 @@
   },
   {
     "Category" : "Remote Heads",
+    "Controls" : "Joystick, Pan Bar, Wheels",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "The Aurora Max is a remote head system used in the TV and film industry for precise camera control. It allows for smooth, automated movements of cameras during shoots, enabling dynamic shots and enhancing production quality.",
-    "Last edited time" : "2025-09-28T07:06:46.365Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "KFX Technology",
+    "Min. Weight" : "17 kg",
     "Name" : "Aurora Max",
+    "Payload" : "45 kg",
+    "Speed" : "120°/sec",
     "WebsiteURL" : "https://www.kfxtechnology.com/aurora-4-2-2-2-2/",
     "id" : "416",
     "photoCutouts" : {
@@ -9598,12 +10287,17 @@
     ]
   },
   {
+    "Axis" : "2 or 3",
     "Category" : "Remote Heads",
+    "Controls" : "Joystick, Pan Bar, Wheels",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "The Aurora Mini is a compact remote head designed for the TV and film industry, allowing for precise camera movement and control from a distance, enhancing the flexibility and creativity of shot composition.",
-    "Last edited time" : "2025-09-28T07:07:05.475Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "KFX Technology",
+    "Min. Weight" : "9 kg",
     "Name" : "Aurora Mini",
+    "Payload" : "25 kg",
+    "Speed" : "120°/sec",
     "WebsiteURL" : "https://www.kfxtechnology.com/kfx-aurora-mini/",
     "id" : "417",
     "photoCutouts" : {
@@ -9848,23 +10542,37 @@
     ]
   },
   {
+    "Arm Travel" : "8.62 m",
     "Category" : "Telescopic Cranes",
+    "Column/Jib Travel" : "0.36 m",
     "Created Date" : "December 28, 2024 7:07 PM",
     "Crew Required" : [
       "2x Crane Grips (lvl 3)",
       "Crane Tech (lvl 2)"
     ],
     "DescriptionText" : "The Scorpio 35 is a telescopic crane used in the TV and film industry for capturing dynamic shots from various heights and angles. It requires a crew of trained operators and is essential for achieving smooth, stabilized camera movements during production.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Fulcrum to Long End" : "10.75 m",
+    "Fulcrum to Rear" : "2.3 m",
+    "Fulcrum to Short End" : "2.1 m",
+    "Height" : "1.99 m",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "4.4 m",
     "Manufacturers" : "Servicevision",
+    "Max. Width" : "1.44 m",
     "Min. Transport Required" : [
       "Truck"
     ],
+    "Min. Weight" : "600 kg",
+    "Min. Width" : "0.735 m",
     "Name" : "Scorpio 35",
     "Other Requirements" : [
       "Comms",
       "Stabilised Remote Head"
     ],
+    "Payload (Overslung)" : "40 kg",
+    "Payload (Underslung)" : "40 kg",
+    "Speed" : "2.6 m/s",
+    "Tilt Range" : "±48°",
     "WebsiteURL" : "https://scorpio.servicevision.es/en/product/grips-en/telescopic-cranes/scorpio-35-en/scorpio-35/",
     "id" : "425",
     "photoCutouts" : {
@@ -9875,7 +10583,7 @@
     ]
   },
   {
-    "Arm Travel" : "37ft 4in",
+    "Arm Travel" : "38ft 6in",
     "Category" : "Telescopic Cranes",
     "Created Date" : "December 28, 2024 7:07 PM",
     "Crew Required" : [
@@ -9885,9 +10593,9 @@
     "DescriptionText" : "Scorpio 45 is a telescopic camera crane made by Servicevision with a reach of 45 feet. It sits between the Scorpio 38 and the Scorpio 55 in the range, rides on a four-wheel base with levelling jacks, and carries a remote head for high-angle shots and moves that push the camera in and out over the action.",
     "Fulcrum to Long End" : "45ft 11in",
     "Fulcrum to Rear" : "9ft 2in",
-    "Fulcrum to Short End" : "7ft 10in",
+    "Fulcrum to Short End" : "7ft 5in",
     "Height" : "7ft",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Length" : "5ft 10in",
     "Manufacturers" : "Servicevision",
     "Max. Lens Height (Overslung)" : "46ft 3in",
@@ -10392,8 +11100,9 @@
       "Gimbal Tech"
     ],
     "DescriptionText" : "The MōVI XL is a high-performance gimbal designed for the TV and film industry, providing smooth and stable camera movements for dynamic shots. It is used by camera operators to achieve professional-quality footage, allowing for versatile shooting angles and fluid motion in various filming environments.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Freefly Systems",
+    "Min. Weight" : "25lb",
     "Name" : "MōVI XL",
     "WebsiteURL" : "https://freeflysystems.com/movi-xl/versatile",
     "id" : "441",
@@ -10686,9 +11395,11 @@
     "Category" : "Tape",
     "Created Date" : "January 1, 2025 7:41 PM",
     "DescriptionText" : "1” Gorilla Tape is a strong, versatile adhesive tape commonly used in the TV and film industry for securing props, cables, and set pieces, ensuring they stay in place during production.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "9 m",
     "Manufacturers" : "Gorilla",
     "Name" : "1” Gorilla Tape",
+    "Operating Temperature" : "0 to 65.5 °C",
     "WebsiteURL" : "https://uk.gorillaglue.com/gorilla-tape-black/",
     "id" : "459",
     "photoCutouts" : {
@@ -10839,10 +11550,10 @@
     "Category" : "Sprays & Lubricants",
     "Created Date" : "January 1, 2025 10:15 PM",
     "DescriptionText" : "TF-90 is a high-performance spray lubricant used in the TV and film industry to ensure smooth operation of equipment, prevent squeaks, and reduce friction on moving parts. It is ideal for maintaining camera rigs, tripods, and other mechanical gear, enhancing their longevity and reliability during production.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Action Can",
     "Name" : "TF-90",
-    "WebsiteURL" : "https://www.actioncan.com/content/uploads/2025/03/1032670_AC_TF-90_500ml-480x480.png",
+    "WebsiteURL" : "https://www.actioncan.com/product/tf-90/",
     "id" : "467",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/tf-90-12cf95f1ef.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/tf-90-7c266aaa7e.heic"
@@ -10855,9 +11566,10 @@
     "Category" : "Sprays & Lubricants",
     "Created Date" : "January 1, 2025 3:32 PM",
     "DescriptionText" : "Specialist WET PTFE Spray is a high-performance lubricant used in the TV & Film industry to reduce friction and prevent wear on camera equipment, rigging, and other moving parts, ensuring smooth operation and longevity of gear during shoots.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "WD40",
     "Name" : "Specialist WET PTFE Spray",
+    "Operating Temperature" : "-20 to 100 °C",
     "WebsiteURL" : "https://wd40.co.uk/product/high-performance-ptfe-lubricant/",
     "id" : "468",
     "photoCutouts" : {
@@ -10871,9 +11583,10 @@
     "Category" : "Sprays & Lubricants",
     "Created Date" : "January 1, 2025 3:31 PM",
     "DescriptionText" : "Specialist Silicone Lubricant is a high-performance product used in the TV & Film industry to reduce friction and noise in equipment such as camera rigs and lighting fixtures, ensuring smooth operation and longevity of mechanical components during production.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "WD40",
     "Name" : "Specialist Silicone Lubricant",
+    "Operating Temperature" : "-35 to 200 °C",
     "WebsiteURL" : "https://wd40.co.uk/product/high-performance-silicone-lubricant/",
     "id" : "469",
     "photoCutouts" : {
@@ -10887,9 +11600,10 @@
     "Category" : "Sprays & Lubricants",
     "Created Date" : "January 1, 2025 3:30 PM",
     "DescriptionText" : "Specialist Dry PTFE Spray is a lubricant used in the TV & Film industry to reduce friction on moving parts of equipment, ensuring smooth operation and preventing wear. It is ideal for use on camera rigs, dollies, and other mechanical components, providing a clean, dry finish without attracting dust or debris.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "WD40",
     "Name" : "Specialist Dry PTFE Spray",
+    "Operating Temperature" : "-45 to 260 °C",
     "WebsiteURL" : "https://wd40.co.uk/product/anti-friction-dry-ptfe-lubricant-spray/",
     "id" : "470",
     "photoCutouts" : {
@@ -10903,9 +11617,10 @@
     "Category" : "Sprays & Lubricants",
     "Created Date" : "January 1, 2025 3:24 PM",
     "DescriptionText" : "Specialist White Lithium Grease is a high-performance lubricant used in the TV & Film industry to reduce friction and wear on moving parts of equipment like cameras, rigs, and lighting fixtures, ensuring smooth operation and longevity of gear during shoots.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "WD40",
     "Name" : "Specialist White Lithium Grease",
+    "Operating Temperature" : "-25 to 130 °C",
     "WebsiteURL" : "https://wd40.co.uk/product/high-performance-white-lithium-grease/",
     "id" : "471",
     "photoCutouts" : {
@@ -11052,8 +11767,9 @@
     "Category" : "Camera Support",
     "Created Date" : "January 4, 2025 9:44 PM",
     "DescriptionText" : "The Ratrocker is a camera support system designed for the TV and film industry, enabling smooth and stable camera movements during shots. It enhances the production quality by providing a versatile platform for various filming techniques, making it easier for operators to achieve dynamic angles and tracking shots.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Ratworks Engineering",
+    "Min. Lens Height" : "8in",
     "Min. Transport Required" : [
       "Car"
     ],
@@ -11188,9 +11904,19 @@
     "Category" : "Motion Control",
     "Created Date" : "December 29, 2024 4:10 PM",
     "DescriptionText" : "The Cinebot Mini is a compact motion control system used in the TV and film industry for precise camera movements and automation, allowing filmmakers to capture dynamic shots with accuracy and repeatability.",
-    "Last edited time" : "2025-09-27T16:58:00.787Z",
+    "Fulcrum to Long End" : "1.3 m",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Mark Roberts Motion Control",
+    "Max. Lens Height (On Pedestal)" : "2.6 m",
+    "Max. Weight (On Pedestal)" : "78 kg",
+    "Min. Lens Height" : "0 m",
+    "Min. Weight (On Pedestal)" : "66 kg",
     "Name" : "Cinebot Mini",
+    "Pan Range (Arm)" : "±360°",
+    "Payload" : "10 kg",
+    "Speed (Arm and Track)" : "4.7 m/s",
+    "Speed (Arm)" : "2.7 m/s",
+    "Speed (Track)" : "2 m/s",
     "WebsiteURL" : "https://www.mrmoco.com/motion-control/cinebot-mini/",
     "id" : "482",
     "photoCutouts" : {
@@ -11402,12 +12128,13 @@
       "Grip"
     ],
     "DescriptionText" : "The Alien Pro is a car mounting system designed for the TV and film industry, allowing for stable and versatile camera placement on vehicles during shoots, enabling dynamic moving shots and enhancing production value.",
-    "Last edited time" : "2025-10-02T20:17:24.375Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Tilta",
     "Min. Transport Required" : [
       "Car"
     ],
     "Name" : "Alien Pro",
+    "Payload" : "28.6lb",
     "WebsiteURL" : "https://tilta.uk/shop/hydra-alien-pro-car-mounting-system/",
     "id" : "493",
     "photoCutouts" : {
@@ -11615,15 +12342,25 @@
     ]
   },
   {
+    "Arm Travel" : "6.87 m",
     "Category" : "Telescopic Cranes",
+    "Column/Jib Travel" : "0.45 m",
     "Created Date" : "December 28, 2024 7:07 PM",
     "Crew Required" : [
       "2x Crane Grips (lvl 3)",
       "Crane Tech (lvl 2)"
     ],
     "DescriptionText" : "The Supertechno30+ is a telescopic crane used in the TV and film industry for capturing dynamic shots from elevated positions. It allows for smooth camera movement and positioning, enabling filmmakers to achieve creative angles and perspectives that enhance storytelling.",
-    "Last edited time" : "2026-12-13T13:41:25.758Z",
+    "Fulcrum to Long End" : "9.56 m",
+    "Fulcrum to Rear" : "2.36 m",
+    "Fulcrum to Short End" : "2.69 m",
+    "Height" : "2.1 m",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "5.05 m",
     "Manufacturers" : "Supertechno",
+    "Max. Lens Height (Overslung)" : "10.4 m",
+    "Max. Lens Height (Underslung)" : "9.2 m",
+    "Max. Weight" : "1360 kg",
     "Min. Transport Required" : [
       "Truck"
     ],
@@ -11632,7 +12369,11 @@
       "Comms",
       "Stabilised Remote Head"
     ],
+    "Payload" : "70 kg",
+    "Speed" : "2.8 m/s",
+    "Tilt Range" : "+60°",
     "WebsiteURL" : "https://www.supertechno.com/supertechno-30",
+    "Width" : "1.36 m",
     "id" : "505",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/supertechno30-4d63d49e16.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/supertechno30-a8daeeabb1.heic",
@@ -11679,9 +12420,12 @@
     "Category" : "Textiles",
     "Created Date" : "January 2, 2025 7:01 AM",
     "DescriptionText" : "Black Bolton is a high-quality textile commonly used in the TV & Film industry for creating backdrops, drapes, and costumes due to its versatile appearance and durability. Its dimensions of 5ft in width and 50m in length make it suitable for various production needs.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-14T12:46:41.245Z",
     "Length" : "50m",
     "Manufacturers" : "Various",
+    "Min. Transport Required" : [
+      "Car"
+    ],
     "Name" : "Black Bolton",
     "WebsiteURL" : "https://taw.eu.com/collections/bolton/products/black-bolton?variant=42270849335491",
     "Width" : "5ft",
@@ -11769,13 +12513,13 @@
     "Category" : "Camera Support",
     "Created Date" : "2025-09-22T17:21:45.082Z",
     "DescriptionText" : "Hand Held Bars (19mm) are camera support accessories used in the TV and film industry to provide stability and control during handheld shooting. They allow operators to easily maneuver the camera while maintaining a steady shot, enhancing the overall production quality.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Movie Camera Support",
     "Min. Transport Required" : [
       "Car"
     ],
     "Name" : "Hand Held Bars (19mm)",
-    "WebsiteURL" : "https://www.moviecamerasupport.com/product_detail.php/pname/MCS-B002",
+    "WebsiteURL" : "https://www.moviecamerasupport.com/product_detail.php/pname/MCS-B019",
     "id" : "7BC3CED9-B334-4ABD-BDF6-81F1241649FB",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/hand-held-bars-19mm-5ac4f33a5e.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/hand-held-bars-19mm-3458b1b38c.heic"
@@ -11791,11 +12535,12 @@
       "Grip"
     ],
     "DescriptionText" : "The \"Moy-to-Boss\" is a camera support device used in the TV and film industry to stabilize cameras during shooting, allowing for smooth movement and preventing unwanted vibrations. It typically requires grip crew and is transported by car.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Grip Factory Munich",
     "Min. Transport Required" : [
       "Car"
     ],
+    "Min. Weight" : "1.9 kg",
     "Name" : "Moy-to-Boss",
     "WebsiteURL" : "https://www.gripfactory.com/product/euro-adapter-to-mitchell-plate",
     "id" : "99924CBC-A3DD-48E1-9BCD-5D7EDFA17FEB",
@@ -11829,14 +12574,21 @@
     ]
   },
   {
+    "Arm Travel" : "6ft 9in",
     "Category" : "Telescopic Cranes",
     "Created Date" : "2025-09-22T21:36:41.939Z",
     "Crew Required" : [
       "Crane Tech (lvl 2)"
     ],
     "DescriptionText" : "The MiniScope 7 is a lightweight telescopic crane designed for use in the TV and film industry, allowing for dynamic camera movement and stable shots from various heights and angles, enhancing production flexibility and creativity.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Fulcrum to Long End" : "11ft 4in",
+    "Fulcrum to Rear" : "5ft 10in",
+    "Fulcrum to Short End" : "4ft 8in",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "10ft 10in",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
+    "Max. Lens Height (Overslung)" : "17ft 10in",
+    "Max. Lens Height (Underslung)" : "13ft 1in",
     "Min. Transport Required" : [
       "Van"
     ],
@@ -11845,7 +12597,10 @@
       "Comms",
       "Stabilised Remote Head"
     ],
-    "WebsiteURL" : "https://www.chapman-leonard.com/product/miniscope-5/",
+    "Payload" : "150lb",
+    "Speed" : "3.5ft/sec",
+    "Tilt Range" : "+58.5°",
+    "WebsiteURL" : "https://www.chapman-leonard.com/product/miniscope-7/",
     "id" : "3073012C-A4BE-4162-87A7-26962CFAE713",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/miniscope-5-d786786cb2.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/miniscope-5-2be7683498.heic"
@@ -12012,6 +12767,7 @@
     ]
   },
   {
+    "Capacity" : "1056 Wh",
     "Category" : "Power",
     "Created Date" : "2025-09-24T20:34:08.969Z",
     "DescriptionText" : "Great for charging dollies and for powering the essential coffee machine. Can be solar charged.",
@@ -12019,10 +12775,16 @@
       "1056Wh",
       "1800W"
     ],
-    "Last edited time" : "2026-11-24T17:32:24.445Z",
+    "Height" : "10.5in",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "14.8in",
     "Manufacturers" : "Anker",
+    "Min. Weight" : "12.9 kg",
     "Name" : "SOLIX C1000 Portable Power Station",
+    "Operating Temperature" : "-20 to 40 °C",
+    "Output" : "1800 W",
     "WebsiteURL" : "https://www.ankersolix.com/uk/products/c1000?variant=51162041352528&ref=naviMenu_1_1_2_1_img",
+    "Width" : "8.07in",
     "id" : "18CCB8CB-88C8-4A40-A6D2-6F82274F0E6F",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/solix-c1000-portable-power-station-a184066fed.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/solix-c1000-portable-power-station-2dba9c9a64.heic"
@@ -12637,10 +13399,12 @@
   {
     "Category" : "Heavy Duty Carts",
     "Created Date" : "2025-09-27T23:00:52.382Z",
-    "Last edited time" : "2026-12-13T13:56:19.667Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length (Base)" : "72in",
     "Manufacturers" : "MRF",
     "Name" : "Track Barrow",
     "WebsiteURL" : "https://appliedtruck.co.uk/film-tv-industry/",
+    "Width (Base)" : "28in",
     "id" : "6F69C096-8D04-492F-82F4-9726CFBBD817",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/track-barrow-486d13b2fb.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/track-barrow-c77a33d0a8.heic"
@@ -12714,10 +13478,11 @@
     "Features" : [
       "Converts to Bowl-Euro, Bowl-Mitchell, Euro-Mitchell, Mitchell-Bowl, etc."
     ],
-    "Last edited time" : "2025-09-28T06:30:34.764Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "ProAim",
+    "Min. Weight" : "5.45 kg",
     "Name" : "Multi Adapter Kit (Mitchell – Euro/Elemac - Bowl)",
-    "WebsiteURL" : "https://proaim.co.uk/collections/mitchell-mounts-risers/products/proaim-multi-adapter-kit-mitchell-euro-elemac-bowl-for-camera-rigging",
+    "WebsiteURL" : "https://proaim.co.uk/products/proaim-multi-adapter-kit-mitchell-euro-elemac-bowl-for-camera-rigging-1",
     "id" : "4AF15D5B-159D-408F-8430-0D7ECCD1EBF9",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/multi-adapter-kit-mitchell-euro-elemac-b-023b45e6b2.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/multi-adapter-kit-mitchell-euro-elemac-b-e03d02a156.heic",
@@ -15638,10 +16403,20 @@
   {
     "Category" : "Collapsible",
     "Created Date" : "2025-10-05T20:15:30.425Z",
-    "Last edited time" : "2026-12-13T13:56:07.004Z",
+    "Height" : "23in",
+    "Height (Folded)" : "22in",
+    "Inside Length" : "38in",
+    "Inside Width" : "22.75in",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
+    "Length" : "55in",
+    "Length (Folded)" : "41in",
     "Manufacturers" : "Tipke",
+    "Min. Weight" : "33lb",
     "Name" : "Foldit Cart",
+    "Payload" : "330lb",
     "WebsiteURL" : "https://www.tipkemfg.com/foldit/",
+    "Width" : "30.25in",
+    "Width (Folded)" : "9.5in",
     "id" : "A2AD3900-17EA-410A-A743-EE6B650660DD",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/foldit-cart-f08d248592.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/foldit-cart-01352e9465.heic",
@@ -15653,7 +16428,7 @@
     ]
   },
   {
-    "Arm Travel" : "18ft 4in",
+    "Arm Travel" : "19ft 6in",
     "Category" : "Telescopic Cranes",
     "Column/Jib Travel" : "2ft 8in",
     "Created Date" : "2025-10-06T13:50:02.234Z",
@@ -15666,7 +16441,7 @@
     "Fulcrum to Rear" : "6ft 11in",
     "Fulcrum to Short End" : "4ft 8in",
     "Height" : "5ft 5in",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Length" : "11ft 1in",
     "Manufacturers" : "MovieBird",
     "Max. Lens Height (Overslung)" : "26ft 2in",
@@ -15701,8 +16476,9 @@
   {
     "Category" : "Sliders",
     "Created Date" : "2025-10-07T16:05:53.659Z",
-    "Last edited time" : "2025-10-07T16:06:42.045Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Grip Factory Munich",
+    "Min. Weight" : "1.48 kg",
     "Name" : "Single Scaffold Adapter for GF‑Slider",
     "WebsiteURL" : "https://www.gripfactory.com/product/adapter-for-gf-slider-to-scaffold-tube",
     "id" : "B5BD55C4-4666-4C0D-81E1-3E4A607A0F05",
@@ -15718,8 +16494,9 @@
   {
     "Category" : "Sliders",
     "Created Date" : "2025-10-07T16:06:49.875Z",
-    "Last edited time" : "2026-11-24T17:32:24.445Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Grip Factory Munich",
+    "Min. Weight" : "1.4 kg",
     "Name" : "Levelling Leg for GF‑Slider",
     "WebsiteURL" : "https://www.gripfactory.com/product/leveling-leg-for-gf-slider-with-levelling-pads",
     "id" : "8BADD65C-A3D1-43BD-8F9F-5F0C792B1176",
@@ -15733,8 +16510,9 @@
   {
     "Category" : "Sliders",
     "Created Date" : "2025-10-07T16:07:12.025Z",
-    "Last edited time" : "2025-10-07T16:07:29.957Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Grip Factory Munich",
+    "Min. Weight" : "2.9 kg",
     "Name" : "Scaffold Tube Double Mount for GF‑Slider",
     "WebsiteURL" : "https://www.gripfactory.com/product/scaffold-tube-double-mount-for-gf-slider-adjustable-width",
     "id" : "241E5AC6-71C9-4145-A58B-B9A69F8047BD",
@@ -15752,9 +16530,11 @@
       "Grip"
     ],
     "DescriptionText" : "",
-    "Last edited time" : "2026-11-24T17:32:24.445Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Grip Factory Munich",
+    "Min. Weight" : "1.1 kg",
     "Name" : "Levelling Head on Modulus-X™ & Cheese Plates",
+    "Tilt Range" : "±45.6°",
     "WebsiteURL" : "https://www.gripfactory.com/product/levelling-head-on-modulus-x-cheese-plates",
     "id" : "7051BA44-3D26-411A-B518-4936181E3751",
     "photoCutouts" : {
@@ -15781,8 +16561,9 @@
       "Grip"
     ],
     "DescriptionText" : "Our new Universal Bearing Adapter is the perfect fit for the GFM Modulus-X Rotary Adapter or other bearings. It effortlessly connects Modulus-X to any other truss and additionally enables grips to build rotary rigs with traditional Truss systems.",
-    "Last edited time" : "2025-10-07T16:13:53.300Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Grip Factory Munich",
+    "Min. Weight" : "5 kg",
     "Name" : "Universal Bearing Adapter",
     "WebsiteURL" : "https://www.gripfactory.com/product/universal-bearing-adapter",
     "id" : "17F3E07F-6585-45CB-9EA2-98133410D2A1",
@@ -16121,10 +16902,10 @@
     "Category" : "Camera Support",
     "Created Date" : "2025-10-10T07:10:02.044Z",
     "DescriptionText" : "The GF-Turtle Base is the Swiss Army knife for every grip: versatile, compact, and built for durability.\n\nIt offers quick, tool-free setup and features a modular design, providing an empty side compatible with all GFM adapters, and multiple 3/8\" threaded holes arranged in a cheese plate pattern for added flexibility.",
-    "Last edited time" : "2025-10-10T07:11:37.732Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Grip Factory Munich",
     "Name" : "GF-Turtle Base – 3-Leg Version Set",
-    "WebsiteURL" : "https://www.gripfactory.com/product/gf-turtle-base-3-leg-version-set-incl-transport-case",
+    "WebsiteURL" : "https://www.gripfactory.com/products/bases-rigs/turtle-base",
     "id" : "88A95E1B-D64C-43A5-8281-C34616F74AC0",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/gf-turtle-base-3-leg-version-set-0dee9946a9.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/gf-turtle-base-3-leg-version-set-d4461ec8f8.heic",
@@ -16143,10 +16924,10 @@
     "Category" : "Camera Support",
     "Created Date" : "2025-10-10T07:12:03.945Z",
     "DescriptionText" : "The GF-Turtle Base is the Swiss Army knife for every grip: versatile, compact, and built for durability.\n\nIt offers quick, tool-free setup and features a modular design, providing an empty side compatible with all GFM adapters, and multiple 3/8\" threaded holes arranged in a cheese plate pattern for added flexibility.\n\nThe 4-leg version takes things one step further, incorporating a fixed Mitchell plate that seamlessly supports the GFM Turnstile mount on the opposite side.",
-    "Last edited time" : "2025-10-10T07:12:49.273Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Grip Factory Munich",
     "Name" : "GF-Turtle Base – 4-Leg Version Set",
-    "WebsiteURL" : "https://www.gripfactory.com/product/gf-turtle-base-3-leg-version-set-incl-transport-case",
+    "WebsiteURL" : "https://www.gripfactory.com/products/bases-rigs/turtle-base",
     "id" : "537387FE-8AAE-41B4-B2CE-768F91944FE2",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/gf-turtle-base-4-leg-version-set-98791f0198.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/gf-turtle-base-4-leg-version-set-91d49da926.heic",
@@ -16337,9 +17118,12 @@
       "4 m / 13 ft.",
       "5,5 m / 18 ft."
     ],
-    "Last edited time" : "2025-10-10T11:28:12.196Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Panther Europe",
+    "Max. Length" : "5.5 m",
+    "Min. Length" : "0.5 m",
     "Name" : "Precision Mono Track",
+    "Payload (Supported Every 70cm)" : "3000 kg",
     "WebsiteURL" : "https://www.panther.tv/p/precision-mono-track",
     "id" : "B247F75A-898E-4FCE-8F01-7B8DD6DAAB81",
     "photoCutouts" : {
@@ -16445,9 +17229,11 @@
     "Category" : "Modtruss/Modulus-X",
     "Created Date" : "2025-12-23T17:36:50.347Z",
     "DescriptionText" : "Grip Factory Munich's Adjustable L-Camera Plate is an L-shaped aluminium plate that bolts to a Modulus-X section and lets the camera package be lined up with the rig's centre line, sideways and up and down. Two curved slots and one straight slot take the camera screws, and the rest of the plate is drilled with through-holes.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Grip Factory Munich",
+    "Min. Weight" : "2.83 kg",
     "Name" : "Adjustable L-Camera Plate for Modulus-X™",
+    "Payload" : "30 kg",
     "WebsiteURL" : "https://www.gripfactory.com/product/l-camera-plate-for-modulus-x",
     "id" : "AE54F7CE-F435-4113-B7E8-ED4CD93D03D7",
     "photoCutouts" : {
@@ -16469,8 +17255,9 @@
   {
     "Category" : "Modtruss/Modulus-X",
     "Created Date" : "2025-12-23T17:43:52.498Z",
-    "Last edited time" : "2026-11-24T17:32:24.445Z",
+    "Last edited time" : "2026-12-14T13:59:01.479Z",
     "Manufacturers" : "Grip Factory Munich",
+    "Min. Weight" : "1.5 kg",
     "Name" : "GF-Slider Accessories Mount to Modulus-X™",
     "WebsiteURL" : "https://www.gripfactory.com/product/gf-slider-accessories-mount-to-modulus-x",
     "id" : "4BA1F6C5-2B95-4D13-BE75-41BC4E9CD1DD",
