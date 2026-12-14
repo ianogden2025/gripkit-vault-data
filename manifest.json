@@ -1,21 +1,21 @@
 {
-  "commit" : "2d224aace566ca4a35452570dc25ac0a58f993de",
+  "commit" : "f0604c3671798d17c494b273f76269c8eba02744",
   "currentTag" : "v2.0.0",
-  "dataVersion" : "v2.0.10",
+  "dataVersion" : "v2.0.11",
   "files" : [
     {
       "name" : "items",
       "path" : "data/items.json",
       "schemaVersion" : 1,
-      "sha256" : "f5156f68e42c07bf6d1bbb4ceecfdd17f6f48bfd757efa8aa3336ba3bfbb648b",
-      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@2d224aace566ca4a35452570dc25ac0a58f993de/data/items.json"
+      "sha256" : "ae90430c31e5ee81ce830741b178ff7b02302169b5b3fab188c2d57a089243de",
+      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@f0604c3671798d17c494b273f76269c8eba02744/data/items.json"
     },
     {
       "name" : "rentalcompanies",
       "path" : "data/rentalcompanies.json",
       "schemaVersion" : 1,
       "sha256" : "b4c7513762e0f9100ba90dc51b1a6ab0672a73268539d588b558fe286dfd4428",
-      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@2d224aace566ca4a35452570dc25ac0a58f993de/data/rentalcompanies.json"
+      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@f0604c3671798d17c494b273f76269c8eba02744/data/rentalcompanies.json"
     },
     {
       "name" : "guide",
@@ -25,8 +25,8 @@
       "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@259db16d39a970e9af50fcebf98f413613460d6a/data/guide.json"
     }
   ],
-  "lastUpdated" : "2026-12-14T12:11:53Z",
+  "lastUpdated" : "2026-12-14T14:00:19Z",
   "manifestVersion" : 1,
-  "whatsNewSHA256" : "1d715b0c57d86941b4b010ee4d2d548ce663fbe7bdac10c6088ee39e90cddaa2",
-  "whatsNewURL" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@2d224aace566ca4a35452570dc25ac0a58f993de/whatsnew.json"
+  "whatsNewSHA256" : "77e5080bc79215d6fc1949065dd66a63053ccfa3971cd57908a9f7fe5643f650",
+  "whatsNewURL" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@f0604c3671798d17c494b273f76269c8eba02744/whatsnew.json"
 }
