@@ -1,11 +1,21 @@
 {
   "added" : [
-
+    "24in CL Slider",
+    "36in CL Slider",
+    "48in CL Slider",
+    "72in CL Slider",
+    "Albatross and Super Falcon II Central Board",
+    "Albatross and Super Falcon II Universal Wheels, Mixed Hardness",
+    "Albatross Front Board",
+    "Albatross Low Board Kit",
+    "Albatross Side Boards",
+    "Capinera Evolution Battery",
+    "… +441 more"
   ],
   "counts" : {
-    "added" : 0,
+    "added" : 451,
     "removed" : 0,
-    "updated" : 272
+    "updated" : 24
   },
   "date" : "2026-12-14",
   "notes" : [
@@ -14,19 +24,19 @@
   "removed" : [
 
   ],
-  "summary" : "Updated Docz Foot Stabiliser; Updated Monopod (Alana); Updated Cheese Plate; Updated Short Double Joint Arm; Updated Medium Double Joint Arm; Updated Long Double Joint Arm; Updated Double El-bo Arm; Updated Angled El-bo Arm; and 264 more",
+  "summary" : "Added 451 items: 365 in Dolly Accessories, 61 in Camera Support, 6 in Dollies, 6 in Jib Arms, 5 in Sliders, 4 in Vibration Isolators, 3 in Specialist Rigging, 1 in Levelling Heads; Updated Super Falcon II; Updated Cricket; Updated S Type; Updated Fisher Skateboard Wheels; Updated Fisher Centre Mount; Updated GF-Electric Column; Updated GF-Primo Ultra Dolly Base; and 18 more",
   "updated" : [
-    "Docz Foot Stabiliser",
-    "Monopod (Alana)",
-    "Cheese Plate",
-    "Short Double Joint Arm",
-    "Medium Double Joint Arm",
-    "Long Double Joint Arm",
-    "Double El-bo Arm",
-    "Angled El-bo Arm",
-    "El-bo Arm",
-    "Arrihead 2",
-    "… +262 more"
+    "Super Falcon II",
+    "Cricket",
+    "S Type",
+    "Fisher Skateboard Wheels",
+    "Fisher Centre Mount",
+    "GF-Electric Column",
+    "GF-Primo Ultra Dolly Base",
+    "GF-Primo Dolly Base",
+    "GF-Solo Dolly",
+    "GF-Secondo Dolly Base",
+    "… +14 more"
   ],
-  "version" : "v2.0.14"
+  "version" : "v2.0.15"
 }
