@@ -1,21 +1,11 @@
 {
   "added" : [
-    "24in CL Slider",
-    "36in CL Slider",
-    "48in CL Slider",
-    "72in CL Slider",
-    "Albatross and Super Falcon II Central Board",
-    "Albatross and Super Falcon II Universal Wheels, Mixed Hardness",
-    "Albatross Front Board",
-    "Albatross Low Board Kit",
-    "Albatross Side Boards",
-    "Capinera Evolution Battery",
-    "… +441 more"
+
   ],
   "counts" : {
-    "added" : 451,
+    "added" : 0,
     "removed" : 0,
-    "updated" : 24
+    "updated" : 327
   },
   "date" : "2026-12-14",
   "notes" : [
@@ -24,19 +14,19 @@
   "removed" : [
 
   ],
-  "summary" : "Added 451 items: 365 in Dolly Accessories, 61 in Camera Support, 6 in Dollies, 6 in Jib Arms, 5 in Sliders, 4 in Vibration Isolators, 3 in Specialist Rigging, 1 in Levelling Heads; Updated Super Falcon II; Updated Cricket; Updated S Type; Updated Fisher Skateboard Wheels; Updated Fisher Centre Mount; Updated GF-Electric Column; Updated GF-Primo Ultra Dolly Base; and 18 more",
+  "summary" : "Updated Fisher 10 Ice Skates; Updated Custom Dolly Jib Marks; Updated Standard Dolly Jib Marks; Updated 24in CL Slider; Updated 36in CL Slider; Updated 48in CL Slider; Updated 72in CL Slider; Updated Albatross and Super Falcon II Central Board; and 326 more",
   "updated" : [
-    "Super Falcon II",
-    "Cricket",
-    "S Type",
-    "Fisher Skateboard Wheels",
-    "Fisher Centre Mount",
-    "GF-Electric Column",
-    "GF-Primo Ultra Dolly Base",
-    "GF-Primo Dolly Base",
-    "GF-Solo Dolly",
-    "GF-Secondo Dolly Base",
-    "… +14 more"
+    "Fisher 10 Ice Skates",
+    "Custom Dolly Jib Marks",
+    "Standard Dolly Jib Marks",
+    "24in CL Slider",
+    "36in CL Slider",
+    "48in CL Slider",
+    "72in CL Slider",
+    "Albatross and Super Falcon II Central Board",
+    "Albatross and Super Falcon II Universal Wheels, Mixed Hardness",
+    "Albatross Front Board",
+    "… +317 more"
   ],
-  "version" : "v2.0.15"
+  "version" : "v2.0.16"
 }
