@@ -5,7 +5,7 @@
   "counts" : {
     "added" : 0,
     "removed" : 0,
-    "updated" : 36
+    "updated" : 1
   },
   "date" : "2026-12-15",
   "notes" : [
@@ -14,19 +14,9 @@
   "removed" : [
 
   ],
-  "summary" : "Updated Super Milo; Updated Lenny Arm II Plus; Updated Lenny Mini; Updated Lenny Arm III; Updated Foxy Pro; Updated Foxy Pro Air; Updated Fisher Skateboard Wheels; Updated Fisher 23 Arm; and 35 more",
+  "summary" : "Updated Maxima; Added 18 Makers’ Names and Codes; Updated 314728; Updated 314729; Updated 314580; Updated 310147; Updated Jib Around Kit; Updated 314732",
   "updated" : [
-    "Super Milo",
-    "Lenny Arm II Plus",
-    "Lenny Mini",
-    "Lenny Arm III",
-    "Foxy Pro",
-    "Foxy Pro Air",
-    "Fisher Skateboard Wheels",
-    "Fisher 23 Arm",
-    "GF-8 Xten",
-    "GF-8",
-    "… +26 more"
+    "Maxima"
   ],
-  "version" : "v2.0.18"
+  "version" : "v2.0.19"
 }
