@@ -11745,7 +11745,7 @@
   },
   {
     "Category" : "Gimbals",
-    "Controls" : "Joystick",
+    "Controls" : "Wheels, Joystick, Handheld",
     "Created Date" : "December 28, 2024 7:07 PM",
     "Crew Required" : [
       "Gimbal Tech"
@@ -11759,7 +11759,7 @@
       "Powers the camera at 12 V, plus focus and a monitor"
     ],
     "Height" : "21in",
-    "Last edited time" : "2026-12-14T19:45:16.401Z",
+    "Last edited time" : "2026-12-15T23:52:23.161Z",
     "Length" : "7in",
     "Manufacturers" : "Arri",
     "Max. Weight" : "35.5kg",
