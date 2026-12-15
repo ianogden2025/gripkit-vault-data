@@ -1947,15 +1947,12 @@
       "Needs three-phase 380 V, or an 8 kVA generator",
       "Sends its position live to Unreal Engine"
     ],
-    "Fulcrum to Long End" : "3.1 m",
-    "Fulcrum to Long End (Long Arm)" : "6.1 m",
-    "Last edited time" : "2026-12-14T19:45:16.401Z",
+    "Fulcrum to Long End" : "6.1 m",
+    "Last edited time" : "2026-12-15T23:25:52.751Z",
     "Manufacturers" : "Mark Roberts Motion Control",
-    "Max. Lens Height" : "4.1 m",
-    "Max. Lens Height (Long Arm)" : "6.1 m",
+    "Max. Lens Height" : "6.1 m",
     "Max. Weight" : "1456 kg",
-    "Min. Lens Height" : "-0.75 m",
-    "Min. Weight" : "856 kg",
+    "Min. Lens Height" : "-2.75 m",
     "Name" : "Super Milo",
     "Pan Range (Arm)" : "Unlimited",
     "Pan Range (Head)" : "Unlimited",
@@ -1983,6 +1980,26 @@
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/super-milo-90e12a6fb1.jpg"
     ],
+    "versions" : {
+      "Long Arm" : {
+        "figures" : {
+          "Fulcrum to Long End" : "6.1 m",
+          "Max. Lens Height" : "6.1 m",
+          "Max. Weight" : "1456 kg",
+          "Min. Lens Height" : "-2.75 m"
+        },
+        "place" : 2
+      },
+      "Standard Arm" : {
+        "figures" : {
+          "Fulcrum to Long End" : "3.1 m",
+          "Max. Lens Height" : "4.1 m",
+          "Max. Weight" : "856 kg",
+          "Min. Lens Height" : "-0.75 m"
+        },
+        "place" : 1
+      }
+    },
     "videoURLs" : [
       "https://youtu.be/z9ezjYBzXWI"
     ]
@@ -3856,21 +3873,636 @@
       "Weight buckets three, four or five weights wide",
       "Arm is under 12 in square"
     ],
-    "Last edited time" : "2026-12-14T19:45:16.401Z",
+    "Fulcrum to Long End" : "38ft 4in",
+    "Last edited time" : "2026-12-15T23:25:52.751Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
+    "Max. Lens Height (Underslung)" : "37ft 4in",
+    "Max. Weight" : "3704lb",
+    "Min. Weight" : "1087lb",
     "Name" : "Lenny Arm II Plus",
     "Other Requirements" : [
       "Comms",
       "Remote Head"
     ],
+    "Payload (Cable System)" : "282lb",
     "WebsiteURL" : "https://www.chapman-leonard.com/product/lenny-arm-ii-plus/",
     "id" : "127",
+    "pdfTitles" : [
+      "Manual"
+    ],
+    "pdfTypes" : [
+      "Manual"
+    ],
+    "pdfURLs" : [
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/lenny-arm-ii-plus-52dfe558f1.pdf"
+    ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/lenny-arm-ii-plus-4537c88d1f.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/lenny-arm-ii-plus-63f8104abf.heic"
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/lenny-arm-ii-plus-4537c88d1f.jpg"
-    ]
+    ],
+    "versions" : {
+      "Configuration 1" : {
+        "figures" : {
+          "Fulcrum to Long End" : "4ft 9in",
+          "Max. Lens Height (Underslung)" : "7ft 5in",
+          "Max. Weight" : "1555lb",
+          "Min. Weight" : "380lb",
+          "Payload" : "588lb"
+        },
+        "place" : 1
+      },
+      "Configuration 10" : {
+        "figures" : {
+          "Fulcrum to Long End" : "19ft",
+          "Max. Lens Height (Underslung)" : "16ft 6in",
+          "Max. Weight" : "1889lb",
+          "Min. Weight" : "559lb",
+          "Payload" : "173lb"
+        },
+        "place" : 10
+      },
+      "Configuration 11" : {
+        "figures" : {
+          "Fulcrum to Long End" : "9ft 2in",
+          "Max. Lens Height (Underslung)" : "10ft 8in",
+          "Max. Weight" : "2309lb",
+          "Min. Weight" : "481lb",
+          "Payload" : "673lb"
+        },
+        "place" : 11
+      },
+      "Configuration 12" : {
+        "figures" : {
+          "Fulcrum to Long End" : "13ft 10in",
+          "Max. Lens Height (Underslung)" : "14ft 1in",
+          "Max. Weight" : "2070lb",
+          "Min. Weight" : "541lb",
+          "Payload" : "378lb"
+        },
+        "place" : 12
+      },
+      "Configuration 13" : {
+        "figures" : {
+          "Fulcrum to Long End" : "18ft 5in",
+          "Max. Lens Height (Underslung)" : "17ft 4in",
+          "Max. Weight" : "1974lb",
+          "Min. Weight" : "601lb",
+          "Payload" : "218lb"
+        },
+        "place" : 13
+      },
+      "Configuration 14" : {
+        "figures" : {
+          "Fulcrum to Long End" : "7ft 3in",
+          "Max. Lens Height (Underslung)" : "10ft 8in",
+          "Max. Weight" : "2108lb",
+          "Min. Weight" : "482lb",
+          "Payload" : "800lb"
+        },
+        "place" : 14
+      },
+      "Configuration 15" : {
+        "figures" : {
+          "Fulcrum to Long End" : "8ft 11in",
+          "Max. Lens Height (Underslung)" : "12ft",
+          "Max. Weight" : "2305lb",
+          "Min. Weight" : "500lb",
+          "Payload (Cable System)" : "800lb"
+        },
+        "place" : 15
+      },
+      "Configuration 16" : {
+        "figures" : {
+          "Fulcrum to Long End" : "13ft 4in",
+          "Max. Lens Height (Underslung)" : "15ft 4in",
+          "Max. Weight" : "2243lb",
+          "Min. Weight" : "560lb",
+          "Payload (Cable System)" : "538lb"
+        },
+        "place" : 16
+      },
+      "Configuration 17" : {
+        "figures" : {
+          "Fulcrum to Long End" : "16ft 2in",
+          "Max. Lens Height (Underslung)" : "17ft 4in",
+          "Max. Weight" : "2165lb",
+          "Min. Weight" : "601lb",
+          "Payload" : "415lb"
+        },
+        "place" : 17
+      },
+      "Configuration 18" : {
+        "figures" : {
+          "Fulcrum to Long End" : "20ft 8in",
+          "Max. Lens Height (Underslung)" : "20ft 8in",
+          "Max. Weight" : "2067lb",
+          "Min. Weight" : "661lb",
+          "Payload" : "260lb"
+        },
+        "place" : 18
+      },
+      "Configuration 19" : {
+        "figures" : {
+          "Fulcrum to Long End" : "22ft 3in",
+          "Max. Lens Height (Underslung)" : "22ft",
+          "Max. Weight" : "2014lb",
+          "Min. Weight" : "679lb",
+          "Payload" : "200lb"
+        },
+        "place" : 19
+      },
+      "Configuration 2" : {
+        "figures" : {
+          "Fulcrum to Long End" : "7ft 9in",
+          "Max. Lens Height (Underslung)" : "9ft 5in",
+          "Max. Weight" : "1298lb",
+          "Min. Weight" : "422lb",
+          "Payload" : "298lb"
+        },
+        "place" : 2
+      },
+      "Configuration 20" : {
+        "figures" : {
+          "Fulcrum to Long End" : "8ft 10in",
+          "Max. Lens Height (Underslung)" : "12ft 10in",
+          "Max. Weight" : "2190lb",
+          "Min. Weight" : "524lb",
+          "Payload (Cable System)" : "800lb"
+        },
+        "place" : 20
+      },
+      "Configuration 21" : {
+        "figures" : {
+          "Fulcrum to Long End" : "11ft 7in",
+          "Max. Lens Height (Underslung)" : "14ft 11in",
+          "Max. Weight" : "2504lb",
+          "Min. Weight" : "566lb",
+          "Payload (Cable System)" : "783lb"
+        },
+        "place" : 21
+      },
+      "Configuration 22" : {
+        "figures" : {
+          "Fulcrum to Long End" : "13ft 2in",
+          "Max. Lens Height (Underslung)" : "16ft 2in",
+          "Max. Weight" : "2397lb",
+          "Min. Weight" : "583lb",
+          "Payload (Cable System)" : "658lb"
+        },
+        "place" : 22
+      },
+      "Configuration 23" : {
+        "figures" : {
+          "Fulcrum to Long End" : "17ft 7in",
+          "Max. Lens Height (Underslung)" : "19ft 6in",
+          "Max. Weight" : "2215lb",
+          "Min. Weight" : "643lb",
+          "Payload" : "423lb"
+        },
+        "place" : 23
+      },
+      "Configuration 24" : {
+        "figures" : {
+          "Fulcrum to Long End" : "22ft",
+          "Max. Lens Height (Underslung)" : "22ft 9in",
+          "Max. Weight" : "2125lb",
+          "Min. Weight" : "703lb",
+          "Payload" : "273lb"
+        },
+        "place" : 24
+      },
+      "Configuration 25" : {
+        "figures" : {
+          "Fulcrum to Long End" : "26ft 5in",
+          "Max. Lens Height (Underslung)" : "26ft 1in",
+          "Max. Weight" : "2081lb",
+          "Min. Weight" : "763lb",
+          "Payload" : "163lb"
+        },
+        "place" : 25
+      },
+      "Configuration 26" : {
+        "figures" : {
+          "Fulcrum to Long End" : "8ft 9in",
+          "Max. Lens Height (Underslung)" : "13ft 3in",
+          "Max. Weight" : "2134lb",
+          "Payload (Cable System)" : "800lb"
+        },
+        "place" : 26
+      },
+      "Configuration 27" : {
+        "figures" : {
+          "Fulcrum to Long End" : "13ft 2in",
+          "Max. Lens Height (Underslung)" : "16ft 7in",
+          "Max. Weight" : "2440lb",
+          "Min. Weight" : "577lb",
+          "Payload (Cable System)" : "708lb"
+        },
+        "place" : 27
+      },
+      "Configuration 28" : {
+        "figures" : {
+          "Fulcrum to Long End" : "20ft 3in",
+          "Max. Lens Height (Underslung)" : "21ft 11in",
+          "Max. Weight" : "2192lb",
+          "Min. Weight" : "679lb",
+          "Payload" : "358lb"
+        },
+        "place" : 28
+      },
+      "Configuration 29" : {
+        "figures" : {
+          "Fulcrum to Long End" : "21ft 11in",
+          "Max. Lens Height (Underslung)" : "23ft 2in",
+          "Max. Weight" : "2155lb",
+          "Min. Weight" : "697lb",
+          "Payload" : "303lb"
+        },
+        "place" : 29
+      },
+      "Configuration 3" : {
+        "figures" : {
+          "Fulcrum to Long End" : "9ft 6in",
+          "Max. Lens Height (Underslung)" : "10ft 10in",
+          "Max. Weight" : "1225lb",
+          "Min. Weight" : "440lb",
+          "Payload" : "210lb"
+        },
+        "place" : 3
+      },
+      "Configuration 30" : {
+        "figures" : {
+          "Fulcrum to Long End" : "24ft 8in",
+          "Max. Lens Height (Underslung)" : "25ft 4in",
+          "Max. Weight" : "2122lb",
+          "Min. Weight" : "739lb",
+          "Payload" : "228lb"
+        },
+        "place" : 30
+      },
+      "Configuration 31" : {
+        "figures" : {
+          "Fulcrum to Long End" : "26ft 3in",
+          "Max. Lens Height (Underslung)" : "26ft 6in",
+          "Max. Weight" : "2100lb",
+          "Min. Weight" : "757lb",
+          "Payload" : "188lb"
+        },
+        "place" : 31
+      },
+      "Configuration 32" : {
+        "figures" : {
+          "Fulcrum to Long End" : "15ft 9in",
+          "Max. Lens Height (Underslung)" : "19ft 6in",
+          "Max. Weight" : "2426lb",
+          "Min. Weight" : "643lb",
+          "Payload (Cable System)" : "636lb"
+        },
+        "place" : 32
+      },
+      "Configuration 33" : {
+        "figures" : {
+          "Fulcrum to Long End" : "17ft 4in",
+          "Max. Lens Height (Underslung)" : "20ft 8in",
+          "Max. Weight" : "2364lb",
+          "Min. Weight" : "661lb",
+          "Payload (Cable System)" : "548lb"
+        },
+        "place" : 33
+      },
+      "Configuration 34" : {
+        "figures" : {
+          "Fulcrum to Long End" : "20ft 1in",
+          "Max. Lens Height (Underslung)" : "22ft 8in",
+          "Max. Weight" : "2290lb",
+          "Min. Weight" : "703lb",
+          "Payload" : "432lb"
+        },
+        "place" : 34
+      },
+      "Configuration 35" : {
+        "figures" : {
+          "Fulcrum to Long End" : "21ft 8in",
+          "Max. Lens Height (Underslung)" : "24ft",
+          "Max. Weight" : "2251lb",
+          "Min. Weight" : "721lb",
+          "Payload" : "377lb"
+        },
+        "place" : 35
+      },
+      "Configuration 36" : {
+        "figures" : {
+          "Fulcrum to Long End" : "24ft 5in",
+          "Max. Lens Height (Underslung)" : "26ft 2in",
+          "Max. Weight" : "2206lb",
+          "Min. Weight" : "763lb",
+          "Payload" : "288lb"
+        },
+        "place" : 36
+      },
+      "Configuration 37" : {
+        "figures" : {
+          "Fulcrum to Long End" : "26ft",
+          "Max. Lens Height (Underslung)" : "27ft 4in",
+          "Max. Weight" : "2184lb",
+          "Min. Weight" : "781lb",
+          "Payload" : "248lb"
+        },
+        "place" : 37
+      },
+      "Configuration 38" : {
+        "figures" : {
+          "Fulcrum to Long End" : "28ft 8in",
+          "Max. Lens Height (Underslung)" : "29ft 5in",
+          "Max. Weight" : "2140lb",
+          "Min. Weight" : "823lb",
+          "Payload (Cable System)" : "178lb"
+        },
+        "place" : 38
+      },
+      "Configuration 39" : {
+        "figures" : {
+          "Fulcrum to Long End" : "30ft 4in",
+          "Max. Lens Height (Underslung)" : "30ft 6in",
+          "Max. Weight" : "2144lb",
+          "Min. Weight" : "841lb",
+          "Payload (Cable System)" : "148lb"
+        },
+        "place" : 39
+      },
+      "Configuration 4" : {
+        "figures" : {
+          "Fulcrum to Long End" : "9ft 2in",
+          "Max. Lens Height (Underslung)" : "11ft 7in",
+          "Max. Weight" : "1344lb",
+          "Min. Weight" : "464lb",
+          "Payload" : "303lb"
+        },
+        "place" : 4
+      },
+      "Configuration 40" : {
+        "figures" : {
+          "Fulcrum to Long End" : "25ft",
+          "Max. Lens Height (Underslung)" : "24ft",
+          "Max. Weight" : "2108lb",
+          "Min. Weight" : "721lb",
+          "Payload" : "177lb"
+        },
+        "place" : 40
+      },
+      "Configuration 41" : {
+        "figures" : {
+          "Fulcrum to Long End" : "17ft 6in",
+          "Max. Lens Height (Underslung)" : "18ft 8in",
+          "Max. Weight" : "2251lb",
+          "Min. Weight" : "642lb",
+          "Payload" : "399lb"
+        },
+        "place" : 41
+      },
+      "Configuration 42" : {
+        "figures" : {
+          "Fulcrum to Long End" : "29ft",
+          "Max. Lens Height (Underslung)" : "28ft 6in",
+          "Max. Weight" : "2169lb",
+          "Min. Weight" : "799lb",
+          "Payload" : "160lb"
+        },
+        "place" : 42
+      },
+      "Configuration 43" : {
+        "figures" : {
+          "Fulcrum to Long End" : "18ft 6in",
+          "Max. Lens Height (Underslung)" : "20ft 8in",
+          "Max. Weight" : "2444lb",
+          "Min. Weight" : "666lb",
+          "Payload (Cable System)" : "582lb"
+        },
+        "place" : 43
+      },
+      "Configuration 44" : {
+        "figures" : {
+          "Fulcrum to Long End" : "22ft",
+          "Max. Lens Height (Underslung)" : "18ft 6in",
+          "Max. Weight" : "2300lb",
+          "Min. Weight" : "634lb",
+          "Payload" : "153lb"
+        },
+        "place" : 44
+      },
+      "Configuration 45" : {
+        "figures" : {
+          "Fulcrum to Long End" : "25ft 11in",
+          "Max. Lens Height (Underslung)" : "22ft 8in",
+          "Max. Weight" : "2368lb",
+          "Min. Weight" : "718lb",
+          "Payload" : "137lb"
+        },
+        "place" : 45
+      },
+      "Configuration 46" : {
+        "figures" : {
+          "Fulcrum to Long End" : "17ft 10in",
+          "Max. Lens Height (Underslung)" : "18ft 7in",
+          "Max. Weight" : "2656lb",
+          "Min. Weight" : "634lb",
+          "Payload" : "510lb"
+        },
+        "place" : 46
+      },
+      "Configuration 47" : {
+        "figures" : {
+          "Fulcrum to Long End" : "29ft 7in",
+          "Max. Lens Height (Underslung)" : "27ft 4in",
+          "Max. Weight" : "2456lb",
+          "Min. Weight" : "796lb",
+          "Payload" : "147lb"
+        },
+        "place" : 47
+      },
+      "Configuration 48" : {
+        "figures" : {
+          "Fulcrum to Long End" : "20ft 3in",
+          "Max. Lens Height (Underslung)" : "21ft 11in",
+          "Max. Weight" : "2843lb",
+          "Min. Weight" : "832lb",
+          "Payload (Cable System)" : "511lb"
+        },
+        "place" : 48
+      },
+      "Configuration 49" : {
+        "figures" : {
+          "Fulcrum to Long End" : "29ft 5in",
+          "Max. Lens Height (Underslung)" : "33ft 2in",
+          "Max. Weight" : "1932lb",
+          "Min. Weight" : "865lb",
+          "Payload" : "167lb"
+        },
+        "place" : 49
+      },
+      "Configuration 5" : {
+        "figures" : {
+          "Fulcrum to Long End" : "12ft 1in",
+          "Max. Lens Height (Underslung)" : "13ft 8in",
+          "Max. Weight" : "1273lb",
+          "Min. Weight" : "506lb",
+          "Payload" : "195lb"
+        },
+        "place" : 5
+      },
+      "Configuration 50" : {
+        "figures" : {
+          "Fulcrum to Long End" : "23ft 11in",
+          "Max. Lens Height (Underslung)" : "23ft 2in",
+          "Max. Weight" : "3925lb",
+          "Min. Weight" : "802lb",
+          "Payload (Cable System)" : "600lb"
+        },
+        "place" : 50
+      },
+      "Configuration 51" : {
+        "figures" : {
+          "Fulcrum to Long End" : "26ft 3in",
+          "Max. Lens Height (Underslung)" : "26ft 6in",
+          "Max. Weight" : "3792lb",
+          "Min. Weight" : "865lb",
+          "Payload (Cable System)" : "591lb"
+        },
+        "place" : 51
+      },
+      "Configuration 52" : {
+        "figures" : {
+          "Fulcrum to Long End" : "30ft 4in",
+          "Max. Lens Height (Underslung)" : "29ft 9in",
+          "Max. Weight" : "3703lb",
+          "Min. Weight" : "928lb",
+          "Payload (Cable System)" : "438lb"
+        },
+        "place" : 52
+      },
+      "Configuration 53" : {
+        "figures" : {
+          "Fulcrum to Long End" : "34ft 4in",
+          "Max. Lens Height (Underslung)" : "33ft 2in",
+          "Max. Weight" : "3644lb",
+          "Min. Weight" : "991lb",
+          "Payload (Cable System)" : "316lb"
+        },
+        "place" : 53
+      },
+      "Configuration 54" : {
+        "figures" : {
+          "Fulcrum to Long End" : "38ft",
+          "Max. Lens Height (Underslung)" : "36ft 5in",
+          "Max. Weight" : "3600lb",
+          "Min. Weight" : "1054lb",
+          "Payload (Cable System)" : "212lb"
+        },
+        "place" : 54
+      },
+      "Configuration 55" : {
+        "figures" : {
+          "Fulcrum to Long End" : "21ft 8in",
+          "Max. Lens Height (Underslung)" : "24ft",
+          "Max. Weight" : "3700lb",
+          "Min. Weight" : "829lb",
+          "Payload (Cable System)" : "600lb"
+        },
+        "place" : 55
+      },
+      "Configuration 56" : {
+        "figures" : {
+          "Fulcrum to Long End" : "26ft",
+          "Max. Lens Height (Underslung)" : "27ft 4in",
+          "Max. Weight" : "3921lb",
+          "Min. Weight" : "894lb",
+          "Payload (Cable System)" : "600lb"
+        },
+        "place" : 56
+      },
+      "Configuration 57" : {
+        "figures" : {
+          "Fulcrum to Long End" : "30ft 4in",
+          "Max. Lens Height (Underslung)" : "30ft 8in",
+          "Max. Weight" : "3842lb",
+          "Min. Weight" : "958lb",
+          "Payload (Cable System)" : "547lb"
+        },
+        "place" : 57
+      },
+      "Configuration 58" : {
+        "figures" : {
+          "Fulcrum to Long End" : "34ft 4in",
+          "Max. Lens Height (Underslung)" : "33ft 11in",
+          "Max. Weight" : "3755lb",
+          "Min. Weight" : "1023lb",
+          "Payload (Cable System)" : "395lb"
+        },
+        "place" : 58
+      },
+      "Configuration 59" : {
+        "figures" : {
+          "Fulcrum to Long End" : "38ft 4in",
+          "Max. Lens Height (Underslung)" : "37ft 4in",
+          "Max. Weight" : "3704lb",
+          "Min. Weight" : "1087lb",
+          "Payload (Cable System)" : "282lb"
+        },
+        "place" : 59
+      },
+      "Configuration 6" : {
+        "figures" : {
+          "Fulcrum to Long End" : "4ft 9in",
+          "Max. Lens Height (Underslung)" : "6ft 7in",
+          "Max. Weight" : "2013lb",
+          "Min. Weight" : "397lb",
+          "Payload" : "800lb"
+        },
+        "place" : 6
+      },
+      "Configuration 60" : {
+        "figures" : {
+          "Fulcrum to Long End" : "25ft 6in",
+          "Max. Lens Height (Underslung)" : "29ft 9in",
+          "Max. Weight" : "1472lb",
+          "Min. Weight" : "723lb",
+          "Payload" : "174lb"
+        },
+        "place" : 60
+      },
+      "Configuration 7" : {
+        "figures" : {
+          "Fulcrum to Long End" : "7ft 9in",
+          "Max. Lens Height (Underslung)" : "8ft 7in",
+          "Max. Weight" : "2257lb",
+          "Min. Weight" : "439lb",
+          "Payload" : "663lb"
+        },
+        "place" : 7
+      },
+      "Configuration 8" : {
+        "figures" : {
+          "Fulcrum to Long End" : "9ft 6in",
+          "Max. Lens Height (Underslung)" : "9ft 10in",
+          "Max. Weight" : "2120lb",
+          "Min. Weight" : "457lb",
+          "Payload" : "508lb"
+        },
+        "place" : 8
+      },
+      "Configuration 9" : {
+        "figures" : {
+          "Fulcrum to Long End" : "14ft 3in",
+          "Max. Lens Height (Underslung)" : "13ft 3in",
+          "Max. Weight" : "1931lb",
+          "Min. Weight" : "517lb",
+          "Payload" : "268lb"
+        },
+        "place" : 9
+      }
+    }
   },
   {
     "Category" : "Fixed Arm Cranes",
@@ -3888,24 +4520,549 @@
       "Fits any Chapman dolly, pedestal or base",
       "Arm is 6 x 8.5 in, for car windows and doorways"
     ],
-    "Last edited time" : "2026-12-14T19:45:16.401Z",
+    "Fulcrum to Long End" : "28ft 6in",
+    "Last edited time" : "2026-12-15T23:25:52.751Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
+    "Max. Lens Height (Underslung)" : "28ft 2in",
+    "Max. Weight" : "1971lb",
     "Min. Transport Required" : [
       "Van"
     ],
+    "Min. Weight" : "709lb",
     "Name" : "Lenny Mini",
     "Other Requirements" : [
       "Comms",
       "Remote Head"
     ],
+    "Payload" : "55.5lb",
     "WebsiteURL" : "https://www.chapman-leonard.com/product/lenny-mini/",
     "id" : "128",
+    "pdfTitles" : [
+      "Manual"
+    ],
+    "pdfTypes" : [
+      "Manual"
+    ],
+    "pdfURLs" : [
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/lenny-mini-5fd6b4e9ed.pdf"
+    ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/lenny-mini-2a38c974dc.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/lenny-mini-ede590b84c.heic"
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/lenny-mini-2a38c974dc.jpg"
-    ]
+    ],
+    "versions" : {
+      "Configuration 1" : {
+        "figures" : {
+          "Fulcrum to Long End" : "2ft 6in",
+          "Max. Lens Height (Underslung)" : "2ft 4in",
+          "Max. Weight" : "1360lb",
+          "Min. Weight" : "173lb",
+          "Payload" : "592lb"
+        },
+        "place" : 1
+      },
+      "Configuration 10" : {
+        "figures" : {
+          "Fulcrum to Long End" : "7ft 6in",
+          "Max. Lens Height (Underslung)" : "7ft 3in",
+          "Max. Weight" : "1932lb",
+          "Min. Weight" : "298lb",
+          "Payload" : "389lb"
+        },
+        "place" : 10
+      },
+      "Configuration 11" : {
+        "figures" : {
+          "Fulcrum to Long End" : "8ft 6in",
+          "Max. Lens Height (Underslung)" : "8ft 1in",
+          "Max. Weight" : "1857lb",
+          "Min. Weight" : "307lb",
+          "Payload" : "318lb"
+        },
+        "place" : 11
+      },
+      "Configuration 12" : {
+        "figures" : {
+          "Fulcrum to Long End" : "9ft 6in",
+          "Max. Lens Height (Underslung)" : "8ft 11in",
+          "Max. Weight" : "1812lb",
+          "Min. Weight" : "328lb",
+          "Payload" : "255lb"
+        },
+        "place" : 12
+      },
+      "Configuration 13" : {
+        "figures" : {
+          "Fulcrum to Long End" : "10ft 6in",
+          "Max. Lens Height (Underslung)" : "9ft 9in",
+          "Max. Weight" : "1822lb",
+          "Min. Weight" : "337lb",
+          "Payload" : "214lb"
+        },
+        "place" : 13
+      },
+      "Configuration 14" : {
+        "figures" : {
+          "Fulcrum to Long End" : "11ft 6in",
+          "Max. Lens Height (Underslung)" : "10ft 7in",
+          "Max. Weight" : "1769lb",
+          "Min. Weight" : "358lb",
+          "Payload" : "169lb"
+        },
+        "place" : 14
+      },
+      "Configuration 15" : {
+        "figures" : {
+          "Fulcrum to Long End" : "7ft 6in",
+          "Max. Lens Height (Underslung)" : "8ft 1in",
+          "Max. Weight" : "1137lb",
+          "Min. Weight" : "284lb",
+          "Payload" : "249lb"
+        },
+        "place" : 15
+      },
+      "Configuration 16" : {
+        "figures" : {
+          "Fulcrum to Long End" : "8ft 6in",
+          "Max. Lens Height (Underslung)" : "8ft 11in",
+          "Max. Weight" : "1102lb",
+          "Min. Weight" : "293lb",
+          "Payload" : "198lb"
+        },
+        "place" : 16
+      },
+      "Configuration 17" : {
+        "figures" : {
+          "Fulcrum to Long End" : "9ft 6in",
+          "Max. Lens Height (Underslung)" : "9ft 9in",
+          "Max. Weight" : "1065lb",
+          "Min. Weight" : "314lb",
+          "Payload" : "151lb"
+        },
+        "place" : 17
+      },
+      "Configuration 18" : {
+        "figures" : {
+          "Fulcrum to Long End" : "9ft 6in",
+          "Max. Lens Height (Underslung)" : "9ft 9in",
+          "Max. Weight" : "2345lb",
+          "Min. Weight" : "337lb",
+          "Payload" : "414lb"
+        },
+        "place" : 18
+      },
+      "Configuration 19" : {
+        "figures" : {
+          "Fulcrum to Long End" : "10ft 6in",
+          "Max. Lens Height (Underslung)" : "10ft 7in",
+          "Max. Weight" : "1948lb",
+          "Min. Weight" : "346lb",
+          "Payload" : "355lb"
+        },
+        "place" : 19
+      },
+      "Configuration 2" : {
+        "figures" : {
+          "Fulcrum to Long End" : "3ft 6in",
+          "Max. Lens Height (Underslung)" : "3ft 2in",
+          "Max. Weight" : "1105lb",
+          "Min. Weight" : "194lb",
+          "Payload" : "304lb"
+        },
+        "place" : 2
+      },
+      "Configuration 20" : {
+        "figures" : {
+          "Fulcrum to Long End" : "11ft 6in",
+          "Max. Lens Height (Underslung)" : "11ft 5in",
+          "Max. Weight" : "1901lb",
+          "Min. Weight" : "367lb",
+          "Payload" : "296lb"
+        },
+        "place" : 20
+      },
+      "Configuration 21" : {
+        "figures" : {
+          "Fulcrum to Long End" : "12ft 6in",
+          "Max. Lens Height (Underslung)" : "12ft 3in",
+          "Max. Weight" : "1851lb",
+          "Min. Weight" : "376lb",
+          "Payload" : "256.5lb"
+        },
+        "place" : 21
+      },
+      "Configuration 22" : {
+        "figures" : {
+          "Fulcrum to Long End" : "14ft 6in",
+          "Max. Lens Height (Underslung)" : "13ft 11in",
+          "Max. Weight" : "1829lb",
+          "Min. Weight" : "406lb",
+          "Payload" : "284lb"
+        },
+        "place" : 22
+      },
+      "Configuration 23" : {
+        "figures" : {
+          "Fulcrum to Long End" : "9ft 6in",
+          "Max. Lens Height (Underslung)" : "10ft 7in",
+          "Max. Weight" : "1180lb",
+          "Min. Weight" : "335lb",
+          "Payload" : "216lb"
+        },
+        "place" : 23
+      },
+      "Configuration 24" : {
+        "figures" : {
+          "Fulcrum to Long End" : "10ft 6in",
+          "Max. Lens Height (Underslung)" : "11ft 5in",
+          "Max. Weight" : "1145lb",
+          "Min. Weight" : "344lb",
+          "Payload" : "196lb"
+        },
+        "place" : 24
+      },
+      "Configuration 25" : {
+        "figures" : {
+          "Fulcrum to Long End" : "11ft 6in",
+          "Max. Lens Height (Underslung)" : "12ft 3in",
+          "Max. Weight" : "1124lb",
+          "Min. Weight" : "365lb",
+          "Payload" : "153lb"
+        },
+        "place" : 25
+      },
+      "Configuration 26" : {
+        "figures" : {
+          "Fulcrum to Long End" : "12ft 6in",
+          "Max. Lens Height (Underslung)" : "13ft 1in",
+          "Max. Weight" : "1106lb",
+          "Min. Weight" : "374lb",
+          "Payload" : "116lb"
+        },
+        "place" : 26
+      },
+      "Configuration 27" : {
+        "figures" : {
+          "Fulcrum to Long End" : "14ft 6in",
+          "Max. Lens Height (Underslung)" : "14ft 9in",
+          "Max. Weight" : "1946lb",
+          "Min. Weight" : "427lb",
+          "Payload" : "191lb"
+        },
+        "place" : 27
+      },
+      "Configuration 28" : {
+        "figures" : {
+          "Fulcrum to Long End" : "16ft 6in",
+          "Max. Lens Height (Underslung)" : "16ft 5in",
+          "Max. Weight" : "1898lb",
+          "Min. Weight" : "457lb",
+          "Payload" : "220lb"
+        },
+        "place" : 28
+      },
+      "Configuration 29" : {
+        "figures" : {
+          "Fulcrum to Long End" : "18ft 6in",
+          "Max. Lens Height (Underslung)" : "18ft 6in",
+          "Max. Weight" : "1888lb",
+          "Min. Weight" : "487lb",
+          "Payload" : "160.5lb"
+        },
+        "place" : 29
+      },
+      "Configuration 3" : {
+        "figures" : {
+          "Fulcrum to Long End" : "4ft 6in",
+          "Max. Lens Height (Underslung)" : "4ft",
+          "Max. Weight" : "995lb",
+          "Min. Weight" : "203lb",
+          "Payload" : "194.5lb"
+        },
+        "place" : 3
+      },
+      "Configuration 30" : {
+        "figures" : {
+          "Fulcrum to Long End" : "11ft 6in",
+          "Max. Lens Height (Underslung)" : "13ft 3in",
+          "Max. Weight" : "1188lb",
+          "Min. Weight" : "374lb",
+          "Payload" : "218lb"
+        },
+        "place" : 30
+      },
+      "Configuration 31" : {
+        "figures" : {
+          "Fulcrum to Long End" : "12ft 6in",
+          "Max. Lens Height (Underslung)" : "13ft 11in",
+          "Max. Weight" : "1192lb",
+          "Min. Weight" : "383lb",
+          "Payload" : "184lb"
+        },
+        "place" : 31
+      },
+      "Configuration 32" : {
+        "figures" : {
+          "Fulcrum to Long End" : "14ft 6in",
+          "Max. Lens Height (Underslung)" : "15ft 7in",
+          "Max. Weight" : "1144lb",
+          "Min. Weight" : "413lb",
+          "Payload" : "122lb"
+        },
+        "place" : 32
+      },
+      "Configuration 33" : {
+        "figures" : {
+          "Fulcrum to Long End" : "16ft 6in",
+          "Max. Lens Height (Underslung)" : "17ft 3in",
+          "Max. Weight" : "1999lb",
+          "Min. Weight" : "466lb",
+          "Payload" : "306lb"
+        },
+        "place" : 33
+      },
+      "Configuration 34" : {
+        "figures" : {
+          "Fulcrum to Long End" : "18ft 6in",
+          "Max. Lens Height (Underslung)" : "18ft 11in",
+          "Max. Weight" : "1997lb",
+          "Min. Weight" : "538lb",
+          "Payload" : "243lb"
+        },
+        "place" : 34
+      },
+      "Configuration 35" : {
+        "figures" : {
+          "Fulcrum to Long End" : "20ft 6in",
+          "Max. Lens Height (Underslung)" : "20ft 4in",
+          "Max. Weight" : "1970lb",
+          "Min. Weight" : "568lb",
+          "Payload" : "183lb"
+        },
+        "place" : 35
+      },
+      "Configuration 36" : {
+        "figures" : {
+          "Fulcrum to Long End" : "16ft 6in",
+          "Max. Lens Height (Underslung)" : "18ft 1in",
+          "Max. Weight" : "2097lb",
+          "Min. Weight" : "487lb",
+          "Payload" : "398lb"
+        },
+        "place" : 36
+      },
+      "Configuration 37" : {
+        "figures" : {
+          "Fulcrum to Long End" : "18ft 6in",
+          "Max. Lens Height (Underslung)" : "19ft 9in",
+          "Max. Weight" : "2085lb",
+          "Min. Weight" : "559lb",
+          "Payload" : "323lb"
+        },
+        "place" : 37
+      },
+      "Configuration 38" : {
+        "figures" : {
+          "Fulcrum to Long End" : "20ft 6in",
+          "Max. Lens Height (Underslung)" : "21ft 5in",
+          "Max. Weight" : "2035lb",
+          "Min. Weight" : "589lb",
+          "Payload" : "257lb"
+        },
+        "place" : 38
+      },
+      "Configuration 39" : {
+        "figures" : {
+          "Fulcrum to Long End" : "22ft 6in",
+          "Max. Lens Height (Underslung)" : "23ft 1in",
+          "Max. Weight" : "2028lb",
+          "Min. Weight" : "619lb",
+          "Payload" : "205lb"
+        },
+        "place" : 39
+      },
+      "Configuration 4" : {
+        "figures" : {
+          "Fulcrum to Long End" : "5ft 6in",
+          "Max. Lens Height (Underslung)" : "4ft 10in",
+          "Max. Weight" : "947lb",
+          "Min. Weight" : "224lb",
+          "Payload" : "119lb"
+        },
+        "place" : 4
+      },
+      "Configuration 40" : {
+        "figures" : {
+          "Fulcrum to Long End" : "16ft 6in",
+          "Max. Lens Height (Underslung)" : "18ft 11in",
+          "Max. Weight" : "1241lb",
+          "Min. Weight" : "473lb",
+          "Payload" : "166lb"
+        },
+        "place" : 40
+      },
+      "Configuration 41" : {
+        "figures" : {
+          "Fulcrum to Long End" : "18ft 6in",
+          "Max. Lens Height (Underslung)" : "20ft 7in",
+          "Max. Weight" : "1229lb",
+          "Min. Weight" : "503lb",
+          "Payload" : "111lb"
+        },
+        "place" : 41
+      },
+      "Configuration 42" : {
+        "figures" : {
+          "Fulcrum to Long End" : "20ft 6in",
+          "Max. Lens Height (Underslung)" : "22ft 3in",
+          "Max. Weight" : "2107lb",
+          "Min. Weight" : "556lb",
+          "Payload" : "323lb"
+        },
+        "place" : 42
+      },
+      "Configuration 43" : {
+        "figures" : {
+          "Fulcrum to Long End" : "22ft 6in",
+          "Max. Lens Height (Underslung)" : "23ft 11in",
+          "Max. Weight" : "2070lb",
+          "Min. Weight" : "586lb",
+          "Payload" : "120lb"
+        },
+        "place" : 43
+      },
+      "Configuration 44" : {
+        "figures" : {
+          "Fulcrum to Long End" : "24ft 6in",
+          "Max. Lens Height (Underslung)" : "25ft 6in",
+          "Max. Weight" : "2050lb",
+          "Min. Weight" : "616lb",
+          "Payload" : "60lb"
+        },
+        "place" : 44
+      },
+      "Configuration 45" : {
+        "figures" : {
+          "Fulcrum to Long End" : "22ft 6in",
+          "Max. Lens Height (Underslung)" : "22ft 3in",
+          "Max. Weight" : "1955lb",
+          "Min. Weight" : "598lb",
+          "Payload" : "126lb"
+        },
+        "place" : 45
+      },
+      "Configuration 46" : {
+        "figures" : {
+          "Fulcrum to Long End" : "24ft 6in",
+          "Max. Lens Height (Underslung)" : "23ft 11in",
+          "Max. Weight" : "1948lb",
+          "Min. Weight" : "628lb",
+          "Payload" : "80lb"
+        },
+        "place" : 46
+      },
+      "Configuration 47" : {
+        "figures" : {
+          "Fulcrum to Long End" : "26ft 6in",
+          "Max. Lens Height (Underslung)" : "25ft 7in",
+          "Max. Weight" : "1935lb",
+          "Min. Weight" : "658lb",
+          "Payload" : "39lb"
+        },
+        "place" : 47
+      },
+      "Configuration 48" : {
+        "figures" : {
+          "Fulcrum to Long End" : "24ft 6in",
+          "Max. Lens Height (Underslung)" : "24ft 9in",
+          "Max. Weight" : "2016lb",
+          "Min. Weight" : "649lb",
+          "Payload" : "141lb"
+        },
+        "place" : 48
+      },
+      "Configuration 49" : {
+        "figures" : {
+          "Fulcrum to Long End" : "26ft 6in",
+          "Max. Lens Height (Underslung)" : "26ft 5in",
+          "Max. Weight" : "1997lb",
+          "Min. Weight" : "679lb",
+          "Payload" : "96lb"
+        },
+        "place" : 49
+      },
+      "Configuration 5" : {
+        "figures" : {
+          "Fulcrum to Long End" : "6ft 6in",
+          "Max. Lens Height (Underslung)" : "5ft 8in",
+          "Max. Weight" : "1740lb",
+          "Min. Weight" : "256lb",
+          "Payload" : "81lb"
+        },
+        "place" : 5
+      },
+      "Configuration 50" : {
+        "figures" : {
+          "Fulcrum to Long End" : "28ft 6in",
+          "Max. Lens Height (Underslung)" : "28ft 2in",
+          "Max. Weight" : "1971lb",
+          "Min. Weight" : "709lb",
+          "Payload" : "55.5lb"
+        },
+        "place" : 50
+      },
+      "Configuration 51" : {
+        "figures" : {
+          "Fulcrum to Long End" : "26ft 6in",
+          "Max. Weight" : "1935lb",
+          "Min. Weight" : "700lb",
+          "Payload" : "143.5lb"
+        },
+        "place" : 51
+      },
+      "Configuration 6" : {
+        "figures" : {
+          "Fulcrum to Long End" : "7ft 6in",
+          "Max. Lens Height (Underslung)" : "6ft 6in",
+          "Max. Weight" : "1706lb",
+          "Min. Weight" : "277lb",
+          "Payload" : "42lb"
+        },
+        "place" : 6
+      },
+      "Configuration 7" : {
+        "figures" : {
+          "Fulcrum to Long End" : "5ft 6in",
+          "Max. Lens Height (Underslung)" : "5ft 8in",
+          "Max. Weight" : "1117lb",
+          "Min. Weight" : "245lb",
+          "Payload" : "270.5lb"
+        },
+        "place" : 7
+      },
+      "Configuration 8" : {
+        "figures" : {
+          "Fulcrum to Long End" : "6ft 6in",
+          "Max. Lens Height (Underslung)" : "6ft 6in",
+          "Max. Weight" : "1054lb",
+          "Min. Weight" : "254lb",
+          "Payload" : "201.5lb"
+        },
+        "place" : 8
+      },
+      "Configuration 9" : {
+        "figures" : {
+          "Fulcrum to Long End" : "7ft 6in",
+          "Max. Lens Height (Underslung)" : "7ft 6in",
+          "Max. Weight" : "1017lb",
+          "Min. Weight" : "275lb",
+          "Payload" : "146.5lb"
+        },
+        "place" : 9
+      }
+    }
   },
   {
     "Category" : "Fixed Arm Cranes",
@@ -3922,21 +5079,445 @@
       "Holes along the arm cut wind resistance",
       "Levelling control rod is built in"
     ],
-    "Last edited time" : "2026-12-14T19:45:16.401Z",
+    "Fulcrum to Long End" : "55ft 4in",
+    "Last edited time" : "2026-12-15T23:25:52.751Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
+    "Max. Lens Height (Underslung)" : "47ft 3in",
+    "Max. Weight" : "5189lb",
     "Name" : "Lenny Arm III",
     "Other Requirements" : [
       "Comms",
       "Remote Head"
     ],
+    "Payload (Cable System)" : "147lb",
     "WebsiteURL" : "https://www.chapman-leonard.com/product/lenny-arm-iii/",
     "id" : "129",
+    "pdfTitles" : [
+      "Manual"
+    ],
+    "pdfTypes" : [
+      "Manual"
+    ],
+    "pdfURLs" : [
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/lenny-arm-iii-26ca969e37.pdf"
+    ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/lenny-arm-iii-6a53110c15.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/lenny-arm-iii-0acd9b9d7a.heic"
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/lenny-arm-iii-6a53110c15.jpg"
-    ]
+    ],
+    "versions" : {
+      "Configuration 1" : {
+        "figures" : {
+          "Fulcrum to Long End" : "7ft 3in",
+          "Max. Lens Height (Underslung)" : "10ft 1in",
+          "Max. Weight" : "2095lb",
+          "Min. Weight" : "539lb",
+          "Payload" : "800lb"
+        },
+        "place" : 1
+      },
+      "Configuration 10" : {
+        "figures" : {
+          "Fulcrum to Long End" : "28ft 8in",
+          "Max. Lens Height (Underslung)" : "26ft 5in",
+          "Max. Weight" : "3395lb",
+          "Min. Weight" : "958lb",
+          "Payload" : "358lb"
+        },
+        "place" : 10
+      },
+      "Configuration 11" : {
+        "figures" : {
+          "Fulcrum to Long End" : "33ft 7in",
+          "Max. Lens Height (Underslung)" : "30ft 3in",
+          "Max. Weight" : "3336lb",
+          "Min. Weight" : "1050lb",
+          "Payload" : "210lb"
+        },
+        "place" : 11
+      },
+      "Configuration 12" : {
+        "figures" : {
+          "Fulcrum to Long End" : "13ft",
+          "Max. Lens Height (Underslung)" : "15ft 10in",
+          "Max. Weight" : "2527lb",
+          "Min. Weight" : "700lb",
+          "Payload" : "800lb"
+        },
+        "place" : 12
+      },
+      "Configuration 13" : {
+        "figures" : {
+          "Fulcrum to Long End" : "17ft 10in",
+          "Max. Lens Height (Underslung)" : "19ft 9in",
+          "Max. Weight" : "3222lb",
+          "Min. Weight" : "792lb",
+          "Payload" : "800lb"
+        },
+        "place" : 13
+      },
+      "Configuration 14" : {
+        "figures" : {
+          "Fulcrum to Long End" : "23ft 3in",
+          "Max. Lens Height (Underslung)" : "23ft 7in",
+          "Max. Weight" : "3650lb",
+          "Min. Weight" : "884lb",
+          "Payload" : "700lb"
+        },
+        "place" : 14
+      },
+      "Configuration 15" : {
+        "figures" : {
+          "Fulcrum to Long End" : "28ft 8in",
+          "Max. Lens Height (Underslung)" : "27ft 6in",
+          "Max. Weight" : "4455lb",
+          "Min. Weight" : "993lb",
+          "Payload" : "720lb"
+        },
+        "place" : 15
+      },
+      "Configuration 16" : {
+        "figures" : {
+          "Fulcrum to Long End" : "34ft 1in",
+          "Max. Lens Height (Underslung)" : "31ft 5in",
+          "Max. Weight" : "4350lb",
+          "Min. Weight" : "1085lb",
+          "Payload" : "517lb"
+        },
+        "place" : 16
+      },
+      "Configuration 17" : {
+        "figures" : {
+          "Fulcrum to Long End" : "38ft 5in",
+          "Max. Lens Height (Underslung)" : "35ft 4in",
+          "Max. Weight" : "4253lb",
+          "Min. Weight" : "1177lb",
+          "Payload" : "350lb"
+        },
+        "place" : 17
+      },
+      "Configuration 18" : {
+        "figures" : {
+          "Fulcrum to Long End" : "44ft 6in",
+          "Max. Lens Height (Underslung)" : "39ft 3in",
+          "Max. Weight" : "4230lb",
+          "Min. Weight" : "1272lb",
+          "Payload" : "220lb"
+        },
+        "place" : 18
+      },
+      "Configuration 19" : {
+        "figures" : {
+          "Fulcrum to Long End" : "12ft 9in",
+          "Max. Lens Height (Underslung)" : "16ft 8in",
+          "Max. Weight" : "2424lb",
+          "Min. Weight" : "737lb",
+          "Payload" : "800lb"
+        },
+        "place" : 19
+      },
+      "Configuration 2" : {
+        "figures" : {
+          "Fulcrum to Long End" : "12ft 9in",
+          "Max. Lens Height (Underslung)" : "13ft 10in",
+          "Max. Weight" : "3027lb",
+          "Min. Weight" : "644lb",
+          "Payload" : "800lb"
+        },
+        "place" : 2
+      },
+      "Configuration 20" : {
+        "figures" : {
+          "Fulcrum to Long End" : "18ft 4in",
+          "Max. Lens Height (Underslung)" : "20ft 6in",
+          "Max. Weight" : "3063lb",
+          "Min. Weight" : "830lb",
+          "Payload" : "800lb"
+        },
+        "place" : 20
+      },
+      "Configuration 21" : {
+        "figures" : {
+          "Fulcrum to Long End" : "23ft 9in",
+          "Max. Lens Height (Underslung)" : "24ft 5in",
+          "Max. Weight" : "3758lb",
+          "Min. Weight" : "922lb",
+          "Payload" : "800lb"
+        },
+        "place" : 21
+      },
+      "Configuration 22" : {
+        "figures" : {
+          "Fulcrum to Long End" : "28ft 8in",
+          "Max. Lens Height (Underslung)" : "28ft 4in",
+          "Max. Weight" : "3685lb",
+          "Min. Weight" : "1011lb",
+          "Payload" : "246.4kg"
+        },
+        "place" : 22
+      },
+      "Configuration 23" : {
+        "figures" : {
+          "Fulcrum to Long End" : "34ft 1in",
+          "Max. Lens Height (Underslung)" : "32ft 2in",
+          "Max. Weight" : "3585lb",
+          "Min. Weight" : "1103lb",
+          "Payload" : "400lb"
+        },
+        "place" : 23
+      },
+      "Configuration 24" : {
+        "figures" : {
+          "Fulcrum to Long End" : "39ft 6in",
+          "Max. Lens Height (Underslung)" : "36ft 1in",
+          "Max. Weight" : "3541lb",
+          "Min. Weight" : "1195lb",
+          "Payload" : "256lb"
+        },
+        "place" : 24
+      },
+      "Configuration 25" : {
+        "figures" : {
+          "Fulcrum to Long End" : "44ft 6in",
+          "Max. Lens Height (Underslung)" : "40ft",
+          "Max. Weight" : "3540lb",
+          "Min. Weight" : "1287lb",
+          "Payload" : "125lb"
+        },
+        "place" : 25
+      },
+      "Configuration 26" : {
+        "figures" : {
+          "Fulcrum to Long End" : "17ft 6in",
+          "Max. Lens Height (Underslung)" : "21ft 8in",
+          "Max. Weight" : "2850lb",
+          "Min. Weight" : "815lb",
+          "Payload" : "800lb"
+        },
+        "place" : 26
+      },
+      "Configuration 27" : {
+        "figures" : {
+          "Fulcrum to Long End" : "22ft 10in",
+          "Max. Lens Height (Underslung)" : "25ft 7in",
+          "Max. Weight" : "3300lb",
+          "Min. Weight" : "907lb",
+          "Payload" : "743lb"
+        },
+        "place" : 27
+      },
+      "Configuration 28" : {
+        "figures" : {
+          "Fulcrum to Long End" : "28ft 2in",
+          "Max. Lens Height (Underslung)" : "29ft 6in",
+          "Max. Weight" : "3163lb",
+          "Min. Weight" : "1000lb",
+          "Payload" : "513lb"
+        },
+        "place" : 28
+      },
+      "Configuration 29" : {
+        "figures" : {
+          "Fulcrum to Long End" : "34ft 1in",
+          "Max. Lens Height (Underslung)" : "33ft 4in",
+          "Max. Weight" : "3085lb",
+          "Min. Weight" : "1092lb",
+          "Payload" : "345lb"
+        },
+        "place" : 29
+      },
+      "Configuration 3" : {
+        "figures" : {
+          "Fulcrum to Long End" : "18ft 4in",
+          "Max. Lens Height (Underslung)" : "17ft 10in",
+          "Max. Weight" : "2908lb",
+          "Min. Weight" : "736lb",
+          "Payload" : "523lb"
+        },
+        "place" : 3
+      },
+      "Configuration 30" : {
+        "figures" : {
+          "Fulcrum to Long End" : "39ft 6in",
+          "Max. Lens Height (Underslung)" : "37ft 3in",
+          "Max. Weight" : "3041lb",
+          "Min. Weight" : "1184lb",
+          "Payload" : "208lb"
+        },
+        "place" : 30
+      },
+      "Configuration 31" : {
+        "figures" : {
+          "Fulcrum to Long End" : "17ft 4in",
+          "Max. Lens Height (Underslung)" : "23ft 7in",
+          "Max. Weight" : "2625lb",
+          "Min. Weight" : "870lb",
+          "Payload" : "800lb"
+        },
+        "place" : 31
+      },
+      "Configuration 32" : {
+        "figures" : {
+          "Fulcrum to Long End" : "22ft 7in",
+          "Max. Lens Height (Underslung)" : "27ft 7in",
+          "Max. Weight" : "3150lb",
+          "Min. Weight" : "962lb",
+          "Payload" : "800lb"
+        },
+        "place" : 32
+      },
+      "Configuration 33" : {
+        "figures" : {
+          "Fulcrum to Long End" : "27ft 10in",
+          "Max. Lens Height (Underslung)" : "31ft 5in",
+          "Max. Weight" : "3405lb",
+          "Min. Weight" : "1054lb",
+          "Payload" : "700lb"
+        },
+        "place" : 33
+      },
+      "Configuration 34" : {
+        "figures" : {
+          "Fulcrum to Long End" : "33ft 1in",
+          "Max. Lens Height (Underslung)" : "35ft 4in",
+          "Max. Weight" : "3282lb",
+          "Min. Weight" : "1146lb",
+          "Payload" : "487lb"
+        },
+        "place" : 34
+      },
+      "Configuration 35" : {
+        "figures" : {
+          "Fulcrum to Long End" : "38ft 5in",
+          "Max. Lens Height (Underslung)" : "39ft 3in",
+          "Max. Weight" : "3220lb",
+          "Min. Weight" : "1238lb",
+          "Payload" : "328lb"
+        },
+        "place" : 35
+      },
+      "Configuration 36" : {
+        "figures" : {
+          "Fulcrum to Long End" : "44ft 6in",
+          "Max. Lens Height (Underslung)" : "43ft 3in",
+          "Max. Weight" : "3160lb",
+          "Min. Weight" : "1330lb",
+          "Payload" : "203lb"
+        },
+        "place" : 36
+      },
+      "Configuration 37" : {
+        "figures" : {
+          "Fulcrum to Long End" : "34ft 1in",
+          "Max. Lens Height (Underslung)" : "31ft 5in",
+          "Max. Weight" : "5498lb",
+          "Min. Weight" : "1188lb",
+          "Payload (Cable System)" : "750lb"
+        },
+        "place" : 37
+      },
+      "Configuration 38" : {
+        "figures" : {
+          "Fulcrum to Long End" : "38ft 6in",
+          "Max. Lens Height (Underslung)" : "35ft 4in",
+          "Max. Weight" : "5409lb",
+          "Min. Weight" : "1285lb",
+          "Payload (Cable System)" : "550lb"
+        },
+        "place" : 38
+      },
+      "Configuration 39" : {
+        "figures" : {
+          "Fulcrum to Long End" : "44ft 6in",
+          "Max. Lens Height (Underslung)" : "39ft 3in",
+          "Max. Weight" : "5350lb",
+          "Min. Weight" : "1382lb",
+          "Payload (Cable System)" : "391lb"
+        },
+        "place" : 39
+      },
+      "Configuration 4" : {
+        "figures" : {
+          "Fulcrum to Long End" : "23ft 9in",
+          "Max. Lens Height (Underslung)" : "21ft 9in",
+          "Max. Weight" : "3356lb",
+          "Min. Weight" : "828lb",
+          "Payload" : "440lb"
+        },
+        "place" : 4
+      },
+      "Configuration 40" : {
+        "figures" : {
+          "Fulcrum to Long End" : "50ft 4in",
+          "Max. Lens Height (Underslung)" : "43ft 3in",
+          "Max. Weight" : "5262lb",
+          "Min. Weight" : "1463lb",
+          "Payload (Cable System)" : "250lb"
+        },
+        "place" : 40
+      },
+      "Configuration 41" : {
+        "figures" : {
+          "Fulcrum to Long End" : "55ft 4in",
+          "Max. Lens Height (Underslung)" : "47ft 3in",
+          "Max. Weight" : "5189lb",
+          "Payload (Cable System)" : "147lb"
+        },
+        "place" : 41
+      },
+      "Configuration 5" : {
+        "figures" : {
+          "Fulcrum to Long End" : "29ft 6in",
+          "Max. Lens Height (Underslung)" : "25ft 7in",
+          "Max. Weight" : "3275lb",
+          "Min. Weight" : "920lb",
+          "Payload" : "270lb"
+        },
+        "place" : 5
+      },
+      "Configuration 6" : {
+        "figures" : {
+          "Fulcrum to Long End" : "35ft 6in",
+          "Max. Lens Height (Underslung)" : "29ft 6in",
+          "Max. Weight" : "3240lb",
+          "Min. Weight" : "1012lb",
+          "Payload" : "138lb"
+        },
+        "place" : 6
+      },
+      "Configuration 7" : {
+        "figures" : {
+          "Fulcrum to Long End" : "12ft 9in",
+          "Max. Lens Height (Underslung)" : "14ft 8in",
+          "Max. Weight" : "2805lb",
+          "Min. Weight" : "680lb",
+          "Payload" : "800lb"
+        },
+        "place" : 7
+      },
+      "Configuration 8" : {
+        "figures" : {
+          "Fulcrum to Long End" : "18ft 4in",
+          "Max. Lens Height (Underslung)" : "18ft 6in",
+          "Max. Weight" : "3577lb",
+          "Min. Weight" : "772lb",
+          "Payload" : "800lb"
+        },
+        "place" : 8
+      },
+      "Configuration 9" : {
+        "figures" : {
+          "Fulcrum to Long End" : "23ft 9in",
+          "Max. Lens Height (Underslung)" : "22ft 6in",
+          "Max. Weight" : "3489lb",
+          "Min. Weight" : "864lb",
+          "Payload" : "545lb"
+        },
+        "place" : 9
+      }
+    }
   },
   {
     "Category" : "Jib Arms",
@@ -6137,8 +7718,12 @@
       "Optional Matrix Adapter angles the camera in 45° steps",
       "Mitchell adapter available"
     ],
-    "Last edited time" : "2026-12-14T20:02:01.134Z",
+    "Fulcrum to Long End" : "13.2m",
+    "Fulcrum to Long End (High Rig)" : "14m",
+    "Fulcrum to Rear" : "2.45m",
+    "Last edited time" : "2026-12-15T23:25:52.751Z",
     "Manufacturers" : "Panther Europe",
+    "Max. Lens Height" : "12.3m",
     "Min. Transport Required" : [
       "Van"
     ],
@@ -6147,6 +7732,7 @@
       "Comms",
       "Remote Head"
     ],
+    "Payload" : "25kg",
     "WebsiteURL" : "https://www.panther.tv/p/foxy-pro",
     "id" : "212",
     "pdfTitles" : [
@@ -6166,7 +7752,152 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/foxy-pro-0b93a1231b.png"
-    ]
+    ],
+    "versions" : {
+      "Platform 1" : {
+        "figures" : {
+          "Fulcrum to Long End" : "2.8m",
+          "Max. Lens Height" : "3.7m",
+          "Payload" : "265kg",
+          "Riders" : "2"
+        },
+        "place" : 1
+      },
+      "Platform 2" : {
+        "figures" : {
+          "Fulcrum to Long End" : "4.3m",
+          "Max. Lens Height" : "4.9m",
+          "Payload" : "150kg",
+          "Riders" : "2"
+        },
+        "place" : 2
+      },
+      "Platform 2.1" : {
+        "figures" : {
+          "Fulcrum to Long End" : "4.3m",
+          "Max. Lens Height" : "4.9m",
+          "Payload" : "265kg",
+          "Riders" : "2"
+        },
+        "place" : 3
+      },
+      "Platform 3" : {
+        "figures" : {
+          "Fulcrum to Long End" : "5.8m",
+          "Max. Lens Height" : "6.1m",
+          "Payload" : "250kg",
+          "Riders" : "2"
+        },
+        "place" : 4
+      },
+      "Platform 4" : {
+        "figures" : {
+          "Fulcrum to Long End" : "7.3m",
+          "Max. Lens Height" : "7.3m",
+          "Payload" : "170kg",
+          "Riders" : "2"
+        },
+        "place" : 5
+      },
+      "Remote 1" : {
+        "figures" : {
+          "Fulcrum to Long End" : "2.7m",
+          "Max. Lens Height" : "3.7m",
+          "Payload" : "80kg"
+        },
+        "place" : 6
+      },
+      "Remote 2" : {
+        "figures" : {
+          "Fulcrum to Long End" : "4.2m",
+          "Max. Lens Height" : "4.9m",
+          "Payload" : "80kg"
+        },
+        "place" : 7
+      },
+      "Remote 2.1" : {
+        "figures" : {
+          "Fulcrum to Long End" : "4.2m",
+          "Max. Lens Height" : "4.9m",
+          "Payload" : "80kg"
+        },
+        "place" : 8
+      },
+      "Remote 3" : {
+        "figures" : {
+          "Fulcrum to Long End" : "5.7m",
+          "Max. Lens Height" : "6.1m",
+          "Payload" : "80kg"
+        },
+        "place" : 9
+      },
+      "Remote 3.1" : {
+        "figures" : {
+          "Fulcrum to Long End" : "5.7m",
+          "Max. Lens Height" : "6.1m",
+          "Payload" : "80kg"
+        },
+        "place" : 10
+      },
+      "Remote 4" : {
+        "figures" : {
+          "Fulcrum to Long End" : "7.2m",
+          "Max. Lens Height" : "7.4m",
+          "Payload" : "80kg"
+        },
+        "place" : 11
+      },
+      "Remote 5" : {
+        "figures" : {
+          "Fulcrum to Long End" : "8.7m",
+          "Max. Lens Height" : "8.6m",
+          "Payload" : "80kg"
+        },
+        "place" : 12
+      },
+      "Remote 6" : {
+        "figures" : {
+          "Fulcrum to Long End" : "10.2m",
+          "Max. Lens Height" : "9.8m",
+          "Payload" : "80kg"
+        },
+        "place" : 13
+      },
+      "Remote 7" : {
+        "figures" : {
+          "Fulcrum to Long End" : "11.7m",
+          "Max. Lens Height" : "11.1m",
+          "Payload" : "50kg"
+        },
+        "place" : 14
+      },
+      "Remote 7.1" : {
+        "figures" : {
+          "Fulcrum to Long End" : "11.1m",
+          "Max. Lens Height" : "10.5m",
+          "Payload" : "55kg"
+        },
+        "place" : 15
+      },
+      "Remote 8" : {
+        "figures" : {
+          "Fulcrum to Long End" : "13.2m",
+          "Fulcrum to Long End (High Rig)" : "14m",
+          "Max. Lens Height" : "12.3m",
+          "Payload" : "25kg"
+        },
+        "place" : 16
+      },
+      "Remote 8.1" : {
+        "figures" : {
+          "Fulcrum to Long End" : "12.6m",
+          "Fulcrum to Long End (High Rig)" : "13.4m",
+          "Max. Lens Height" : "11.8m",
+          "Payload" : "30kg"
+        },
+        "place" : 17
+      }
+    }
   },
   {
     "Category" : "Fixed Arm Cranes",
@@ -6182,8 +7913,12 @@
       "All Foxy Pro crane parts fit it",
       "Arm sections come in 42.5, 85, 115 and 150 cm"
     ],
-    "Last edited time" : "2026-12-14T20:02:01.134Z",
+    "Fulcrum to Long End" : "13.2m",
+    "Fulcrum to Long End (High Rig)" : "14m",
+    "Fulcrum to Rear" : "2.45m",
+    "Last edited time" : "2026-12-15T23:25:52.751Z",
     "Manufacturers" : "Panther Europe",
+    "Max. Lens Height" : "12.3m",
     "Min. Transport Required" : [
       "Van"
     ],
@@ -6192,6 +7927,7 @@
       "Comms",
       "Remote Head"
     ],
+    "Payload" : "25kg",
     "WebsiteURL" : "https://www.panther.tv/p/foxy-pro",
     "id" : "213",
     "pdfTitles" : [
@@ -6208,7 +7944,107 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/foxy-pro-air-d3775072de.png"
-    ]
+    ],
+    "versions" : {
+      "Remote 1" : {
+        "figures" : {
+          "Fulcrum to Long End" : "2.7m",
+          "Max. Lens Height" : "3.7m",
+          "Payload" : "80kg"
+        },
+        "place" : 1
+      },
+      "Remote 2" : {
+        "figures" : {
+          "Fulcrum to Long End" : "4.2m",
+          "Max. Lens Height" : "4.9m",
+          "Payload" : "80kg"
+        },
+        "place" : 2
+      },
+      "Remote 2.1" : {
+        "figures" : {
+          "Fulcrum to Long End" : "4.2m",
+          "Max. Lens Height" : "4.9m",
+          "Payload" : "80kg"
+        },
+        "place" : 3
+      },
+      "Remote 3" : {
+        "figures" : {
+          "Fulcrum to Long End" : "5.7m",
+          "Max. Lens Height" : "6.1m",
+          "Payload" : "80kg"
+        },
+        "place" : 4
+      },
+      "Remote 3.1" : {
+        "figures" : {
+          "Fulcrum to Long End" : "5.7m",
+          "Max. Lens Height" : "6.1m",
+          "Payload" : "80kg"
+        },
+        "place" : 5
+      },
+      "Remote 4" : {
+        "figures" : {
+          "Fulcrum to Long End" : "7.2m",
+          "Max. Lens Height" : "7.4m",
+          "Payload" : "80kg"
+        },
+        "place" : 6
+      },
+      "Remote 5" : {
+        "figures" : {
+          "Fulcrum to Long End" : "8.7m",
+          "Max. Lens Height" : "8.6m",
+          "Payload" : "80kg"
+        },
+        "place" : 7
+      },
+      "Remote 6" : {
+        "figures" : {
+          "Fulcrum to Long End" : "10.2m",
+          "Max. Lens Height" : "9.8m",
+          "Payload" : "80kg"
+        },
+        "place" : 8
+      },
+      "Remote 7" : {
+        "figures" : {
+          "Fulcrum to Long End" : "11.7m",
+          "Max. Lens Height" : "11.1m",
+          "Payload" : "50kg"
+        },
+        "place" : 9
+      },
+      "Remote 7.1" : {
+        "figures" : {
+          "Fulcrum to Long End" : "11.1m",
+          "Max. Lens Height" : "10.5m",
+          "Payload" : "55kg"
+        },
+        "place" : 10
+      },
+      "Remote 8" : {
+        "figures" : {
+          "Fulcrum to Long End" : "13.2m",
+          "Fulcrum to Long End (High Rig)" : "14m",
+          "Max. Lens Height" : "12.3m",
+          "Payload" : "25kg"
+        },
+        "place" : 11
+      },
+      "Remote 8.1" : {
+        "figures" : {
+          "Fulcrum to Long End" : "12.6m",
+          "Fulcrum to Long End (High Rig)" : "13.4m",
+          "Max. Lens Height" : "11.8m",
+          "Payload" : "30kg"
+        },
+        "place" : 12
+      }
+    }
   },
   {
     "Category" : "Fixed Arm Cranes",
@@ -6742,7 +8578,7 @@
       "Spec Sheet"
     ],
     "pdfURLs" : [
-      "https://www.jlfisher.com/_files/ugd/9e1783_dde79df8793740b38856f36cb4cb7889.pdf"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/fisher-skateboard-wheels-136460f1e4.pdf"
     ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/fisher-skateboard-wheels-21adcefd0d.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/fisher-skateboard-wheels-d730ccb529.heic"
@@ -6864,27 +8700,22 @@
       "Packs into its own utility cart, with four weight carts"
     ],
     "Fulcrum to Long End" : "21ft",
-    "Fulcrum to Rear (V1-V2)" : "4ft",
-    "Fulcrum to Rear (V3-V7)" : "7ft",
-    "Fulcrum to Short End" : "6ft",
-    "Last edited time" : "2026-12-14T20:02:01.134Z",
+    "Fulcrum to Rear" : "7ft",
+    "Last edited time" : "2026-12-15T23:25:52.751Z",
     "Manufacturers" : "J.L. Fisher",
     "Max. Lens Height (Overslung)" : "20ft 7in",
-    "Max. Weight" : "154kg",
+    "Max. Weight" : "340lb",
     "Min. Lens Height" : "-9ft 4in",
     "Min. Transport Required" : [
       "Van"
     ],
-    "Min. Weight" : "85kg",
     "Name" : "Fisher 23 Arm",
     "Other Requirements" : [
       "Comms",
       "Remote Head"
     ],
     "Pan Range" : "360°",
-    "Payload (V1-V5)" : "200 lb",
-    "Payload (V6)" : "85kg",
-    "Payload (V7)" : "131 lb",
+    "Payload" : "131lb",
     "WebsiteURL" : "https://www.jlfisher.com/jibarms",
     "id" : "228",
     "pdfTitles" : [
@@ -6904,7 +8735,86 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/fisher-23-arm-b0d0b309c5.png"
-    ]
+    ],
+    "versions" : {
+      "Version 1" : {
+        "figures" : {
+          "Fulcrum to Long End" : "6ft",
+          "Fulcrum to Rear" : "4ft",
+          "Max. Lens Height (Overslung)" : "8ft 9in",
+          "Max. Weight" : "186lb",
+          "Min. Lens Height" : "2ft 3in",
+          "Payload" : "200lb"
+        },
+        "place" : 1
+      },
+      "Version 2" : {
+        "figures" : {
+          "Fulcrum to Long End" : "9ft",
+          "Fulcrum to Rear" : "4ft",
+          "Max. Lens Height (Overslung)" : "11ft 2in",
+          "Max. Weight" : "207lb",
+          "Min. Lens Height" : "-1in",
+          "Payload" : "200lb"
+        },
+        "place" : 2
+      },
+      "Version 3" : {
+        "figures" : {
+          "Fulcrum to Long End" : "9ft",
+          "Fulcrum to Rear" : "7ft",
+          "Max. Lens Height (Overslung)" : "11ft 2in",
+          "Max. Weight" : "237lb",
+          "Min. Lens Height" : "-1in",
+          "Payload" : "200lb"
+        },
+        "place" : 3
+      },
+      "Version 4" : {
+        "figures" : {
+          "Fulcrum to Long End" : "12ft",
+          "Fulcrum to Rear" : "7ft",
+          "Max. Lens Height (Overslung)" : "13ft 6in",
+          "Max. Weight" : "271lb",
+          "Min. Lens Height" : "-2ft 4in",
+          "Payload" : "200lb"
+        },
+        "place" : 4
+      },
+      "Version 5" : {
+        "figures" : {
+          "Fulcrum to Long End" : "15ft",
+          "Fulcrum to Rear" : "7ft",
+          "Max. Lens Height (Overslung)" : "15ft 10in",
+          "Max. Weight" : "297lb",
+          "Min. Lens Height" : "-4ft 8in",
+          "Payload" : "200lb"
+        },
+        "place" : 5
+      },
+      "Version 6" : {
+        "figures" : {
+          "Fulcrum to Long End" : "18ft",
+          "Fulcrum to Rear" : "7ft",
+          "Max. Lens Height (Overslung)" : "18ft 3in",
+          "Max. Weight" : "319lb",
+          "Min. Lens Height" : "-7ft",
+          "Payload" : "187lb"
+        },
+        "place" : 6
+      },
+      "Version 7" : {
+        "figures" : {
+          "Fulcrum to Long End" : "21ft",
+          "Fulcrum to Rear" : "7ft",
+          "Max. Lens Height (Overslung)" : "20ft 7in",
+          "Max. Weight" : "340lb",
+          "Min. Lens Height" : "-9ft 4in",
+          "Payload" : "131lb"
+        },
+        "place" : 7
+      }
+    }
   },
   {
     "Category" : "Dolly Accessories",
@@ -11637,6 +13547,7 @@
   },
   {
     "Category" : "Fixed Arm Cranes",
+    "Column/Jib Travel" : "1660cm",
     "Created Date" : "December 28, 2024 7:07 PM",
     "Crew Required" : [
       "2x Crane Grips (lvl 3)",
@@ -11650,24 +13561,25 @@
       "Arm parts travel on their own trolley",
       "TÜV certified"
     ],
-    "Fulcrum to Long End" : "10.83m",
-    "Fulcrum to Long End (With Riders)" : "5.6m",
+    "Fulcrum to Long End" : "1078cm",
+    "Fulcrum to Rear" : "253cm",
     "Height" : "242.2cm",
-    "Last edited time" : "2026-12-14T19:45:16.401Z",
+    "Last edited time" : "2026-12-15T23:25:52.751Z",
     "Length" : "127cm",
     "Length (With Jacks)" : "154cm",
     "Manufacturers" : "Grip Factory Munich",
-    "Max. Lens Height (Underslung)" : "10.53m",
+    "Max. Lens Height (Underslung)" : "1054cm",
+    "Max. Weight" : "996kg",
     "Min. Transport Required" : [
       "Van"
     ],
+    "Min. Weight" : "394kg",
     "Name" : "GF-8 Xten",
     "Other Requirements" : [
       "Comms",
       "Remote Head"
     ],
     "Payload" : "50kg",
-    "Riders" : "2",
     "Tilt Range" : "±56°",
     "WebsiteURL" : "https://www.gripfactory.com/gf-8",
     "Width" : "90cm",
@@ -11692,10 +13604,105 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/gf-8-xten-aa812efb62.png"
-    ]
+    ],
+    "versions" : {
+      "Version Xten 1" : {
+        "figures" : {
+          "Column/Jib Travel" : "564cm",
+          "Fulcrum to Long End" : "401cm",
+          "Max. Lens Height (Underslung)" : "483cm",
+          "Max. Weight" : "771kg",
+          "Min. Weight" : "315kg",
+          "Payload" : "250kg",
+          "Riders" : "2"
+        },
+        "place" : 1
+      },
+      "Version Xten 2" : {
+        "figures" : {
+          "Column/Jib Travel" : "727cm",
+          "Fulcrum to Long End" : "499cm",
+          "Max. Lens Height (Underslung)" : "564cm",
+          "Max. Weight" : "918kg",
+          "Min. Weight" : "332kg",
+          "Payload" : "240kg",
+          "Riders" : "2"
+        },
+        "place" : 2
+      },
+      "Version Xten 3" : {
+        "figures" : {
+          "Column/Jib Travel" : "971cm",
+          "Fulcrum to Long End" : "647cm",
+          "Max. Lens Height (Underslung)" : "687cm",
+          "Max. Weight" : "951kg",
+          "Min. Weight" : "351kg",
+          "Payload" : "170kg",
+          "Riders" : "1"
+        },
+        "place" : 3
+      },
+      "Version Xten 4" : {
+        "figures" : {
+          "Column/Jib Travel" : "1054cm",
+          "Fulcrum to Long End" : "697cm",
+          "Max. Lens Height (Underslung)" : "728cm",
+          "Max. Weight" : "959kg",
+          "Min. Weight" : "359kg",
+          "Payload" : "140kg",
+          "Riders" : "1"
+        },
+        "place" : 4
+      },
+      "Version Xten 5" : {
+        "figures" : {
+          "Column/Jib Travel" : "1299cm",
+          "Fulcrum to Long End" : "855cm",
+          "Max. Lens Height (Underslung)" : "869cm",
+          "Max. Weight" : "893kg",
+          "Min. Weight" : "367kg",
+          "Payload" : "80kg"
+        },
+        "place" : 5
+      },
+      "Version Xten 6" : {
+        "figures" : {
+          "Column/Jib Travel" : "1462cm",
+          "Fulcrum to Long End" : "953cm",
+          "Max. Lens Height (Underslung)" : "950cm",
+          "Max. Weight" : "966kg",
+          "Min. Weight" : "378kg",
+          "Payload" : "70kg"
+        },
+        "place" : 6
+      },
+      "Version Xten 7" : {
+        "figures" : {
+          "Column/Jib Travel" : "1506cm",
+          "Fulcrum to Long End" : "980cm",
+          "Max. Lens Height (Underslung)" : "973cm",
+          "Max. Weight" : "985kg",
+          "Min. Weight" : "383kg",
+          "Payload" : "65kg"
+        },
+        "place" : 7
+      },
+      "Version Xten 8" : {
+        "figures" : {
+          "Column/Jib Travel" : "1660cm",
+          "Fulcrum to Long End" : "1078cm",
+          "Max. Lens Height (Underslung)" : "1054cm",
+          "Max. Weight" : "996kg",
+          "Min. Weight" : "394kg",
+          "Payload" : "50kg"
+        },
+        "place" : 8
+      }
+    }
   },
   {
     "Category" : "Fixed Arm Cranes",
+    "Column/Jib Travel" : "1424cm",
     "Created Date" : "December 28, 2024 7:07 PM",
     "Crew Required" : [
       "2x Crane Grips (lvl 3)",
@@ -11709,24 +13716,25 @@
       "Arm parts travel on their own trolley",
       "TÜV certified"
     ],
-    "Fulcrum to Long End" : "9.35m",
-    "Fulcrum to Long End (With Riders)" : "4m",
+    "Fulcrum to Long End" : "930cm",
+    "Fulcrum to Rear" : "243cm",
     "Height" : "180cm",
-    "Last edited time" : "2026-12-14T19:45:16.401Z",
+    "Last edited time" : "2026-12-15T23:25:52.751Z",
     "Length" : "127cm",
     "Length (With Jacks)" : "154cm",
     "Manufacturers" : "Grip Factory Munich",
-    "Max. Lens Height (Underslung)" : "9.31m",
+    "Max. Lens Height (Underslung)" : "931cm",
+    "Max. Weight" : "860kg",
     "Min. Transport Required" : [
       "Van"
     ],
+    "Min. Weight" : "362kg",
     "Name" : "GF-8",
     "Other Requirements" : [
       "Comms",
       "Remote Head"
     ],
     "Payload" : "50kg",
-    "Riders" : "2",
     "Tilt Range" : "±56°",
     "WebsiteURL" : "https://www.gripfactory.com/gf-8",
     "Width" : "90cm",
@@ -11751,10 +13759,239 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/gf-8-xten-aa812efb62.png"
-    ]
+    ],
+    "versions" : {
+      "Version 1" : {
+        "figures" : {
+          "Column/Jib Travel" : "319cm",
+          "Fulcrum to Long End" : "253cm",
+          "Fulcrum to Rear" : "220cm",
+          "Max. Lens Height (Underslung)" : "331cm",
+          "Max. Weight" : "537kg",
+          "Min. Weight" : "261kg",
+          "Payload" : "250kg",
+          "Riders" : "2"
+        },
+        "place" : 1
+      },
+      "Version 10" : {
+        "figures" : {
+          "Column/Jib Travel" : "481cm",
+          "Fulcrum to Long End" : "351cm",
+          "Fulcrum to Rear" : "220cm",
+          "Max. Lens Height (Underslung)" : "442cm",
+          "Max. Weight" : "752kg",
+          "Min. Weight" : "296kg",
+          "Payload" : "250kg",
+          "Riders" : "2"
+        },
+        "place" : 10
+      },
+      "Version 11" : {
+        "figures" : {
+          "Column/Jib Travel" : "564cm",
+          "Fulcrum to Long End" : "401cm",
+          "Fulcrum to Rear" : "220cm",
+          "Max. Lens Height (Underslung)" : "483cm",
+          "Max. Weight" : "782kg",
+          "Min. Weight" : "302kg",
+          "Payload" : "216kg",
+          "Riders" : "2"
+        },
+        "place" : 11
+      },
+      "Version 12" : {
+        "figures" : {
+          "Column/Jib Travel" : "727cm",
+          "Fulcrum to Long End" : "499cm",
+          "Fulcrum to Rear" : "220cm",
+          "Max. Lens Height (Underslung)" : "564cm",
+          "Max. Weight" : "794kg",
+          "Min. Weight" : "314kg",
+          "Payload" : "150kg",
+          "Riders" : "1"
+        },
+        "place" : 12
+      },
+      "Version 13" : {
+        "figures" : {
+          "Column/Jib Travel" : "809cm",
+          "Fulcrum to Long End" : "549cm",
+          "Fulcrum to Rear" : "220cm",
+          "Max. Lens Height (Underslung)" : "606cm",
+          "Max. Weight" : "800kg",
+          "Min. Weight" : "320kg",
+          "Payload" : "130kg",
+          "Riders" : "1"
+        },
+        "place" : 13
+      },
+      "Version 14" : {
+        "figures" : {
+          "Column/Jib Travel" : "971cm",
+          "Fulcrum to Long End" : "657cm",
+          "Fulcrum to Rear" : "220cm",
+          "Max. Lens Height (Underslung)" : "705cm",
+          "Max. Weight" : "743kg",
+          "Min. Weight" : "323kg",
+          "Payload" : "80kg"
+        },
+        "place" : 14
+      },
+      "Version 15" : {
+        "figures" : {
+          "Column/Jib Travel" : "1054cm",
+          "Fulcrum to Long End" : "707cm",
+          "Fulcrum to Rear" : "220cm",
+          "Max. Lens Height (Underslung)" : "747cm",
+          "Max. Weight" : "805kg",
+          "Min. Weight" : "329kg",
+          "Payload" : "80kg"
+        },
+        "place" : 15
+      },
+      "Version 16" : {
+        "figures" : {
+          "Column/Jib Travel" : "1217cm",
+          "Fulcrum to Long End" : "805cm",
+          "Fulcrum to Rear" : "220cm",
+          "Max. Lens Height (Underslung)" : "828cm",
+          "Max. Weight" : "820kg",
+          "Min. Weight" : "340kg",
+          "Payload" : "50kg"
+        },
+        "place" : 16
+      },
+      "Version 17" : {
+        "figures" : {
+          "Column/Jib Travel" : "1261cm",
+          "Fulcrum to Long End" : "832cm",
+          "Fulcrum to Rear" : "243cm",
+          "Max. Lens Height (Underslung)" : "850cm",
+          "Max. Weight" : "769kg",
+          "Min. Weight" : "351kg",
+          "Payload" : "50kg"
+        },
+        "place" : 17
+      },
+      "Version 18" : {
+        "figures" : {
+          "Column/Jib Travel" : "1424cm",
+          "Fulcrum to Long End" : "930cm",
+          "Fulcrum to Rear" : "243cm",
+          "Max. Lens Height (Underslung)" : "931cm",
+          "Max. Weight" : "860kg",
+          "Min. Weight" : "362kg",
+          "Payload" : "50kg"
+        },
+        "place" : 18
+      },
+      "Version 2" : {
+        "figures" : {
+          "Column/Jib Travel" : "481cm",
+          "Fulcrum to Long End" : "351cm",
+          "Fulcrum to Rear" : "220cm",
+          "Max. Lens Height (Underslung)" : "412cm",
+          "Max. Weight" : "741kg",
+          "Min. Weight" : "285kg",
+          "Payload" : "250kg",
+          "Riders" : "2"
+        },
+        "place" : 2
+      },
+      "Version 3" : {
+        "figures" : {
+          "Column/Jib Travel" : "564cm",
+          "Fulcrum to Long End" : "401cm",
+          "Fulcrum to Rear" : "220cm",
+          "Max. Lens Height (Underslung)" : "453cm",
+          "Max. Weight" : "771kg",
+          "Min. Weight" : "291kg",
+          "Payload" : "216kg",
+          "Riders" : "2"
+        },
+        "place" : 3
+      },
+      "Version 4" : {
+        "figures" : {
+          "Column/Jib Travel" : "727cm",
+          "Fulcrum to Long End" : "499cm",
+          "Fulcrum to Rear" : "220cm",
+          "Max. Lens Height (Underslung)" : "534cm",
+          "Max. Weight" : "783kg",
+          "Min. Weight" : "303kg",
+          "Payload" : "150kg",
+          "Riders" : "1"
+        },
+        "place" : 4
+      },
+      "Version 5" : {
+        "figures" : {
+          "Column/Jib Travel" : "809cm",
+          "Fulcrum to Long End" : "549cm",
+          "Fulcrum to Rear" : "220cm",
+          "Max. Lens Height (Underslung)" : "576cm",
+          "Max. Weight" : "789kg",
+          "Min. Weight" : "309kg",
+          "Payload" : "130kg",
+          "Riders" : "1"
+        },
+        "place" : 5
+      },
+      "Version 6" : {
+        "figures" : {
+          "Column/Jib Travel" : "971cm",
+          "Fulcrum to Long End" : "657cm",
+          "Fulcrum to Rear" : "220cm",
+          "Max. Lens Height (Underslung)" : "675cm",
+          "Max. Weight" : "732kg",
+          "Min. Weight" : "312kg",
+          "Payload" : "80kg"
+        },
+        "place" : 6
+      },
+      "Version 7" : {
+        "figures" : {
+          "Column/Jib Travel" : "1054cm",
+          "Fulcrum to Long End" : "707cm",
+          "Fulcrum to Rear" : "220cm",
+          "Max. Lens Height (Underslung)" : "717cm",
+          "Max. Weight" : "794kg",
+          "Min. Weight" : "318kg",
+          "Payload" : "80kg"
+        },
+        "place" : 7
+      },
+      "Version 8" : {
+        "figures" : {
+          "Column/Jib Travel" : "1217cm",
+          "Fulcrum to Long End" : "805cm",
+          "Fulcrum to Rear" : "220cm",
+          "Max. Lens Height (Underslung)" : "798cm",
+          "Max. Weight" : "809kg",
+          "Min. Weight" : "329kg",
+          "Payload" : "50kg"
+        },
+        "place" : 8
+      },
+      "Version 9" : {
+        "figures" : {
+          "Column/Jib Travel" : "319cm",
+          "Fulcrum to Long End" : "253cm",
+          "Fulcrum to Rear" : "220cm",
+          "Max. Lens Height (Underslung)" : "361cm",
+          "Max. Weight" : "548kg",
+          "Min. Weight" : "272kg",
+          "Payload" : "250kg",
+          "Riders" : "2"
+        },
+        "place" : 9
+      }
+    }
   },
   {
     "Category" : "Fixed Arm Cranes",
+    "Column/Jib Travel" : "2584cm",
     "Created Date" : "December 28, 2024 7:07 PM",
     "Crew Required" : [
       "2x Crane Grips (lvl 3)",
@@ -11769,30 +14006,29 @@
       "Packs onto two trolleys",
       "TÜV certified"
     ],
-    "Fulcrum to Long End" : "16.82m",
-    "Fulcrum to Long End (With Riders)" : "11.3m",
+    "Fulcrum to Long End" : "1682cm",
     "Fulcrum to Rear" : "2.79m",
     "Height" : "276.3 cm",
-    "Last edited time" : "2026-12-14T19:45:16.401Z",
+    "Last edited time" : "2026-12-15T23:25:52.751Z",
     "Length" : "177 cm",
     "Manufacturers" : "Grip Factory Munich",
-    "Max. Lens Height (Underslung)" : "15.3m",
+    "Max. Lens Height (Underslung)" : "1532cm",
     "Max. Weight" : "2289kg",
     "Min. Transport Required" : [
       "Truck"
     ],
-    "Min. Weight" : "935kg",
+    "Min. Weight" : "927kg",
     "Name" : "GF-16",
     "Other Requirements" : [
       "Comms",
       "Remote Head"
     ],
     "Payload" : "60kg",
-    "Riders" : "2",
     "Tilt Range" : "±52.7°",
     "WebsiteURL" : "https://www.gripfactory.com/gf-16",
     "Width" : "141 cm",
     "id" : "358",
+    "modular" : false,
     "pdfTitles" : [
       "Spec Sheet",
       "Brochure",
@@ -11815,7 +14051,184 @@
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/gf-16-d54c766028.png",
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/gf-16-bab56250d9.jpg"
-    ]
+    ],
+    "versions" : {
+      "V1" : {
+        "figures" : {
+          "Column/Jib Travel" : "420cm",
+          "Fulcrum to Long End" : "336cm",
+          "Max. Lens Height (Underslung)" : "424cm",
+          "Max. Weight" : "935kg",
+          "Min. Weight" : "661kg",
+          "Payload" : "250kg",
+          "Riders" : "2"
+        },
+        "place" : 1
+      },
+      "V10" : {
+        "figures" : {
+          "Column/Jib Travel" : "1835cm",
+          "Fulcrum to Long End" : "1225cm",
+          "Max. Lens Height (Underslung)" : "1131cm",
+          "Max. Weight" : "2223kg",
+          "Min. Weight" : "893kg",
+          "Payload" : "130kg",
+          "Riders" : "1"
+        },
+        "place" : 10
+      },
+      "V11" : {
+        "figures" : {
+          "Column/Jib Travel" : "1955cm",
+          "Fulcrum to Long End" : "1286cm",
+          "Max. Lens Height (Underslung)" : "1217cm",
+          "Max. Weight" : "1820kg",
+          "Min. Weight" : "846kg",
+          "Payload" : "85kg"
+        },
+        "place" : 11
+      },
+      "V12" : {
+        "figures" : {
+          "Column/Jib Travel" : "2110cm",
+          "Fulcrum to Long End" : "1384cm",
+          "Max. Lens Height (Underslung)" : "1295cm",
+          "Max. Weight" : "2016kg",
+          "Min. Weight" : "882kg",
+          "Payload" : "85kg"
+        },
+        "place" : 12
+      },
+      "V13" : {
+        "figures" : {
+          "Column/Jib Travel" : "2269cm",
+          "Fulcrum to Long End" : "1484cm",
+          "Max. Lens Height (Underslung)" : "1374cm",
+          "Max. Weight" : "2113kg",
+          "Min. Weight" : "895kg",
+          "Payload" : "80kg"
+        },
+        "place" : 13
+      },
+      "V14" : {
+        "figures" : {
+          "Column/Jib Travel" : "2425cm",
+          "Fulcrum to Long End" : "1582cm",
+          "Max. Lens Height (Underslung)" : "1452cm",
+          "Max. Weight" : "2309kg",
+          "Min. Weight" : "915kg",
+          "Payload" : "80kg"
+        },
+        "place" : 14
+      },
+      "V15" : {
+        "figures" : {
+          "Column/Jib Travel" : "2584cm",
+          "Fulcrum to Long End" : "1682cm",
+          "Max. Lens Height (Underslung)" : "1532cm",
+          "Max. Weight" : "2289kg",
+          "Min. Weight" : "927kg",
+          "Payload" : "60kg"
+        },
+        "place" : 15
+      },
+      "V2" : {
+        "figures" : {
+          "Column/Jib Travel" : "576cm",
+          "Fulcrum to Long End" : "434cm",
+          "Max. Lens Height (Underslung)" : "502cm",
+          "Max. Weight" : "1102kg",
+          "Min. Weight" : "678kg",
+          "Payload" : "250kg",
+          "Riders" : "2"
+        },
+        "place" : 2
+      },
+      "V3" : {
+        "figures" : {
+          "Column/Jib Travel" : "735cm",
+          "Fulcrum to Long End" : "534cm",
+          "Max. Lens Height (Underslung)" : "581cm",
+          "Max. Weight" : "1284kg",
+          "Min. Weight" : "730kg",
+          "Payload" : "250kg",
+          "Riders" : "2"
+        },
+        "place" : 3
+      },
+      "V4" : {
+        "figures" : {
+          "Column/Jib Travel" : "891cm",
+          "Fulcrum to Long End" : "632cm",
+          "Max. Lens Height (Underslung)" : "659cm",
+          "Max. Weight" : "1465kg",
+          "Min. Weight" : "747kg",
+          "Payload" : "250kg",
+          "Riders" : "2"
+        },
+        "place" : 4
+      },
+      "V5" : {
+        "figures" : {
+          "Column/Jib Travel" : "1050cm",
+          "Fulcrum to Long End" : "732cm",
+          "Max. Lens Height (Underslung)" : "738cm",
+          "Max. Weight" : "1665kg",
+          "Min. Weight" : "769kg",
+          "Payload" : "250kg",
+          "Riders" : "2"
+        },
+        "place" : 5
+      },
+      "V6" : {
+        "figures" : {
+          "Column/Jib Travel" : "1205cm",
+          "Fulcrum to Long End" : "830cm",
+          "Max. Lens Height (Underslung)" : "816cm",
+          "Max. Weight" : "1880kg",
+          "Min. Weight" : "802kg",
+          "Payload" : "250kg",
+          "Riders" : "2"
+        },
+        "place" : 6
+      },
+      "V7" : {
+        "figures" : {
+          "Column/Jib Travel" : "1364cm",
+          "Fulcrum to Long End" : "930cm",
+          "Max. Lens Height (Underslung)" : "896cm",
+          "Max. Weight" : "2115kg",
+          "Min. Weight" : "841kg",
+          "Payload" : "250kg",
+          "Riders" : "2"
+        },
+        "place" : 7
+      },
+      "V8" : {
+        "figures" : {
+          "Column/Jib Travel" : "1520cm",
+          "Fulcrum to Long End" : "1028cm",
+          "Max. Lens Height (Underslung)" : "974cm",
+          "Max. Weight" : "1857kg",
+          "Min. Weight" : "835kg",
+          "Payload" : "140kg",
+          "Riders" : "1"
+        },
+        "place" : 8
+      },
+      "V9" : {
+        "figures" : {
+          "Column/Jib Travel" : "1679cm",
+          "Fulcrum to Long End" : "1128cm",
+          "Max. Lens Height (Underslung)" : "1053cm",
+          "Max. Weight" : "2042kg",
+          "Min. Weight" : "876kg",
+          "Payload" : "140kg",
+          "Riders" : "1"
+        },
+        "place" : 9
+      }
+    }
   },
   {
     "Category" : "Jib Arms",
@@ -12012,10 +14425,8 @@
       "Fits by Euro Adapter; Mitchell available",
       "Mounts on the GF-Base Dolly or GF-Tripod"
     ],
-    "Fulcrum to Long End" : "400cm",
-    "Fulcrum to Long End (With Extension)" : "480cm",
-    "Fulcrum to Short End" : "80cm",
-    "Last edited time" : "2026-12-14T19:45:16.401Z",
+    "Fulcrum to Long End" : "480cm",
+    "Last edited time" : "2026-12-15T23:25:52.751Z",
     "Manufacturers" : "Grip Factory Munich",
     "Max. Column/Jib Travel" : "610cm",
     "Max. Weight" : "270kg",
@@ -12029,9 +14440,7 @@
       "Comms",
       "Remote Head"
     ],
-    "Payload" : "35kg",
-    "Payload (Short Set-up)" : "60kg",
-    "Payload (With Extension)" : "20kg",
+    "Payload" : "20kg",
     "Tilt Range" : "54°",
     "WebsiteURL" : "https://www.gripfactory.com/gf-mod-jib",
     "id" : "363",
@@ -12061,12 +14470,78 @@
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/gf-mod-jib-24ef710a02.png",
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/gf-mod-jib-4330fb3838.png"
     ],
+    "versions" : {
+      "130 cm" : {
+        "figures" : {
+          "Fulcrum to Long End" : "130cm",
+          "Payload" : "60kg"
+        },
+        "place" : 7
+      },
+      "200 cm" : {
+        "figures" : {
+          "Fulcrum to Long End" : "200cm",
+          "Payload" : "60kg"
+        },
+        "place" : 6
+      },
+      "230 cm" : {
+        "figures" : {
+          "Fulcrum to Long End" : "230cm",
+          "Payload" : "60kg"
+        },
+        "place" : 4
+      },
+      "250 cm" : {
+        "figures" : {
+          "Fulcrum to Long End" : "250cm",
+          "Payload" : "60kg"
+        },
+        "place" : 5
+      },
+      "280 cm" : {
+        "figures" : {
+          "Fulcrum to Long End" : "280cm",
+          "Payload" : "60kg"
+        },
+        "place" : 3
+      },
+      "350 cm" : {
+        "figures" : {
+          "Fulcrum to Long End" : "350cm",
+          "Payload" : "40kg"
+        },
+        "place" : 2
+      },
+      "400 cm" : {
+        "figures" : {
+          "Fulcrum to Long End" : "400cm",
+          "Payload" : "35kg"
+        },
+        "place" : 1
+      },
+      "480 cm" : {
+        "figures" : {
+          "Fulcrum to Long End" : "480cm",
+          "Payload" : "20kg"
+        },
+        "place" : 9
+      },
+      "80 cm" : {
+        "figures" : {
+          "Fulcrum to Long End" : "80cm",
+          "Payload" : "60kg"
+        },
+        "place" : 8
+      }
+    },
     "videoURLs" : [
       "https://vimeo.com/861547629?fl=pl&fe=sh"
     ]
   },
   {
     "Category" : "Jib Arms",
+    "Column/Jib Travel" : "898cm",
     "Created Date" : "December 28, 2024 7:07 PM",
     "Crew Required" : [
       "2x Crane Grips (lvl 3)"
@@ -12080,30 +14555,23 @@
       "Travels on one trolley, with a rain cover",
       "Sections and weights also fit the GF-9 crane"
     ],
-    "Fulcrum to Long End (1m Rear Section)" : "15ft 3in",
-    "Fulcrum to Long End (30cm Rear Section)" : "17ft 7in",
-    "Fulcrum to Long End (50cm Rear Section)" : "16ft 11in",
-    "Fulcrum to Short End (1m Rear Section)" : "6ft 6in",
-    "Fulcrum to Short End (30cm Rear Section)" : "4ft 2in",
-    "Fulcrum to Short End (50cm Rear Section)" : "4ft 10in",
-    "Last edited time" : "2026-12-14T19:45:16.401Z",
+    "Fulcrum to Long End" : "535cm",
+    "Fulcrum to Rear" : "128cm",
+    "Last edited time" : "2026-12-15T23:25:52.751Z",
     "Length (With Jacks)" : "60in",
     "Manufacturers" : "Grip Factory Munich",
-    "Max. Lens Height (Overslung, 1m Rear Section)" : "18ft",
-    "Max. Lens Height (Overslung, 30cm Rear Section)" : "20ft 1in",
-    "Max. Lens Height (Overslung, 50cm Rear Section)" : "19ft 6in",
-    "Max. Weight" : "488kg",
+    "Max. Lens Height (Overslung)" : "613cm",
+    "Max. Weight" : "316kg",
     "Min. Transport Required" : [
       "Van"
     ],
+    "Min. Weight" : "64kg",
     "Name" : "GF-Multi Jib",
     "Other Requirements" : [
       "Comms",
       "Remote Head"
     ],
-    "Payload (1m Rear Section)" : "60kg",
-    "Payload (30cm Rear Section)" : "18kg",
-    "Payload (50cm Rear Section)" : "33kg",
+    "Payload" : "18kg",
     "Tilt Range" : "+64°",
     "WebsiteURL" : "https://www.gripfactory.com/gf-multi-jib",
     "Width" : "35in",
@@ -12125,7 +14593,165 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/gf-multi-jib-7d70872fbf.png"
-    ]
+    ],
+    "versions" : {
+      "V 1-1000" : {
+        "figures" : {
+          "Column/Jib Travel" : "682cm",
+          "Fulcrum to Long End" : "415cm",
+          "Fulcrum to Rear" : "198cm",
+          "Max. Lens Height (Overslung)" : "505cm",
+          "Max. Weight" : "246kg",
+          "Min. Weight" : "60kg",
+          "Payload" : "60kg"
+        },
+        "place" : 11
+      },
+      "V 1-300" : {
+        "figures" : {
+          "Column/Jib Travel" : "539cm",
+          "Fulcrum to Long End" : "335cm",
+          "Fulcrum to Rear" : "128cm",
+          "Max. Lens Height (Overslung)" : "433cm",
+          "Max. Weight" : "302kg",
+          "Min. Weight" : "50kg",
+          "Payload" : "54kg"
+        },
+        "place" : 1
+      },
+      "V 1-500" : {
+        "figures" : {
+          "Column/Jib Travel" : "414cm",
+          "Fulcrum to Long End" : "265cm",
+          "Fulcrum to Rear" : "148cm",
+          "Max. Lens Height (Overslung)" : "371cm",
+          "Max. Weight" : "202kg",
+          "Min. Weight" : "48kg",
+          "Payload" : "60kg"
+        },
+        "place" : 6
+      },
+      "V 2-1000" : {
+        "figures" : {
+          "Column/Jib Travel" : "718cm",
+          "Fulcrum to Long End" : "435cm",
+          "Fulcrum to Rear" : "198cm",
+          "Max. Lens Height (Overslung)" : "523cm",
+          "Max. Weight" : "257kg",
+          "Min. Weight" : "61kg",
+          "Payload" : "60kg"
+        },
+        "place" : 12
+      },
+      "V 2-300" : {
+        "figures" : {
+          "Column/Jib Travel" : "628cm",
+          "Fulcrum to Long End" : "385cm",
+          "Fulcrum to Rear" : "128cm",
+          "Max. Lens Height (Overslung)" : "478cm",
+          "Max. Weight" : "306kg",
+          "Min. Weight" : "54kg",
+          "Payload" : "43kg"
+        },
+        "place" : 2
+      },
+      "V 2-500" : {
+        "figures" : {
+          "Column/Jib Travel" : "628cm",
+          "Fulcrum to Long End" : "385cm",
+          "Fulcrum to Rear" : "148cm",
+          "Max. Lens Height (Overslung)" : "478cm",
+          "Max. Weight" : "307kg",
+          "Min. Weight" : "55kg",
+          "Payload" : "59kg"
+        },
+        "place" : 7
+      },
+      "V 3-1000" : {
+        "figures" : {
+          "Column/Jib Travel" : "772cm",
+          "Fulcrum to Long End" : "465cm",
+          "Fulcrum to Rear" : "198cm",
+          "Max. Lens Height (Overslung)" : "550cm",
+          "Max. Weight" : "268kg",
+          "Min. Weight" : "64kg",
+          "Payload" : "60kg"
+        },
+        "place" : 13
+      },
+      "V 3-300" : {
+        "figures" : {
+          "Column/Jib Travel" : "718cm",
+          "Fulcrum to Long End" : "435cm",
+          "Fulcrum to Rear" : "128cm",
+          "Max. Lens Height (Overslung)" : "523cm",
+          "Max. Weight" : "310kg",
+          "Min. Weight" : "58kg",
+          "Payload" : "32kg"
+        },
+        "place" : 3
+      },
+      "V 3-500" : {
+        "figures" : {
+          "Column/Jib Travel" : "682cm",
+          "Fulcrum to Long End" : "415cm",
+          "Fulcrum to Rear" : "148cm",
+          "Max. Lens Height (Overslung)" : "505cm",
+          "Max. Weight" : "309kg",
+          "Min. Weight" : "57kg",
+          "Payload" : "50kg"
+        },
+        "place" : 8
+      },
+      "V 4-300" : {
+        "figures" : {
+          "Column/Jib Travel" : "808cm",
+          "Fulcrum to Long End" : "485cm",
+          "Fulcrum to Rear" : "128cm",
+          "Max. Lens Height (Overslung)" : "568cm",
+          "Max. Weight" : "312kg",
+          "Min. Weight" : "60kg",
+          "Payload" : "25kg"
+        },
+        "place" : 4
+      },
+      "V 4-500" : {
+        "figures" : {
+          "Column/Jib Travel" : "808cm",
+          "Fulcrum to Long End" : "485cm",
+          "Fulcrum to Rear" : "148cm",
+          "Max. Lens Height (Overslung)" : "568cm",
+          "Max. Weight" : "313kg",
+          "Min. Weight" : "61kg",
+          "Payload" : "37kg"
+        },
+        "place" : 9
+      },
+      "V 5-300" : {
+        "figures" : {
+          "Column/Jib Travel" : "898cm",
+          "Fulcrum to Long End" : "535cm",
+          "Fulcrum to Rear" : "128cm",
+          "Max. Lens Height (Overslung)" : "613cm",
+          "Max. Weight" : "316kg",
+          "Min. Weight" : "64kg",
+          "Payload" : "18kg"
+        },
+        "place" : 5
+      },
+      "V 5-500" : {
+        "figures" : {
+          "Column/Jib Travel" : "862cm",
+          "Fulcrum to Long End" : "515cm",
+          "Fulcrum to Rear" : "148cm",
+          "Max. Lens Height (Overslung)" : "595cm",
+          "Max. Weight" : "316kg",
+          "Min. Weight" : "64kg",
+          "Payload" : "33kg"
+        },
+        "place" : 10
+      }
+    }
   },
   {
     "Category" : "Jib Arms",
@@ -14295,7 +16921,7 @@
     "Fulcrum to Rear" : "4.12 m",
     "Fulcrum to Short End" : "3.38 m",
     "Height" : "2.39 m",
-    "Last edited time" : "2026-12-14T19:45:16.401Z",
+    "Last edited time" : "2026-12-15T23:25:52.751Z",
     "Length" : "7.5 m",
     "Manufacturers" : "Servicevision",
     "Max. Column/Jib Height" : "3.1 m",
@@ -14314,7 +16940,6 @@
     ],
     "Pan Range" : "360°",
     "Payload" : "60 kg",
-    "Payload (Last Section Off)" : "90 kg",
     "Speed" : "2.6 m/s",
     "Tilt Range" : "+52°",
     "WebsiteURL" : "https://scorpio.servicevision.es/en/product/grips-en/telescopic-cranes/scorpio-78-en/scorpio-78/",
@@ -14332,7 +16957,26 @@
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/scorpio-78-62450b46f3.jpg",
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/scorpio-78-097282b16c.jpg"
-    ]
+    ],
+    "versions" : {
+      "64 ft" : {
+        "figures" : {
+          "Fulcrum to Long End" : "64ft",
+          "Payload" : "90 kg"
+        },
+        "place" : 2
+      },
+      "78 ft" : {
+        "figures" : {
+          "Arm Travel" : "20.5 m",
+          "Fulcrum to Long End" : "23.75 m",
+          "Max. Lens Height (Overslung)" : "22.7 m",
+          "Max. Lens Height (Underslung)" : "21.5 m",
+          "Payload" : "60 kg"
+        },
+        "place" : 1
+      }
+    }
   },
   {
     "Arm Travel" : "30ft 6in",
@@ -29408,7 +32052,7 @@
       "Spec Sheet"
     ],
     "pdfURLs" : [
-      "https://www.jlfisher.com/_files/ugd/9e1783_00061f14df4a44469e86daba88f67c15.pdf"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/fisher-10-round-track-wheels-74adcedea3.pdf"
     ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/fisher-10-round-track-wheels-c9a7c2e506.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/fisher-10-round-track-wheels-325c64d662.heic"
@@ -30151,31 +32795,15 @@
       "On the Fisher 11, all three need the Centre Mount and its 12in riser",
       "Maker's codes: Model 20 JIB20, Model 21 JIB21, Model 22 JIB22"
     ],
-    "Fulcrum to Long End (Model 20)" : "51 1/2in",
-    "Fulcrum to Long End (Model 21)" : "68 1/2in",
-    "Fulcrum to Long End (Model 22)" : "99 1/2in",
-    "Last edited time" : "2026-12-14T22:01:44.499Z",
+    "Fulcrum to Long End" : "99 1/2in",
+    "Last edited time" : "2026-12-15T23:25:52.751Z",
     "Manufacturers" : "J.L. Fisher",
-    "Max. Height (Model 20, Beam)" : "8ft 6in",
-    "Max. Height (Model 20, Centre Mount)" : "8ft 3in",
-    "Max. Height (Model 21, Beam)" : "9ft 6in",
-    "Max. Height (Model 21, Centre Mount)" : "9ft 4in",
-    "Max. Height (Model 22, Centre Mount)" : "11ft 5in",
-    "Min. Height (Model 20, Beam)" : "-3in",
-    "Min. Height (Model 20, Centre Mount)" : "1ft 7in",
-    "Min. Height (Model 21, Beam)" : "-1ft",
-    "Min. Height (Model 21, Centre Mount)" : "6in",
-    "Min. Height (Model 22, Centre Mount)" : "-1ft 6in",
-    "Min. Weight (Model 20)" : "127lb",
-    "Min. Weight (Model 21)" : "134lb",
-    "Min. Weight (Model 22)" : "161lb",
+    "Max. Height (Centre Mount)" : "11ft 5in",
+    "Max. Weight" : "161lb",
+    "Min. Height (Centre Mount)" : "-1ft 6in",
     "Name" : "Fisher 20, 21 and 22 Jib Arms",
-    "Payload (Model 20, Accessory Weights)" : "184lb",
-    "Payload (Model 20, Standard Weights)" : "132lb",
-    "Payload (Model 21, Accessory Weights)" : "164lb",
-    "Payload (Model 21, Standard Weights)" : "118lb",
-    "Payload (Model 22, Accessory Weights)" : "175lb",
-    "Payload (Model 22, Standard Weights)" : "124lb",
+    "Payload (Accessory Weights)" : "175lb",
+    "Payload (Standard Weights)" : "124lb",
     "WebsiteURL" : "https://www.jlfisher.com/jibarms",
     "id" : "AA95805E-0A6F-468D-807A-95DBFBD06F38",
     "pdfTitles" : [
@@ -30195,7 +32823,46 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/fisher-20-21-and-22-jib-arms-5b210e1f2e.jpg"
-    ]
+    ],
+    "versions" : {
+      "Model 20" : {
+        "figures" : {
+          "Fulcrum to Long End" : "51 1/2in",
+          "Max. Height (Beam)" : "8ft 6in",
+          "Max. Height (Centre Mount)" : "8ft 3in",
+          "Max. Weight" : "127lb",
+          "Min. Height (Beam)" : "-3in",
+          "Min. Height (Centre Mount)" : "1ft 7in",
+          "Payload (Accessory Weights)" : "184lb",
+          "Payload (Standard Weights)" : "132lb"
+        },
+        "place" : 1
+      },
+      "Model 21" : {
+        "figures" : {
+          "Fulcrum to Long End" : "68 1/2in",
+          "Max. Height (Beam)" : "9ft 6in",
+          "Max. Height (Centre Mount)" : "9ft 4in",
+          "Max. Weight" : "134lb",
+          "Min. Height (Beam)" : "-1ft",
+          "Min. Height (Centre Mount)" : "6in",
+          "Payload (Accessory Weights)" : "164lb",
+          "Payload (Standard Weights)" : "118lb"
+        },
+        "place" : 2
+      },
+      "Model 22" : {
+        "figures" : {
+          "Fulcrum to Long End" : "99 1/2in",
+          "Max. Height (Centre Mount)" : "11ft 5in",
+          "Max. Weight" : "161lb",
+          "Min. Height (Centre Mount)" : "-1ft 6in",
+          "Payload (Accessory Weights)" : "175lb",
+          "Payload (Standard Weights)" : "124lb"
+        },
+        "place" : 3
+      }
+    }
   },
   {
     "Category" : "Camera Support",
@@ -30320,7 +32987,7 @@
       "Spec Sheet"
     ],
     "pdfURLs" : [
-      "https://www.jlfisher.com/_files/ugd/2b2c2a_eb38660364a74cbcbaafc46d9a57db53.pdf"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/fisher-bazooka-b8faf99838.pdf"
     ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/fisher-bazooka-9078c2948c.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/fisher-bazooka-d519d8217d.heic"
@@ -32345,7 +35012,7 @@
       "Manual"
     ],
     "pdfURLs" : [
-      "https://www.ljud-bildmedia.se/pdfs/QUICK_GUIDE___GF_Quad_Dolly.pdf"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/gf-quad-dolly-7af51a4b10.pdf"
     ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/gf-quad-dolly-1f12f89e51.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/gf-quad-dolly-19927679b9.heic",
@@ -37434,7 +40101,7 @@
       "Spec Sheet"
     ],
     "pdfURLs" : [
-      "https://cdn.prod.website-files.com/66c4628200b7a480134830bb/6a26d161e408b3dd9029772c_20260603_Productinfo_3Way%20Leveller%20Heavy%20Duty.pdf"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/panther-3-way-leveller-heavy-duty-c9a3ffdff8.pdf"
     ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/panther-3-way-leveller-heavy-duty-566d39a747.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/panther-3-way-leveller-heavy-duty-2c6fd72863.heic"
@@ -37585,7 +40252,7 @@
       "Spec Sheet"
     ],
     "pdfURLs" : [
-      "https://cdn.prod.website-files.com/66c4628200b7a480134830bb/685d17ee83e353e4f0d25433_20240226_Productinfo_25mm%20Pin%20Adapter.pdf"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/panther-25mm-pin-adapter-d5cf8f8447.pdf"
     ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/panther-25mm-pin-adapter-bfda42dd72.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/panther-25mm-pin-adapter-4caf3698fd.heic"
@@ -37643,7 +40310,7 @@
       "Spec Sheet"
     ],
     "pdfURLs" : [
-      "https://cdn.prod.website-files.com/66c4628200b7a480134830bb/685d1855144a4fa67e86d6de_20240318_Productinfo_Adapter%20Disc.pdf"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/panther-adapter-disc-for-high-low-turnst-a1c2d71413.pdf"
     ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/panther-adapter-disc-for-high-low-turnst-62c6e860ae.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/panther-adapter-disc-for-high-low-turnst-3884f89f59.heic"
@@ -37958,7 +40625,7 @@
       "Spec Sheet"
     ],
     "pdfURLs" : [
-      "https://cdn.prod.website-files.com/66c4628200b7a480134830bb/6a997d18da4b1f9c603a142f_20260903_Productinfo_carrying%20grips%20V3.pdf"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/panther-carrying-grip-e9fc149f87.pdf"
     ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/panther-carrying-grip-029785815f.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/panther-carrying-grip-86c8b066bf.heic",
@@ -38192,7 +40859,7 @@
       "Spec Sheet"
     ],
     "pdfURLs" : [
-      "https://cdn.prod.website-files.com/66c4628200b7a480134830bb/685d1bf347c12bad279ce47b_20250512_Productinfo_Charging%20Station%20Compact.pdf"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/panther-charging-station-82b7d79a0c.pdf"
     ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/panther-charging-station-749ef25b1e.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/panther-charging-station-9b9eeb04c4.heic",
@@ -38317,7 +40984,7 @@
       "Spec Sheet"
     ],
     "pdfURLs" : [
-      "https://cdn.prod.website-files.com/66c4628200b7a480134830bb/69395918d4ea504d3673b155_20251210_Productinfo_Counterweight%20Cart.pdf"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/panther-counterweight-cart-e034439c01.pdf"
     ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/panther-counterweight-cart-4f9883d205.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/panther-counterweight-cart-795d61f457.heic"
@@ -38405,7 +41072,7 @@
       "Spec Sheet"
     ],
     "pdfURLs" : [
-      "https://cdn.prod.website-files.com/66c4628200b7a480134830bb/685d18106378d530ab35dfe1_20240315_Productinfo_Dolly%20Jack.pdf"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/panther-dolly-jack-2a2c497557.pdf"
     ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/panther-dolly-jack-bb49614d01.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/panther-dolly-jack-95e042c85d.heic"
@@ -38522,7 +41189,7 @@
       "Spec Sheet"
     ],
     "pdfURLs" : [
-      "https://cdn.prod.website-files.com/66c4628200b7a480134830bb/685d1ab03913d8927357b4fa_20250205_Productinfo_Euro%20Offset%20Brackets.pdf"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/panther-euro-offset-bracket-6032cd1e4f.pdf"
     ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/panther-euro-offset-bracket-68146350fc.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/panther-euro-offset-bracket-dc7b1065b1.heic",
@@ -38808,7 +41475,7 @@
       "Spec Sheet"
     ],
     "pdfURLs" : [
-      "https://cdn.prod.website-files.com/66c4628200b7a480134830bb/6a27fac62d08e9e81ac523a4_20260609_Productinfo_Mitchell%20Matrix%20Adapter.pdf"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/panther-mitchell-matrix-adapter-ea2237b90f.pdf"
     ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/panther-mitchell-matrix-adapter-2fbe940f56.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/panther-mitchell-matrix-adapter-c205ce5900.heic"
@@ -39125,8 +41792,8 @@
       "Manual"
     ],
     "pdfURLs" : [
-      "https://cdn.prod.website-files.com/66c4628200b7a480134830bb/685d1c66d62c16c75838bc8f_20240208_Productinfo_Range%20Extender%203.pdf",
-      "https://cdn.prod.website-files.com/66c4628200b7a480134830bb/685d1fcb12b7688923ed821a_range_extender_manual.pdf"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/panther-range-extender-2e84d66d20.pdf",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/panther-range-extender-9b93007007.pdf"
     ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/panther-range-extender-8820e754f3.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/panther-range-extender-edb02bc372.heic"
@@ -40708,7 +43375,7 @@
       "Spec Sheet"
     ],
     "pdfURLs" : [
-      "https://cdn.prod.website-files.com/66c4628200b7a480134830bb/68f1e24cff5af87cf1477cb9_20251017_Productinfo_S-Type%20Nosemount%20Extension.pdf"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/s-type-and-evo-nose-mount-extension-f8173950d3.pdf"
     ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/s-type-and-evo-nose-mount-extension-db7f57c88d.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/s-type-and-evo-nose-mount-extension-7681df8687.heic"
@@ -40804,8 +43471,8 @@
       "Manual"
     ],
     "pdfURLs" : [
-      "https://cdn.prod.website-files.com/66c4628200b7a480134830bb/6afeba1fa62d1a6e06d3ec97_stype_evo_flyer_2026_compressed.pdf",
-      "https://cdn.prod.website-files.com/66c4628200b7a480134830bb/69145e6784505ea317b8ade3_stype_evo_instruction_manual_compressed.pdf"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/s-type-evo-8713a8b9da.pdf",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/s-type-evo-f3c40b09f4.pdf"
     ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/s-type-evo-5eb6c76ae7.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/s-type-evo-33cbdeec73.heic",
@@ -41098,11 +43765,11 @@
       "Panther: \"compatible with the X-Type Dolly\"",
       "Maker's code: 109796"
     ],
-    "Last edited time" : "2026-12-14T22:01:44.499Z",
+    "Last edited time" : "2026-12-15T23:25:52.751Z",
     "Manufacturers" : "Panther Europe",
     "Min. Weight" : "79.75kg",
     "Name" : "Super Jib II",
-    "Payload" : "200kg",
+    "Payload" : "55 kg",
     "WebsiteURL" : "https://www.panther.tv/product/109796",
     "id" : "FF10B3BF-CC48-4E5B-B207-303F96BFDE2F",
     "pdfTitles" : [
@@ -41112,7 +43779,7 @@
       "Manual"
     ],
     "pdfURLs" : [
-      "https://cdn.prod.website-files.com/66c4628200b7a480134830bb/685d259f6378d530ab3dc133_Instruction%20Manual%20SJ%20II%20E.pdf"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/super-jib-ii-49518f0e08.pdf"
     ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/super-jib-ii-921c3cc72f.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/super-jib-ii-2d7adcbfea.heic"
@@ -41122,7 +43789,33 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/super-jib-ii-921c3cc72f.png"
-    ]
+    ],
+    "versions" : {
+      "Long" : {
+        "figures" : {
+          "Payload" : "110 kg"
+        },
+        "place" : 3
+      },
+      "Remote" : {
+        "figures" : {
+          "Payload" : "55 kg"
+        },
+        "place" : 4
+      },
+      "Short" : {
+        "figures" : {
+          "Payload" : "100 kg"
+        },
+        "place" : 1
+      },
+      "Standard" : {
+        "figures" : {
+          "Payload" : "200 kg"
+        },
+        "place" : 2
+      }
+    }
   },
   {
     "Category" : "Dolly Accessories",
@@ -41741,19 +44434,19 @@
     "Created Date" : "2026-12-14T22:01:44.499Z",
     "DescriptionText" : "The S size of Panther's Vario Jib PRO, a jib arm whose length can be set between 0.59m and 0.75m. Panther pair it with the X-Type.",
     "Features" : [
-      "Payload up to 80kg, less at longer lengths (Product Info 10/2025, page 4)",
+      "Carries 50 kg at every length Panther chart for it: 58.6 cm, 74.6 cm, and 124.6 cm with the 0.5 m extension",
       "Up to 12 counterweights (104378)",
       "Extensions with quick lock: 0.5m (314728, 3.7kg), 1m (314729, 6.5kg), 1.5m (314580, 8.6kg)",
       "Jib Around Kit (310147) turns it electrically on the dolly's ring; Transport Cart (314732)",
       "Panther: \"the perfect partner for our X-Type Dolly\"",
       "Maker's code: 314725"
     ],
-    "Last edited time" : "2026-12-14T22:01:44.499Z",
+    "Last edited time" : "2026-12-15T23:25:52.751Z",
+    "Length" : "124.6cm",
     "Manufacturers" : "Panther Europe",
-    "Max. Length" : "0.75m",
-    "Min. Length" : "0.59m",
     "Min. Weight" : "19.5kg",
     "Name" : "Vario Jib PRO S",
+    "Payload" : "50kg",
     "WebsiteURL" : "https://www.panther.tv/product/314725",
     "id" : "F7892E2F-2A9D-4DD1-B7E9-D15C68B3DF10",
     "pdfTitles" : [
@@ -41763,7 +44456,7 @@
       "Spec Sheet"
     ],
     "pdfURLs" : [
-      "https://cdn.prod.website-files.com/66c4628200b7a480134830bb/68fb3692ad609cd2a5cc1c19_20251024_Productinfo_Vario%20Jib%20Pro.pdf"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/vario-jib-pro-s-b50e1ede43.pdf"
     ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/vario-jib-pro-s-1372ee6eaa.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/vario-jib-pro-s-203c1b2b13.heic"
@@ -41773,7 +44466,27 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/vario-jib-pro-s-1372ee6eaa.png"
-    ]
+    ],
+    "versions" : {
+      "Extended" : {
+        "figures" : {
+          "Length" : "74.6cm"
+        },
+        "place" : 2
+      },
+      "Extended + 0.5 m Extension" : {
+        "figures" : {
+          "Length" : "124.6cm"
+        },
+        "place" : 3
+      },
+      "Retracted" : {
+        "figures" : {
+          "Length" : "58.6cm"
+        },
+        "place" : 1
+      }
+    }
   },
   {
     "Category" : "Dolly Accessories",
@@ -41871,7 +44584,7 @@
       "Spec Sheet"
     ],
     "pdfURLs" : [
-      "https://cdn.prod.website-files.com/66c4628200b7a480134830bb/685d19cc362cfd836e2282d6_20240426_Productinfo_X-Type%20Platforms.pdf"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/x-type-and-classic-plus-foldable-column-2bae901057.pdf"
     ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/x-type-and-classic-plus-foldable-column-3644838322.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/x-type-and-classic-plus-foldable-column-8f2c65f044.heic"
@@ -41921,7 +44634,7 @@
       "Spec Sheet"
     ],
     "pdfURLs" : [
-      "https://cdn.prod.website-files.com/66c4628200b7a480134830bb/685d19cc362cfd836e2282d6_20240426_Productinfo_X-Type%20Platforms.pdf"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/x-type-and-classic-plus-foldable-column-2bae901057.pdf"
     ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/x-type-and-classic-plus-ring-platform-d3a3158c78.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/x-type-and-classic-plus-ring-platform-a9ed07b3d6.heic"
@@ -42033,7 +44746,7 @@
       "Spec Sheet"
     ],
     "pdfURLs" : [
-      "https://cdn.prod.website-files.com/66c4628200b7a480134830bb/685d1974857bf968453a9757_20240423_Productinfo_X-Type%20SJ%20Ring%20Adapter.pdf"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/x-type-sj-ring-adapter-0ffe889cd3.pdf"
     ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/x-type-sj-ring-adapter-584d2ba7a1.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/x-type-sj-ring-adapter-8a5c10e10c.heic"
@@ -42109,7 +44822,7 @@
       "Spec Sheet"
     ],
     "pdfURLs" : [
-      "https://cdn.prod.website-files.com/66c4628200b7a480134830bb/685d1a0e4c7a915a86a0d3ce_20240527_Productinfo_Steering%20Extension.pdf"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/x-type-steering-extension-b98e144dcd.pdf"
     ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/x-type-steering-extension-9365ccda2e.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/x-type-steering-extension-c7ca80e036.heic"
