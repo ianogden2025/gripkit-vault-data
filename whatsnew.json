@@ -5,28 +5,18 @@
   "counts" : {
     "added" : 0,
     "removed" : 0,
-    "updated" : 327
+    "updated" : 0
   },
-  "date" : "2026-12-14",
+  "date" : "2026-12-15",
   "notes" : [
 
   ],
   "removed" : [
 
   ],
-  "summary" : "Updated Fisher 10 Ice Skates; Updated Custom Dolly Jib Marks; Updated Standard Dolly Jib Marks; Updated 24in CL Slider; Updated 36in CL Slider; Updated 48in CL Slider; Updated 72in CL Slider; Updated Albatross and Super Falcon II Central Board; and 326 more",
+  "summary" : "Added 18 Makers’ Names and Codes; Updated 314728; Updated 314729; Updated 314580; Updated 310147; Updated Jib Around Kit; Updated 314732",
   "updated" : [
-    "Fisher 10 Ice Skates",
-    "Custom Dolly Jib Marks",
-    "Standard Dolly Jib Marks",
-    "24in CL Slider",
-    "36in CL Slider",
-    "48in CL Slider",
-    "72in CL Slider",
-    "Albatross and Super Falcon II Central Board",
-    "Albatross and Super Falcon II Universal Wheels, Mixed Hardness",
-    "Albatross Front Board",
-    "… +317 more"
+
   ],
-  "version" : "v2.0.16"
+  "version" : "v2.0.17"
 }
