@@ -235,6 +235,11 @@
           "symbol" : "kit.gearedhead"
         },
         {
+          "name" : "Handheld",
+          "pro" : false,
+          "symbol" : "hand.palm.facing.fill"
+        },
+        {
           "name" : "Tools",
           "pro" : false,
           "symbol" : "kit.toolkit"
