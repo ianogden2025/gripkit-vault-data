@@ -44,7 +44,7 @@
     }
   },
   {
-    "Category" : "Camera Support",
+    "Category" : "Handheld",
     "Created Date" : "April 6, 2025 11:16 AM",
     "DescriptionText" : "The Alana monopod is a carbon fiber camera support designed for stability and portability in the TV and film industry. It allows operators to capture smooth, dynamic shots while reducing camera shake, making it ideal for handheld shooting, tracking shots, and low-angle perspectives.",
     "Features" : [
@@ -54,7 +54,7 @@
       "Can be used as a lighting or boom arm",
       "Carbon fibre, in five sections"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T19:36:52.665Z",
     "Manufacturers" : "3 Legged Thing",
     "Max. Height" : "1.58 m",
     "Min. Height" : "17.7in",
@@ -398,7 +398,7 @@
       "Needs no oil or grease"
     ],
     "Height" : "13in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "22in",
     "Manufacturers" : "Arri",
     "Max. Weight" : "17.5kg",
@@ -438,7 +438,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -552,7 +552,7 @@
       "Dolly Grip (lvl 2)"
     ],
     "DescriptionText" : "The Super Falcon II is a professional camera dolly used in the TV and film industry for smooth and stable movement during shooting. It requires a dolly grip for operation and is typically transported in a van. It is essential for capturing dynamic shots and enhancing production quality.",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Cinetech Italiana SRL",
     "Max. Column/Jib Height" : "44.4in",
     "Max. Length" : "45.6in",
@@ -580,7 +580,8 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Europe" : "Hire or Buy"
+        "Europe" : "Hire or Buy",
+        "UK" : "Buy"
       }
     }
   },
@@ -796,7 +797,7 @@
       "DJI give a load of 2000 g on the up-and-down (Z) axis, which includes the 1040 g gimbal; the camera is built in"
     ],
     "Height" : "277mm",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "309mm",
     "Manufacturers" : "DJI",
     "Max. Weight" : "4.67kg",
@@ -836,7 +837,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -856,7 +857,7 @@
     ],
     "Height" : "170 mm",
     "Height (Folded)" : "68 mm",
-    "Last edited time" : "2026-12-16T09:55:54.131Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "364 mm",
     "Length (Folded)" : "254 mm",
     "Manufacturers" : "DJI",
@@ -889,7 +890,13 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/rs-3-f55366a36d.jpg"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "North America" : "Hire"
+      }
+    }
   },
   {
     "Category" : "Remote Systems",
@@ -2980,7 +2987,7 @@
     }
   },
   {
-    "Category" : "Camera Support",
+    "Category" : "Handheld",
     "Created Date" : "January 1, 2025 9:22 PM",
     "DescriptionText" : "Movie Camera Support's moose bars for 15mm rods: a bridge that clamps to the rods, two 90mm angled offset arms and two handles, joined by rosettes, for carrying and operating the camera by hand.",
     "Features" : [
@@ -2990,7 +2997,7 @@
       "Also sold in a case for 15mm and 19mm bars: Universal Handle Kit for 15mm & 19mm Bars (in Case), MCS-B101",
       "Maker's code: MCS-B002"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T19:36:52.665Z",
     "Manufacturers" : "Movie Camera Support",
     "Min. Transport Required" : [
       "Car"
@@ -3207,7 +3214,7 @@
     ],
     "Fluid Drag" : "Continuous",
     "Height" : "7.6in",
-    "Last edited time" : "2026-12-14T19:45:16.401Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "7.5in",
     "Manufacturers" : "OConnor",
     "Max. Weight" : "7.3kg",
@@ -3223,7 +3230,14 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/o-connor-2060-3876206e75.jpg"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "Europe" : "Hire",
+        "North America" : "Hire"
+      }
+    }
   },
   {
     "Category" : "Rickshaw",
@@ -7297,7 +7311,7 @@
       "Grip"
     ],
     "DescriptionText" : "The Adjustable Wedge Plate is a camera support accessory used in the TV and film industry to achieve precise tilting angles from 0 to 60°. It allows for stable camera positioning and adjustments, facilitating dynamic shots and enhancing overall production quality.",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Transport Required" : [
       "Car"
@@ -7315,6 +7329,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -7329,7 +7344,7 @@
       "Ronford Baker also makes an adapter for it to scaffold tube",
       "Maker’s code: RF80003"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Transport Required" : [
       "Car"
@@ -7346,6 +7361,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -7368,7 +7384,7 @@
       "Folds flat, into a Peli 1600 with all its wheels",
       "In its case: 16 kg; case 21 x 50 x 61 cm"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Max. Weight" : "10kg",
     "Min. Transport Required" : [
@@ -7384,6 +7400,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -7403,7 +7420,7 @@
       "Stainless steel spikes with rubber covers",
       "Transit case is 65 x 30 x 27.5 cm and 3.5 kg"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Max. Height (Legs Spread 1ft 6in)" : "3ft",
     "Max. Height (On Spreader)" : "33.5in",
@@ -7428,6 +7445,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Hire or Buy",
         "North America" : "Hire or Buy",
         "UK" : "Buy"
@@ -7446,7 +7464,7 @@
       "On an alloy plate; the 150 mm bowl also comes with six legs",
       "Maker’s codes: Mitchell on alloy plate RF80053, 150 mm bowl with six legs RF80054, 150 mm on alloy plate RF80055"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Transport Required" : [
       "Car"
@@ -7463,7 +7481,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Hire",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Hire or Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -7481,7 +7499,7 @@
       "Adapts between Mitchell (Moy) and Euro (boss) fittings",
       "Maker’s code: RF80044"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Transport Required" : [
       "Car"
@@ -7498,6 +7516,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -7541,7 +7560,7 @@
       "Stainless steel spikes with rubber covers",
       "Transit case is 105 x 30 x 27.5 cm and 5 kg"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Max. Height (Legs Spread 1ft 6in)" : "5ft 6in",
     "Max. Height (On Spreader)" : "68in",
@@ -7566,6 +7585,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Hire or Buy",
         "North America" : "Hire or Buy",
         "UK" : "Buy"
@@ -7583,7 +7603,7 @@
       "Mitchell fitting",
       "Maker’s code: RF80065"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Transport Required" : [
       "Car"
@@ -7603,6 +7623,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -7624,7 +7645,7 @@
       "Scaffold tube can stand in for any levelling jack",
       "Sets up without tools; castors and skate wheels are extras"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Transport Required" : [
       "Car"
@@ -7641,6 +7662,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -7657,7 +7679,7 @@
     "Features" : [
       "Maker’s code: RF80041"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Transport Required" : [
       "Car"
@@ -7674,6 +7696,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -7690,7 +7713,7 @@
     "Features" : [
       "A T section turns the Billet Bazooka base into a dolly"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Transport Required" : [
       "Car"
@@ -7707,6 +7730,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -7727,7 +7751,7 @@
       "Fits a Peli 1610 case",
       "Levels up to 15° every way"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Transport Required" : [
       "Car"
@@ -7744,6 +7768,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -7760,7 +7785,7 @@
     "Features" : [
       "Maker’s code: RF80030"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Transport Required" : [
       "Car"
@@ -7781,6 +7806,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -7799,7 +7825,7 @@
       "Castors, for level floors",
       "Folds flat and locks for carrying"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Transport Required" : [
       "Car"
@@ -7820,6 +7846,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Hire or Buy",
         "UK" : "Buy"
@@ -7843,7 +7870,7 @@
       "Takes ARRI or Panavision dovetail or quick release plates"
     ],
     "Fluid Drag" : "15 variations, plus zero at both ends",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Name" : "Atlas 7 3rd Axis Mode",
     "Operating Temperature" : "-40 to 66 °C",
@@ -7862,6 +7889,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -7884,7 +7912,7 @@
       "Pan scale marked to 360°"
     ],
     "Fluid Drag" : "3  on/off levers on each axis",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Transport Required" : [
       "Car"
@@ -7905,7 +7933,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Hire",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -7926,7 +7954,7 @@
     ],
     "Fluid Drag" : "7 steps with 0 positions at both ends",
     "Height" : "10 1/2in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "7in",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Transport Required" : [
@@ -7949,6 +7977,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -7973,7 +8002,7 @@
     ],
     "Fluid Drag" : "15 variations with 0 at both ends",
     "Height" : "15 3/4in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "7in",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Transport Required" : [
@@ -7997,6 +8026,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -8019,7 +8049,7 @@
       "Linear damper available",
       "In its case: 62 lbs; case 53 x 10 x 12.5 in"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "4ft",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Height" : "4 3/4in",
@@ -8038,6 +8068,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Hire or Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -8180,7 +8211,7 @@
       "Maker’s code: RF.24CUR"
     ],
     "Inside Diameter" : "21ft 6in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Transport Required" : [
       "Van"
@@ -8198,6 +8229,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -8220,7 +8252,7 @@
       "Maker’s codes: RF.18CUR (45°), RF.18CUR-16 (22.5°), RF.18CUR-32 (11.25°)"
     ],
     "Inside Diameter" : "15ft 6in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Transport Required" : [
       "Van"
@@ -8238,6 +8270,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -8337,7 +8370,7 @@
       "Stainless steel",
       "Maker’s codes: 8ft RF.8CR-ST50, 6ft RF.6CR-ST50, 4ft RF.4CR-ST50, 2ft RF.2CR-ST50, run-up RF.R-U-ST50"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Max. Length" : "8ft",
     "Min. Length" : "2ft",
@@ -8359,6 +8392,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -8400,7 +8434,7 @@
       "Stainless steel",
       "Maker’s codes: 8ft RF.8CR-S, 6ft RF.6CR-S, 4ft RF.4CR-S, run-up RF.R-UC"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Max. Length" : "8ft",
     "Min. Length" : "4ft",
@@ -8422,6 +8456,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -8439,7 +8474,7 @@
       "Stainless steel",
       "Maker’s codes: 8ft RF.8CR-ST30, 6ft RF.6CR-ST30, 4ft RF.4CR-ST30, run-up RF.R-U-ST30"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Max. Length" : "8ft",
     "Min. Length" : "4ft",
@@ -8461,6 +8496,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -9634,7 +9670,7 @@
     }
   },
   {
-    "Category" : "Camera Support",
+    "Category" : "Handheld",
     "Column/Jib Travel" : "35in",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "The Easyrig Cinema 3 is a camera support system designed for the TV and film industry, allowing operators to stabilize and carry heavy camera setups comfortably. It enables smooth movement while reducing strain on the user, making it ideal for handheld shooting and extended filming sessions.",
@@ -9646,7 +9682,7 @@
       "Comes with vest, camera hook and transport bag"
     ],
     "Height (Folded)" : "62 cm",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T19:39:25.837Z",
     "Length (Folded)" : "22 cm",
     "Length (Mounted)" : "31cm",
     "Manufacturers" : "EasyRig",
@@ -9704,7 +9740,7 @@
       "Vests: Cinema, Cinema Flex, Gimbal Rig or Gimbal Flex"
     ],
     "Height (Folded)" : "62 cm",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length (Folded)" : "22 cm",
     "Length (Mounted)" : "31cm",
     "Manufacturers" : "EasyRig",
@@ -9743,7 +9779,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Hire or Buy",
         "UK" : "Buy"
@@ -9760,7 +9796,7 @@
       "Peak Power Output: 18kW (80 A)"
     ],
     "Height" : "420 mm",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "420 mm",
     "Manufacturers" : "Instagrid",
     "Min. Weight" : "20kg",
@@ -9789,6 +9825,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Hire or Buy",
         "UK" : "Buy"
       }
@@ -9854,7 +9891,7 @@
       "Third axis unit (HL5000/TA) weighs 15.5 kg and has its own 7-step drag"
     ],
     "Fluid Drag" : "7 steps + 0",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Cartoni",
     "Min. Weight" : "21kg",
     "Name" : "Lambda 50",
@@ -9884,7 +9921,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -10013,7 +10050,7 @@
     ],
     "Fluid Drag" : "Continuous, 0 to 9",
     "Height" : "8.4in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "8.6in",
     "Manufacturers" : "OConnor",
     "Min. Transport Required" : [
@@ -10050,7 +10087,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -10714,7 +10751,7 @@
       "Maker's codes: D200, D200B",
       "Black version: D200B"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Manfrotto/Avenger",
     "Min. Weight" : "0.55 kg",
     "Name" : "5/8in Knuckle",
@@ -10740,7 +10777,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -10800,7 +10837,7 @@
       "Mounts a light where a stand or clamp won’t go"
     ],
     "Height" : "8cm",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Manfrotto/Avenger",
     "Min. Weight" : "0.4 kg",
     "Name" : "Wall Plate, Baby w/16mm/ 5/8in Fixed Spigot 3in/8cm",
@@ -10824,7 +10861,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -11182,7 +11219,7 @@
       "Normally used in combination with D200 grip head & C-Stands",
       "Arm length is 51 cm/20''. Used with lights, scrims and flags"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Manfrotto/Avenger",
     "Min. Weight" : "2.35 kg",
     "Name" : "Jumbo Grip Head 4.5in, Silver w/Jr. Stud & Receiver",
@@ -11206,7 +11243,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -11269,7 +11306,7 @@
       "Bolts to Ronford sliders, and cheese plates with 1 in hole centres",
       "Fits Ronford Baker’s Paddle Mount and SSE-compatible kit"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Name" : "Low Levelling Head",
     "WebsiteURL" : "http://www.ronfordbaker.co.uk/products/fluid-heads/low-levelling-head/",
@@ -11280,6 +11317,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -13563,7 +13601,7 @@
     ],
     "Height" : "296 mm",
     "Height (Folded)" : "98 mm",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "180 mm",
     "Length (Folded)" : "323 mm",
     "Manufacturers" : "DJI",
@@ -13604,6 +13642,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "UK" : "Buy"
       }
@@ -13625,7 +13664,7 @@
     ],
     "Height" : "415 mm",
     "Height (Folded, Without Grip)" : "267 mm",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "267.8 mm",
     "Length (Folded, Without Grip)" : "289.5 mm",
     "Manufacturers" : "DJI",
@@ -13664,7 +13703,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -13692,7 +13731,7 @@
     ],
     "Height" : "530 mm",
     "Height (With Handle Bar)" : "720 mm",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "416 mm",
     "Manufacturers" : "DJI",
     "Max. Weight" : "14lb",
@@ -13733,7 +13772,8 @@
       "checked" : "2026-12-16",
       "regions" : {
         "Australia & New Zealand" : "Hire",
-        "North America" : "Hire or Buy"
+        "North America" : "Hire or Buy",
+        "UK" : "Buy"
       }
     }
   },
@@ -13754,7 +13794,7 @@
       "Powers the camera at 12 V, plus focus and a monitor",
       "ARRI print only its payload; its tilt and roll ranges and speeds are as a hire company lists them"
     ],
-    "Last edited time" : "2026-12-16T09:55:54.131Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Arri",
     "Min. Transport Required" : [
       "Van"
@@ -13786,7 +13826,13 @@
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/maxima-b854b0654e.jpg",
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/maxima-702aa529d3.jpg"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "Europe" : "Hire"
+      }
+    }
   },
   {
     "Category" : "Mobile Crane Bases",
@@ -13972,7 +14018,7 @@
     "Height (Boom Down)" : "2.69 m",
     "Horizontal Reach" : "12.5 m",
     "Horizontal Reach (Stabilisers In)" : "9.04 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length (Without Forks)" : "6.36 m",
     "Manufacturers" : "JCB",
     "Max. Height" : "16.7 m",
@@ -14009,6 +14055,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Hire",
         "Europe" : "Buy",
         "UK" : "Buy"
       }
@@ -14342,7 +14389,7 @@
       "Three hub systems can be linked by network cable",
       "Announce button on the hub mutes everyone else"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Hollyland",
     "Name" : "Solidcom C1 Pro Comms Kit",
     "Operating Temperature" : "0 to 45 °C",
@@ -14359,7 +14406,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Hire or Buy",
         "North America" : "Hire or Buy",
         "UK" : "Buy"
@@ -15739,7 +15786,7 @@
     ],
     "DescriptionText" : "The GF-Primo Dolly Base is a versatile filmmaking tool used to create smooth and controlled camera movements. It supports a maximum payload of 250kg and offers multiple steering modes, making it essential for dolly grips in the TV and film industry to achieve dynamic shots.",
     "Height" : "28in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "42in",
     "Manufacturers" : "Grip Factory Munich",
     "Max. Weight (With Column)" : "155kg",
@@ -15766,6 +15813,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Hire",
         "Europe" : "Hire"
       }
     }
@@ -16723,7 +16771,7 @@
     "Fulcrum to Long End" : "82cm",
     "Fulcrum to Rear (Extended)" : "100cm",
     "Fulcrum to Rear (Retracted)" : "31cm",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Grip Factory Munich",
     "Min. Transport Required" : [
       "Van"
@@ -16756,6 +16804,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Hire",
         "Europe" : "Hire or Buy",
         "North America" : "Buy"
       }
@@ -18155,7 +18204,7 @@
     "Category" : "Dollies",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "The Doorway Dolly is a specialized equipment used in the TV and film industry for smoothly transporting cameras and gear through doorways and tight spaces, enabling seamless movement during shoots.",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length (Platform)" : "51in",
     "Manufacturers" : "Matthews Studio Equipment Inc",
     "Min. Transport Required" : [
@@ -18175,7 +18224,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Hire or Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -19196,7 +19245,7 @@
       "Mounts for Mitchell, tripod, flat, 150mm bowl and Jimmy Jib",
       "Rigs overslung or underslung"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Servicevision",
     "Max. Weight" : "20kg",
     "Min. Weight" : "6kg",
@@ -19228,6 +19277,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Hire",
         "Europe" : "Hire or Buy",
         "North America" : "Hire"
       }
@@ -19249,7 +19299,7 @@
       "Two risers (10cm and 20cm) change the size of the head",
       "Rigs underslung or overslung"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Servicevision",
     "Min. Weight (2-axis)" : "24kg",
     "Min. Weight (3-axis)" : "42kg",
@@ -19275,6 +19325,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Hire",
         "North America" : "Hire"
       }
     }
@@ -20492,7 +20543,7 @@
       "Freefly stopped selling it on 12 April 2026, and will service it until April 2028"
     ],
     "Height" : "700mm",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "664mm",
     "Manufacturers" : "Freefly Systems",
     "Min. Weight" : "25lb",
@@ -20526,6 +20577,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Hire",
         "North America" : "Hire"
       }
     }
@@ -20548,7 +20600,7 @@
       "Freefly stopped selling it on 12 April 2026, and will service it until April 2028"
     ],
     "Height" : "432mm",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "345mm",
     "Manufacturers" : "Freefly Systems",
     "Min. Weight" : "2.65kg",
@@ -20583,6 +20635,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Hire",
         "North America" : "Hire"
       }
     }
@@ -20791,7 +20844,7 @@
     }
   },
   {
-    "Category" : "Camera Support",
+    "Category" : "Handheld",
     "Created Date" : "January 1, 2025 9:34 PM",
     "DescriptionText" : "Cinesaddle is a camera support device used in the TV and film industry to stabilize cameras during shooting, particularly when capturing dynamic movements or on uneven surfaces. Its compact design allows for easy transport and setup, enhancing flexibility for filmmakers.",
     "Features" : [
@@ -20800,7 +20853,7 @@
       "The kit mounts it on cars, bikes and boats"
     ],
     "Height" : "12in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T19:37:05.794Z",
     "Length" : "12in",
     "Manufacturers" : "Cinesaddle",
     "Min. Transport Required" : [
@@ -20820,7 +20873,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "North America" : "Buy",
         "UK" : "Buy"
       }
@@ -21865,7 +21918,7 @@
       "Brake lever can be reached from either side"
     ],
     "Height" : "2 1/4in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length (With Handle)" : "12 1/2in",
     "Length (Without Handle)" : "22.2 cm",
     "Manufacturers" : "Tangohead",
@@ -21892,6 +21945,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Hire",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -22074,10 +22128,10 @@
     }
   },
   {
-    "Category" : "Camera Support",
+    "Category" : "Handheld",
     "Created Date" : "January 1, 2025 9:31 PM",
     "DescriptionText" : "The Grovel Pad is a camera support device used in the TV and film industry to stabilize cameras during shoots, ensuring smooth and steady footage. It is designed for easy transport using a car, making it convenient for location shoots.",
-    "Last edited time" : "2025-09-27T15:47:43.696Z",
+    "Last edited time" : "2026-12-16T19:37:38.134Z",
     "Manufacturers" : "Various",
     "Min. Transport Required" : [
       "Car"
@@ -22089,13 +22143,20 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/grovel-pad-390b7ae0c6.jpg"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "Australia & New Zealand" : "Buy",
+        "Europe" : "Hire"
+      }
+    }
   },
   {
     "Category" : "Camera Support",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "A shot bag is a weighted bag used in the TV and film industry to stabilize equipment such as tripods and camera supports. It helps prevent tipping and ensures steady shots during filming.",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Various",
     "Max. Weight" : "7kg",
     "Min. Transport Required" : [
@@ -22113,16 +22174,18 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "North America" : "Buy",
+        "Australia & New Zealand" : "Buy",
+        "Europe" : "Hire",
+        "North America" : "Hire or Buy",
         "UK" : "Buy"
       }
     }
   },
   {
-    "Category" : "Camera Support",
+    "Category" : "Handheld",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "The Small Steadybag is a portable camera support designed for stabilizing handheld shots in the TV and film industry. It enhances shooting stability, allowing for smooth, professional-quality footage even in dynamic environments.",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T19:36:52.665Z",
     "Manufacturers" : "Visual Departures",
     "Min. Transport Required" : [
       "Car"
@@ -22148,10 +22211,10 @@
     }
   },
   {
-    "Category" : "Camera Support",
+    "Category" : "Handheld",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "The Large Steadybag is a camera support device used in the TV and film industry to stabilize cameras during shooting. It is filled with sand or water to provide weight and balance, allowing for smooth, steady shots, especially in dynamic filming environments.",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T19:37:16.486Z",
     "Manufacturers" : "Visual Departures",
     "Min. Transport Required" : [
       "Car"
@@ -22178,7 +22241,7 @@
     "Category" : "Consumables",
     "Created Date" : "January 2, 2025 7:33 AM",
     "DescriptionText" : "A sash cord drum is a spool of cord used in the TV and film industry to operate curtains, backdrops, or other movable elements on set. It allows for smooth operation and control of various drapery systems during productions.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "100m",
     "Manufacturers" : "Various",
     "Name" : "Sash Cord Drum",
@@ -22188,7 +22251,14 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/sash-cord-drum-d001569437.jpg"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "North America" : "Buy",
+        "UK" : "Buy"
+      }
+    }
   },
   {
     "Category" : "Consumables",
@@ -22229,7 +22299,7 @@
     "Category" : "Consumables",
     "Created Date" : "January 1, 2025 7:22 PM",
     "DescriptionText" : "The 2’ x 2’ polybag is a consumable item used in the TV and film industry for packaging and protecting props, equipment, or products during production and transportation.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-16T18:57:37.063Z",
     "Length" : "2ft",
     "Manufacturers" : "Various",
     "Name" : "2’ x 2’ Polybag",
@@ -22240,13 +22310,19 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/2-x-2-polybag-670188f7b4.jpg"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "UK" : "Buy"
+      }
+    }
   },
   {
     "Category" : "Consumables",
     "Created Date" : "January 1, 2025 7:21 PM",
     "DescriptionText" : "A 4' x 4' polybag is a versatile consumable used in the TV & Film industry for packaging and transporting equipment or props. Its sturdy design ensures safe handling and protects contents from dust and moisture during production.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "4ft",
     "Manufacturers" : "Various",
     "Name" : "4’ x 4’ Polybag",
@@ -22257,7 +22333,13 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/4-x-4-polybag-692ee43d01.jpg"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "UK" : "Buy"
+      }
+    }
   },
   {
     "Category" : "Dollies",
@@ -22310,7 +22392,7 @@
       "Tension springs and rubber blocks take out the shocks",
       "Works in wind, rain and snow"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Tilta",
     "Min. Transport Required" : [
       "Car"
@@ -22331,7 +22413,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -22352,7 +22434,7 @@
       "Damping can be changed on the move, by remote",
       "Two sets of shock absorbers, for light and heavy loads"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Tilta",
     "Min. Transport Required" : [
       "Car"
@@ -22370,7 +22452,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -22381,7 +22463,7 @@
     "Category" : "Other",
     "Created Date" : "December 28, 2024 7:07 PM",
     "DescriptionText" : "An HD Monitor is a high-definition display device used in the TV and film industry for accurate video editing, color grading, and monitoring during production. It provides clear and detailed visuals, essential for ensuring the quality of the final output.",
-    "Last edited time" : "2025-09-27T17:02:15.484Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Various",
     "Name" : "HD Monitor",
     "id" : "0FD7CD1F-4B41-4017-AA91-59E84961BF21",
@@ -22390,7 +22472,15 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/hd-monitor-8e2ae06dce.jpg"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "Europe" : "Hire",
+        "North America" : "Hire",
+        "UK" : "Buy"
+      }
+    }
   },
   {
     "Category" : "Remote Systems",
@@ -22539,7 +22629,7 @@
       "Pressed metal bracket",
       "Joins two tubes at a right angle"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Various",
     "Name" : "Single Coupler (STF-01)",
     "WebsiteURL" : "https://thescaffshop.com/products/scaffold-tube-fittings-single-coupler?variant=43573370945777",
@@ -22553,6 +22643,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "UK" : "Buy"
       }
     }
@@ -22564,7 +22655,7 @@
     "Features" : [
       "Joins two tubes end to end, round the outside"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Various",
     "Name" : "Sleeve Coupler (STF-04)",
     "WebsiteURL" : "https://thescaffshop.com/products/scaffold-tube-fittings-sleeve-coupler-stf04",
@@ -22578,6 +22669,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "UK" : "Buy"
       }
@@ -22649,7 +22741,7 @@
     "Category" : "Stationary",
     "Created Date" : "January 1, 2025 9:52 PM",
     "DescriptionText" : "Chalk (Colour) is a versatile stationary item used in the TV and film industry for marking scenes, creating sets, and providing visual cues for actors and crew during production. Its temporary nature allows for easy adjustments and creativity in scene planning.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Various",
     "Name" : "Chalk (Colour)",
     "id" : "503",
@@ -22658,13 +22750,19 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/chalk-colour-9eaa8a3fbe.jpg"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "UK" : "Buy"
+      }
+    }
   },
   {
     "Category" : "Stationary",
     "Created Date" : "January 1, 2025 9:49 PM",
     "DescriptionText" : "Chalk (White) is a versatile stationary item used in the TV & Film industry for marking scenes, writing notes on set, and creating temporary lines or indications on various surfaces during production.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Various",
     "Name" : "Chalk (White)",
     "id" : "504",
@@ -22673,7 +22771,13 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/chalk-white-203ba2c2b9.jpg"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "UK" : "Buy"
+      }
+    }
   },
   {
     "Arm Travel" : "6.87 m",
@@ -22924,7 +23028,7 @@
     ]
   },
   {
-    "Category" : "Camera Support",
+    "Category" : "Handheld",
     "Created Date" : "2025-09-22T17:21:45.082Z",
     "DescriptionText" : "Movie Camera Support's moose bars for 19mm studio rods: a bridge that clamps to the rods with two arms and two handles on rosettes, for carrying and operating the camera by hand.",
     "Features" : [
@@ -22933,7 +23037,7 @@
       "Also sold in a case for 15mm and 19mm bars: Universal Handle Kit for 15mm & 19mm Bars (in Case), MCS-B101",
       "Maker's code: MCS-B019"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T19:36:52.665Z",
     "Manufacturers" : "Movie Camera Support",
     "Min. Transport Required" : [
       "Car"
@@ -23116,7 +23220,7 @@
       "Maker’s codes: 8ft RF.8DS, 6ft RF.6DS, 4ft RF.4DS, 3ft RF.3DS, 2ft RF.2DS, 1ft RF.1DS"
     ],
     "Height" : "4in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Max. Length" : "8ft",
     "Min. Length" : "1ft",
@@ -23138,6 +23242,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -23155,7 +23260,7 @@
       "Crane track has its own run-ups, one for each rail spacing",
       "Maker’s code: RF.R-UP (dolly track); crane track run-ups RF.R-UC, RF.R-U-ST30, RF.R-U-ST50"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Name" : "Dolly Track Run Up",
     "WebsiteURL" : "http://www.ronfordbaker.co.uk/products/track/",
@@ -23169,6 +23274,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -23339,23 +23445,52 @@
     "Crew Required" : [
       "Grip"
     ],
-    "DescriptionText" : "Atlas 7 Mini is a fluid head from Ronford Baker Engineering, positioned amongst their Atlas and Fluid ranges. It mounts a camera and facilitates panning and tilting movements, as shown by the base, tilting arm, and mounting plate in the photos.",
+    "DescriptionText" : "Atlas 7 Mini is a modular fluid head for film and broadcast camera systems, offering 2- or 3-axis operation and smooth pan and tilt movement. The kit comprises two fluid units, a standard platform, a panbar, and a base choice, assembled tool-free with spacing blocks and riser plates. It provides precise control via a sliding plate, fine balance, dual spirit levels, and sealed construction.",
+    "Features" : [
+      "Dual spirit levels",
+      "Tool-free assembly with twin tapered dovetails",
+      "Environmentally sealed construction",
+      "Quick-change spacing blocks and riser plates",
+      "Sliding camera plate with fine balance adjustment",
+      "Modular 2- or 3-axis fluid head design",
+      "Optional third-axis nodal mode"
+    ],
     "Fluid Drag" : "15 variations with 0 at both ends",
-    "Last edited time" : "2026-12-16T11:07:51.811Z",
+    "Last edited time" : "2026-12-16T19:32:20.245Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Transport Required" : [
       "Car"
     ],
     "Name" : "Atlas 7 Mini",
     "Pan Range" : "360°",
+    "Payload" : "55kg",
     "Tilt Range" : "360°",
+    "WebsiteURL" : "https://www.topteks.com/ronford-baker-atlas-7-mini-fluid-head/",
+    "buyLinks" : {
+      "https://www.topteks.com/ronford-baker-atlas-7-mini-fluid-head/" : "Link"
+    },
     "id" : "56692E03-E70A-42BF-A089-56B069D5032E",
     "photoCutouts" : {
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/atlas-7-mini-979f438578.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/atlas-7-mini-5193d23214.heic"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/atlas-7-mini-6d23a05ba6.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/atlas-7-mini-574461ffef.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/atlas-7-mini-979f438578.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/atlas-7-mini-5193d23214.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/atlas-7-mini-a3eab110cd.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/atlas-7-mini-3aa929dd91.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/atlas-7-mini-ebc79ee65a.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/atlas-7-mini-7be2d631b5.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/atlas-7-mini-f46dafeb0d.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/atlas-7-mini-08912e4f1b.heic"
     },
     "photoURLs" : [
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/atlas-7-mini-979f438578.jpg"
-    ]
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/atlas-7-mini-979f438578.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/atlas-7-mini-ebc79ee65a.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/atlas-7-mini-f46dafeb0d.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/atlas-7-mini-6d23a05ba6.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/atlas-7-mini-a3eab110cd.jpg"
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "North America" : "Buy",
+        "UK" : "Buy"
+      }
+    }
   },
   {
     "Capacity" : "1056 Wh",
@@ -23448,7 +23583,7 @@
       "Carriage has built-in friction, a lock and magnetic stops",
       "Comes with one bowl plate, its legs and a centre support"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "2ft",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Weight" : "4.3kg",
@@ -23465,6 +23600,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -23483,7 +23619,7 @@
       "‘ARRI’ standard rosette mounting legs, compatible with our ‘Moose’ Bar Hand Extensions",
       "Spirit Levels installed at both ends of the slider"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "3ft",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Weight" : "5.4kg",
@@ -23501,6 +23637,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -23523,7 +23660,7 @@
       "Linear damper available",
       "In its case: 44 lbs; case 30 x 10 x 12.5 in"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "2ft",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Height" : "4 3/4in",
@@ -23542,6 +23679,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Hire or Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -23564,7 +23702,7 @@
       "Linear damper available",
       "In its case: 53 lbs; case 40 x 10 x 12.5 in"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "3ft",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Height" : "4 3/4in",
@@ -23583,6 +23721,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Hire or Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -23604,7 +23743,7 @@
       "Mitchell to Mitchell fitting & 150m/m Bowl available for top",
       "Linear damper available"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "5ft",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Height" : "4 3/4in",
@@ -23621,6 +23760,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -23643,7 +23783,7 @@
       "Linear damper available",
       "In its case: 70 lbs; case 77 x 10 x 12.5 in"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "6ft",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Height" : "4 3/4in",
@@ -23662,6 +23802,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Hire or Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -23683,7 +23824,7 @@
       "Mitchell to Mitchell fitting & 150m/m Bowl available for top",
       "Linear damper available"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "8ft",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Height" : "4 3/4in",
@@ -23700,6 +23841,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -24042,7 +24184,7 @@
       "Also works as a simple rostrum",
       "Built from alloy extrusions and scaffold tube"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Transport Required" : [
       "Truck"
@@ -24063,6 +24205,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -24716,7 +24859,7 @@
       "Maker's code: AL-2190 (set)"
     ],
     "Height" : "5in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Grip Factory Munich",
     "Min. Weight" : "6.3kg",
     "Name" : "GF-Low Rocker",
@@ -24735,6 +24878,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Hire",
         "Europe" : "Buy",
         "North America" : "Buy"
       }
@@ -24888,13 +25032,19 @@
     "Category" : "Cleaning",
     "Created Date" : "2025-09-28T07:40:43.439Z",
     "DescriptionText" : "Mini Wire Brush is a small cleaning tool with a black handle and brass-coloured bristles. It is held in the hand to scrub surfaces, sitting alongside the All Purpose Scrubbing Brush and other kit cleaners.",
-    "Last edited time" : "2026-12-16T11:08:18.106Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Various",
     "Name" : "Mini Wire Brush",
     "id" : "7ADB0028-4419-494A-8903-4CD21F22122A",
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mini-wire-brush-5bad26501d.jpg"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "UK" : "Buy"
+      }
+    }
   },
   {
     "Category" : "Cleaning",
@@ -25249,7 +25399,7 @@
       "Linear damper available",
       "In its case: 57 lbs; case 47 x 10 x 12.5 in"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "3ft 6in",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Height" : "4 3/4in",
@@ -25268,6 +25418,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Hire or Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -25288,7 +25439,7 @@
       "Upper arm has to be drilled to take it; template supplied"
     ],
     "Height (Folded)" : "62 cm",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length (Folded)" : "22 cm",
     "Length (Mounted)" : "31cm",
     "Manufacturers" : "EasyRig",
@@ -25327,6 +25478,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Hire",
         "North America" : "Hire"
       }
     }
@@ -25441,13 +25593,13 @@
     }
   },
   {
-    "Category" : "Dollies",
+    "Category" : "Handheld",
     "Created Date" : "2025-09-30T19:38:18.629Z",
     "DescriptionText" : "The Creeper Butt-Dolly was invented by I.A.T.S.E local 80 key grip, Carlos Boiles for low-angle handheld camera work.\nIt is height adjustable, using a simple system of various length riser rods which are variably adjustable in seconds.\nIt's effortless, ultra-smooth,\nsilent operation is the result of years of research and development during his time spent as a dolly grip on major television shows.\n​\nEach Creeper is built by hand in Los Angeles, California. There are currently hundreds of units in use around the globe.",
     "Features" : [
       "Height adjustable"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T19:36:52.665Z",
     "Manufacturers" : "Carlos Boiles",
     "Name" : "Creeper Butt Dolly",
     "WebsiteURL" : "https://web.archive.org/web/20140808234220/http://www.creeperbuttdolly.com/about-creeper-butt-dolly.html",
@@ -25477,7 +25629,7 @@
       "Maker’s code: RF80051"
     ],
     "Height" : "2in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Transport Required" : [
       "Car"
@@ -25494,6 +25646,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -25530,7 +25683,7 @@
     "Category" : "Woodwork",
     "Created Date" : "2025-09-30T19:49:44.057Z",
     "DescriptionText" : "Used for packing up track, furniture and anything else on set. Available in 1, 2, 3 and 4in heights.",
-    "Last edited time" : "2026-11-24T17:32:24.445Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "12in",
     "Manufacturers" : "Various",
     "Max. Height" : "4in",
@@ -25544,7 +25697,13 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/paganini-stack-8402403c46.jpg"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "Europe" : "Hire"
+      }
+    }
   },
   {
     "Category" : "Camera Support",
@@ -25702,7 +25861,7 @@
       "For flat, non-porous surfaces such as glass and metal"
     ],
     "Height" : "18.5 cm",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "15 cm",
     "Manufacturers" : "Manfrotto/Avenger",
     "Min. Weight" : "1.1 kg",
@@ -25729,7 +25888,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -25790,7 +25949,7 @@
     ],
     "Height (Rails Down)" : "1.64m",
     "Height (Rails Up)" : "2m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "1.44m",
     "Length (Platform)" : "1.29m",
     "Manufacturers" : "Dingli",
@@ -25828,6 +25987,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "UK" : "Buy"
       }
@@ -25949,7 +26109,7 @@
     ],
     "Height (Rails Down)" : "2.03 m",
     "Height (Rails Up)" : "2.39 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "2.44 m",
     "Length (Platform)" : "2.26 m",
     "Manufacturers" : "Genie",
@@ -25983,7 +26143,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -26065,7 +26225,7 @@
     ],
     "Height (Rails Down)" : "1.8 m",
     "Height (Rails Up)" : "2.39 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "2.41 m",
     "Length (Platform)" : "2.26 m",
     "Manufacturers" : "Genie",
@@ -26103,7 +26263,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -26124,7 +26284,7 @@
     ],
     "Height (Rails Down)" : "1.75 m",
     "Height (Rails Up)" : "2.51 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "3.35 m",
     "Length (Platform)" : "2.44 m",
     "Manufacturers" : "Skyjack",
@@ -26158,7 +26318,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -26227,7 +26387,7 @@
     ],
     "Height (Rails Down)" : "1.92 m",
     "Height (Rails Up)" : "2.59 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "3.12 m",
     "Length (Platform)" : "2.79 m",
     "Length (With Outriggers)" : "3.76 m",
@@ -26265,7 +26425,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -26650,7 +26810,7 @@
     ],
     "Height (Rails Down)" : "2.25 m",
     "Height (Rails Up)" : "2.93 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "4.88 m",
     "Length (Platform)" : "3.98 m",
     "Manufacturers" : "Genie",
@@ -26683,7 +26843,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -26887,7 +27047,7 @@
     ],
     "Height (Rails Down)" : "2.47 m",
     "Height (Rails Up)" : "3.15 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "4.88 m",
     "Length (Platform)" : "3.98 m",
     "Manufacturers" : "Genie",
@@ -26922,7 +27082,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -27347,7 +27507,7 @@
     ],
     "Height" : "2.27 m",
     "Horizontal Reach" : "7.62 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "6.58 m",
     "Length (Platform)" : "0.76 m",
     "Manufacturers" : "JLG",
@@ -27383,7 +27543,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -27556,7 +27716,7 @@
     ],
     "Height" : "2.13 m",
     "Horizontal Reach" : "7.52 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "6.65 m",
     "Length (Platform)" : "0.76 m",
     "Manufacturers" : "Genie",
@@ -27594,6 +27754,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Hire",
         "Europe" : "Buy",
         "UK" : "Buy"
       }
@@ -27611,7 +27772,7 @@
     ],
     "Height" : "1.99m",
     "Horizontal Reach" : "9.7 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "6.4m",
     "Length (Cage Tucked Under)" : "4.93m",
     "Length (Platform)" : "0.8m",
@@ -27648,7 +27809,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "UK" : "Buy"
       }
@@ -27726,7 +27887,7 @@
     "Height" : "2.54 m",
     "Height (Jib Tucked Under)" : "2.62 m",
     "Horizontal Reach" : "11.15 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "8.15 m",
     "Length (Jib Tucked Under)" : "6.3 m",
     "Length (Platform)" : "0.76 m",
@@ -27765,7 +27926,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -27784,7 +27945,7 @@
       "Lifts two people and their tools"
     ],
     "Horizontal Reach" : "12.8 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Nifty",
     "Min. Weight" : "6660kg",
     "Name" : "20.8m Boom Lift (HR21 Hybrid AWD)",
@@ -27813,7 +27974,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "UK" : "Buy"
       }
@@ -27834,7 +27995,7 @@
     "Height" : "2.54 m",
     "Height (Jib Tucked Under)" : "2.9 m",
     "Horizontal Reach" : "12.42 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "9.25 m",
     "Length (Jib Tucked Under)" : "7.58 m",
     "Length (Platform)" : "0.91 m",
@@ -27873,7 +28034,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -27942,7 +28103,7 @@
     ],
     "Height" : "2.5 m",
     "Horizontal Reach" : "17.40 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "10.79 m",
     "Length (Platform)" : "0.91 m",
     "Manufacturers" : "JLG",
@@ -27980,7 +28141,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -28001,7 +28162,7 @@
     ],
     "Height" : "3 m",
     "Horizontal Reach" : "15.74 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "11.13 m",
     "Length (Platform)" : "0.91 m",
     "Manufacturers" : "JLG",
@@ -28038,7 +28199,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -28059,7 +28220,7 @@
     ],
     "Height" : "3 m",
     "Horizontal Reach" : "18.29 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "11.27 m",
     "Manufacturers" : "Genie",
     "Max. Weight" : "17021 kg",
@@ -28096,7 +28257,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -28143,7 +28304,7 @@
     ],
     "Height" : "2.7m",
     "Horizontal Reach" : "19 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "9.28m",
     "Length (Cage Tucked Under)" : "7.3m",
     "Length (Platform)" : "0.9m",
@@ -28181,7 +28342,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "UK" : "Buy"
       }
@@ -28268,7 +28429,7 @@
     ],
     "Height" : "3.05 m",
     "Horizontal Reach" : "19.25 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "11.46 m",
     "Length (Platform)" : "0.91 m",
     "Manufacturers" : "JLG",
@@ -28308,7 +28469,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -28330,7 +28491,7 @@
     "Height" : "3.09 m",
     "Horizontal Reach" : "21.26 m",
     "Horizontal Reach (Riser Extended)" : "18.03 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "12.93 m",
     "Manufacturers" : "Genie",
     "Min. Weight" : "21092 kg",
@@ -28369,7 +28530,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -28390,7 +28551,7 @@
     ],
     "Height" : "3.05 m",
     "Horizontal Reach" : "24.38 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "14.89 m",
     "Length (Platform)" : "0.91 m",
     "Length (Transport)" : "11.86 m",
@@ -28429,7 +28590,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -28524,7 +28685,7 @@
       "16 mm (5/8in) spigot at each end, to fit a Super Clamp",
       "3/8in thread in one end and 1/4in in the other"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "53cm",
     "Manufacturers" : "Manfrotto/Avenger",
     "Min. Weight" : "1.7kg",
@@ -28561,7 +28722,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -28690,7 +28851,7 @@
     }
   },
   {
-    "Category" : "Camera Support",
+    "Category" : "Handheld",
     "Created Date" : "2025-10-04T08:30:04.574Z",
     "DescriptionText" : "RatGrips Handheld Bars are modular handheld camera grips made by Ratworks Engineering, sold as several kits. They fix to the camera’s rods.",
     "Features" : [
@@ -28712,7 +28873,7 @@
       "CNC machined from billet aluminium, hard black anodised",
       "Fully modular: knuckles can be added or removed later"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T19:36:52.665Z",
     "Manufacturers" : "Ratworks Engineering",
     "Name" : "RatGrips Handheld Bars",
     "WebsiteURL" : "https://ratworksengineering.com/?s=ratgrips&post_type=product",
@@ -28825,7 +28986,7 @@
       "Junior receiver (28 mm, 1 1/8in) on top",
       "Four sections, with three risers"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length (Closed)" : "155 cm",
     "Manufacturers" : "Manfrotto/Avenger",
     "Max. Height" : "340 cm",
@@ -28858,7 +29019,9 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Europe" : "Buy"
+        "Australia & New Zealand" : "Buy",
+        "Europe" : "Buy",
+        "UK" : "Buy"
       }
     }
   },
@@ -28872,7 +29035,7 @@
       "Chrome-plated steel"
     ],
     "Height" : "19 cm",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Manfrotto/Avenger",
     "Min. Weight" : "0.62 kg",
     "Name" : "Stand Adapter Junior 28mm/1 1/8in to Baby 16mm/5/8in",
@@ -28896,7 +29059,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -28958,7 +29121,7 @@
       "Steel column with aluminium risers",
       "Often used for monitors"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length (Closed)" : "68 cm",
     "Manufacturers" : "Manfrotto/Avenger",
     "Max. Height" : "120 cm",
@@ -28987,7 +29150,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -29004,7 +29167,7 @@
       "25 mm square legs, which take the A9000N braked wheels",
       "Column lowers to the ground as a fourth point of support"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length (Closed)" : "93 cm",
     "Manufacturers" : "Manfrotto/Avenger",
     "Max. Height" : "198 cm",
@@ -29033,7 +29196,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -29052,7 +29215,7 @@
       "Made of aluminium alloy",
       "Joins truss, bars or pipes"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Manfrotto/Avenger",
     "Max. Inside Diameter" : "52mm",
     "Min. Inside Diameter" : "48mm",
@@ -29079,7 +29242,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "UK" : "Buy"
       }
@@ -29097,7 +29260,7 @@
       "Made of aluminium alloy",
       "Joins truss, bars or pipes"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Manfrotto/Avenger",
     "Max. Inside Diameter" : "52mm",
     "Min. Inside Diameter" : "48mm",
@@ -29124,7 +29287,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "UK" : "Buy"
       }
@@ -29190,7 +29353,7 @@
       "Maker's code: 417013"
     ],
     "Height" : "4in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "10in",
     "Manufacturers" : "Matthews Studio Equipment Inc",
     "Min. Weight" : "4.5kg",
@@ -29218,7 +29381,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Hire or Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -29268,7 +29431,7 @@
       "Travels in the Dutti Dolly Hard Case (395400C), 20lb, which comes in the Rental Kit and is sold on its own"
     ],
     "Height" : "1.8in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "24in",
     "Manufacturers" : "Matthews Studio Equipment Inc",
     "Min. Weight" : "25lb",
@@ -29293,7 +29456,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Hire or Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -29495,7 +29658,7 @@
       "Innovative track design with magnets for easy and quick storage."
     ],
     "Height" : "20in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "12in",
     "Manufacturers" : "Kupo",
     "Min. Weight" : "12.1 kg",
@@ -29517,7 +29680,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -29561,7 +29724,7 @@
       "Built-in carrying handle",
       "Measures 15 x 15 x 13 cm"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Kupo",
     "Min. Weight" : "15 lb",
     "Name" : "Shot Bag - 15lbs",
@@ -29576,6 +29739,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -29593,7 +29757,7 @@
       "1000D Cordura, with a water-resistant coating inside",
       "Measures 24 x 19 x 14 cm"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Kupo",
     "Min. Weight" : "25lb",
     "Name" : "Shot Bag - 25lbs",
@@ -29608,6 +29772,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -29689,7 +29854,7 @@
       "Adjuster knobs have holes for tightening with a tool"
     ],
     "Height" : "79mm",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "254mm",
     "Manufacturers" : "Kupo",
     "Min. Weight" : "4.1kg",
@@ -29706,6 +29871,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "UK" : "Buy"
       }
@@ -29981,7 +30147,7 @@
       "Made in the USA",
       "Dana's Custom SKB Case (DDSKBC1): 24 × 20 × 14in, 22lb empty and 47lb with the kit"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "17in",
     "Manufacturers" : "Dana Dolly",
     "Min. Weight" : "13lb",
@@ -30005,6 +30171,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Hire",
         "North America" : "Hire or Buy",
         "UK" : "Buy"
       }
@@ -30784,13 +30951,13 @@
     }
   },
   {
-    "Category" : "Dollies",
+    "Category" : "Handheld",
     "Created Date" : "2025-10-09T22:07:11.712Z",
     "DescriptionText" : "The Raptor Butt Dolly is a brand-new offering from Custom Easy that redefines camera dolly functionality for handheld operators. While traditional “butt dollies” have long been used in the film industry for achieving low-angle, dynamic shots on smooth or semi-smooth surfaces, the Raptor Butt Dolly takes this to the next level. With whisper-quiet operation, it provides unobtrusive, seamless motion, making it an invaluable tool for professional handheld filming.",
     "Features" : [
       "Height adjustable"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T19:36:52.665Z",
     "Manufacturers" : "Custom Easy",
     "Name" : "Raptor Butt Dolly V2",
     "WebsiteURL" : "https://customeasy.org/shop/all/raptor-butt-dolly",
@@ -30906,7 +31073,7 @@
       "Two more legs clamp to 46–49 mm scaffold tube",
       "Transport case for the complete kit: K-1511, 13.5 kg"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Grip Factory Munich",
     "Name" : "GF-Grip Kit",
     "WebsiteURL" : "https://www.gripfactory.com/products/bases-rigs/grip-kit",
@@ -30930,6 +31097,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Hire",
         "Europe" : "Hire or Buy"
       }
     }
@@ -33966,7 +34134,7 @@
     "Category" : "Dolly Accessories",
     "Created Date" : "2026-12-14T22:01:44.499Z",
     "DescriptionText" : "A riser that lifts the camera head on the dolly, in 6 inch and 12 inch heights.",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Cinetech Italiana SRL",
     "Name" : "Cinetech Camera Riser",
     "WebsiteURL" : "https://www.cinetech.it/accessories/",
@@ -34028,7 +34196,8 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Europe" : "Buy"
+        "Europe" : "Buy",
+        "UK" : "Buy"
       }
     }
   },
@@ -34095,7 +34264,7 @@
     "Features" : [
       "Maker's code: 100022"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Cinetech Italiana SRL",
     "Name" : "Cinetech Levelling Head Maxi",
     "WebsiteURL" : "https://www.cinetech.it/accessories/",
@@ -34112,7 +34281,8 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Europe" : "Buy"
+        "Europe" : "Buy",
+        "UK" : "Buy"
       }
     }
   },
@@ -34282,7 +34452,7 @@
     "Category" : "Dolly Accessories",
     "Created Date" : "2026-12-14T22:01:44.499Z",
     "DescriptionText" : "A pneumatic wheel for the dolly, made two ways: with a solid tyre alongside the pneumatic one, and with a quick attachment.",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Cinetech Italiana SRL",
     "Name" : "Cinetech Pneumatic Wheel",
     "WebsiteURL" : "https://www.cinetech.it/accessories/",
@@ -34334,7 +34504,8 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Europe" : "Buy"
+        "Europe" : "Buy",
+        "UK" : "Buy"
       }
     }
   },
@@ -35806,7 +35977,7 @@
     "Features" : [
       "Fits any 5/8in (Baby) pin stand"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Dana Dolly",
     "Name" : "Dana Dolly Centre Support",
     "WebsiteURL" : "https://danadolly.com/product/dana-dolly-center-support/",
@@ -35834,6 +36005,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Hire",
         "North America" : "Buy",
         "UK" : "Buy"
       }
@@ -41888,7 +42060,7 @@
     "Features" : [
       "Travels in GFM's transport case for 2 batteries and the charger (K-1525): outside 59 × 30 × 45.5cm, 9kg empty"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Grip Factory Munich",
     "Min. Weight" : "7kg",
     "Name" : "GFM Charging Station for 2 Dolly Batteries",
@@ -41932,7 +42104,8 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Europe" : "Buy"
+        "Europe" : "Buy",
+        "UK" : "Buy"
       }
     }
   },
@@ -42167,7 +42340,7 @@
       "Wants changing below 19V",
       "Travels in GFM's transport case for 2 batteries and the charger (K-1525): outside 59 × 30 × 45.5cm, 9kg empty"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Grip Factory Munich",
     "Min. Weight" : "6.8kg",
     "Name" : "GFM Dolly Battery (24V)",
@@ -42211,7 +42384,8 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Europe" : "Buy"
+        "Europe" : "Buy",
+        "UK" : "Buy"
       }
     }
   },
@@ -42486,7 +42660,7 @@
       "Runs on GFM skateboard or track wheels of its own, on straight track",
       "Travels in its own transport case (K-1524): outside 81 × 59.5 × 23cm, 12kg empty"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Grip Factory Munich",
     "Min. Weight" : "18.4kg",
     "Name" : "GFM Multifunctional High/Low Platform System",
@@ -42531,7 +42705,8 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Europe" : "Buy"
+        "Europe" : "Buy",
+        "UK" : "Buy"
       }
     }
   },
@@ -42544,7 +42719,7 @@
       "Threaded holes of 10mm and 3/8in; through-holes of 12, 25 and 28mm",
       "Travels in GFM's transport case for the platform set (K-1520): outside 80.5 × 30 × 28cm, 7.5kg empty"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Grip Factory Munich",
     "Min. Weight" : "15.3kg",
     "Name" : "GFM Multifunctional Platform Set",
@@ -42588,7 +42763,8 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Europe" : "Hire or Buy"
+        "Europe" : "Hire or Buy",
+        "UK" : "Buy"
       }
     }
   },
@@ -42647,7 +42823,7 @@
       "Never with the GF-Primo Jib mounted: the dolly must then be on solid wheels",
       "Travels in GFM's transport case for 8 wheels (K-1519): outside 67 × 28 × 26cm, 10kg empty"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Grip Factory Munich",
     "Min. Weight" : "8kg",
     "Name" : "GFM Pneumatic Wheel Set",
@@ -42681,7 +42857,8 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Europe" : "Buy"
+        "Europe" : "Buy",
+        "UK" : "Buy"
       }
     }
   },
@@ -52907,7 +53084,7 @@
     "Category" : "Dolly Accessories",
     "Created Date" : "2026-12-14T22:01:44.499Z",
     "DescriptionText" : "A dolly seat that swivels and locks, held in its socket by a lock pin.",
-    "Last edited time" : "2026-12-16T16:05:10.596Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Name" : "Chapman Locking Swivel Seat",
     "WebsiteURL" : "https://www.chapman-leonard.com/product/hybrid-iv/",
@@ -52945,13 +53122,20 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/chapman-locking-swivel-seat-9b2c1f91ba.jpg"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "Europe" : "Hire",
+        "North America" : "Hire"
+      }
+    }
   },
   {
     "Category" : "Dolly Accessories",
     "Created Date" : "2026-12-14T22:01:44.499Z",
     "DescriptionText" : "The rear bar the Hybrid IV and V and the Hustler IV and V share, for lifting the dolly and pushing it.",
-    "Last edited time" : "2026-12-16T16:05:10.596Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Name" : "Chapman Rear Lift/Push Bar",
     "WebsiteURL" : "https://www.chapman-leonard.com/product/hybrid-iv/",
@@ -52989,13 +53173,20 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/chapman-rear-lift-push-bar-b5ca0b7134.png"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "Europe" : "Hire",
+        "North America" : "Hire"
+      }
+    }
   },
   {
     "Category" : "Dolly Accessories",
     "Created Date" : "2026-12-14T22:01:44.499Z",
     "DescriptionText" : "A 12 inch extension for the dolly's built-in tracking bar, for pushing the dolly while it is on track.",
-    "Last edited time" : "2026-12-16T16:05:10.596Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Name" : "Chapman Tracking Bar Extension",
     "WebsiteURL" : "https://www.chapman-leonard.com/product/hustler-iv/",
@@ -53038,13 +53229,20 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/chapman-tracking-bar-extension-d2b84b6f6d.png"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "Europe" : "Hire",
+        "North America" : "Hire"
+      }
+    }
   },
   {
     "Category" : "Dolly Accessories",
     "Created Date" : "2026-12-14T22:01:44.499Z",
     "DescriptionText" : "A tray on the Cobra that carries a battery.",
-    "Last edited time" : "2026-12-16T16:05:10.596Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Name" : "Cobra Battery Tray",
     "WebsiteURL" : "https://www.chapman-leonard.com/wp-content/uploads/2024/03/cl-cobra-usermanual-08.pdf",
@@ -53069,13 +53267,19 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/cobra-battery-tray-a17688e026.png"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "North America" : "Hire"
+      }
+    }
   },
   {
     "Category" : "Dolly Accessories",
     "Created Date" : "2026-12-14T22:01:44.499Z",
     "DescriptionText" : "A plate on the Cobra for carrying sandbags.",
-    "Last edited time" : "2026-12-16T16:05:10.596Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Name" : "Cobra Sand Bag Plate",
     "WebsiteURL" : "https://www.chapman-leonard.com/wp-content/uploads/2024/03/cl-cobra-usermanual-08.pdf",
@@ -53100,13 +53304,19 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/cobra-sand-bag-plate-66397281e7.png"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "North America" : "Hire"
+      }
+    }
   },
   {
     "Category" : "Dolly Accessories",
     "Created Date" : "2026-12-14T22:01:44.499Z",
     "DescriptionText" : "An extension for an Egripment seat support, made in two lengths.",
-    "Last edited time" : "2026-12-16T16:05:10.596Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Egripment",
     "Name" : "Egripment Seat Extension",
     "WebsiteURL" : "https://egripment.com/products/accessories/seat-supports/",
@@ -53155,13 +53365,21 @@
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/egripment-seat-extension-28d5daba36.jpg",
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/egripment-seat-extension-e823c100c6.jpg"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "Europe" : "Buy",
+        "North America" : "Buy",
+        "UK" : "Buy"
+      }
+    }
   },
   {
     "Category" : "Dolly Accessories",
     "Created Date" : "2026-12-14T22:01:44.499Z",
     "DescriptionText" : "A riser for an Egripment seat support's seat, made in two heights.",
-    "Last edited time" : "2026-12-16T16:05:10.596Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Egripment",
     "Name" : "Egripment Seat Riser",
     "WebsiteURL" : "https://egripment.com/products/accessories/seat-supports/",
@@ -53210,7 +53428,15 @@
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/egripment-seat-riser-31e5d86330.jpg",
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/egripment-seat-riser-7b027f7a28.jpg"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "Europe" : "Buy",
+        "North America" : "Buy",
+        "UK" : "Buy"
+      }
+    }
   },
   {
     "Category" : "Jib Arms",
@@ -53224,7 +53450,7 @@
       "Takes up to 4 CP/1 BR counterweights, or 2 CP/1 BR and 2 CP/2 BR; they aren't included",
       "Maker's code: TJ/1"
     ],
-    "Last edited time" : "2026-12-16T16:05:10.596Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Elemack",
     "Name" : "Elemack Tipula Jib",
     "WebsiteURL" : "https://web.archive.org/web/20230922223230/http://www.elemack.com/page5.html",
@@ -53237,7 +53463,13 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/elemack-tipula-jib-c7292d92c3.jpg"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "Europe" : "Hire"
+      }
+    }
   },
   {
     "Category" : "Dolly Accessories",
@@ -53246,7 +53478,7 @@
     "Features" : [
       "A set of 4"
     ],
-    "Last edited time" : "2026-12-16T16:05:10.596Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Grip Factory Munich",
     "Name" : "GF-Base Dolly Pneumatic Wheel Set",
     "WebsiteURL" : "https://www.gripfactory.com/products/dollies/gf-base-dolly",
@@ -53270,13 +53502,19 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/gf-base-dolly-pneumatic-wheel-set-6207b0aca2.jpg"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "Europe" : "Buy"
+      }
+    }
   },
   {
     "Category" : "Dolly Accessories",
     "Created Date" : "2026-12-14T22:01:44.499Z",
     "DescriptionText" : "A tray on the Hustler IV or V that carries a battery.",
-    "Last edited time" : "2026-12-16T16:05:10.596Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Name" : "Hustler IV and V Battery Tray",
     "WebsiteURL" : "https://www.chapman-leonard.com/products/accessory-packages/",
@@ -53304,13 +53542,19 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/hustler-iv-and-v-battery-tray-ef12a5cd9a.jpg"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "North America" : "Hire"
+      }
+    }
   },
   {
     "Category" : "Dolly Accessories",
     "Created Date" : "2026-12-14T22:01:44.499Z",
     "DescriptionText" : "A board that fills a gap in the Hustler IV's or V's board set.",
-    "Last edited time" : "2026-12-16T16:05:10.596Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Name" : "Hustler IV and V Filler Board",
     "WebsiteURL" : "https://www.chapman-leonard.com/product/hustler-iv/",
@@ -53338,13 +53582,19 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/hustler-iv-and-v-filler-board-82b6077c7f.png"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "North America" : "Hire"
+      }
+    }
   },
   {
     "Category" : "Dolly Accessories",
     "Created Date" : "2026-12-14T22:01:44.499Z",
     "DescriptionText" : "A pad on the back of the Hustler IV or V, to save the grip's shins.",
-    "Last edited time" : "2026-12-16T16:05:10.596Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Name" : "Hustler IV and V Rear Kick Pad",
     "WebsiteURL" : "https://www.chapman-leonard.com/product/hustler-iv/",
@@ -53372,13 +53622,19 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/hustler-iv-and-v-rear-kick-pad-efd8ea2bc2.png"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "North America" : "Hire"
+      }
+    }
   },
   {
     "Category" : "Dolly Accessories",
     "Created Date" : "2026-12-14T22:01:44.499Z",
     "DescriptionText" : "The bar across the back of the Hustler IV or V for the grip to push and steer by.",
-    "Last edited time" : "2026-12-16T16:05:10.596Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Name" : "Hustler IV and V Tracking Bar",
     "WebsiteURL" : "https://www.chapman-leonard.com/product/hustler-iv/",
@@ -53406,13 +53662,19 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/hustler-iv-and-v-tracking-bar-011b60e47b.jpg"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "North America" : "Hire"
+      }
+    }
   },
   {
     "Category" : "Dolly Accessories",
     "Created Date" : "2026-12-14T22:01:44.499Z",
     "DescriptionText" : "A plate on the Hybrid III+ that carries a battery.",
-    "Last edited time" : "2026-12-16T16:05:10.596Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Name" : "Hybrid III+ Battery Plate",
     "WebsiteURL" : "https://www.chapman-leonard.com/products/accessory-packages/",
@@ -53435,13 +53697,19 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/hybrid-iii-battery-plate-5dbd95d556.jpg"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "North America" : "Hire"
+      }
+    }
   },
   {
     "Category" : "Dolly Accessories",
     "Created Date" : "2026-12-14T22:01:44.499Z",
     "DescriptionText" : "An adapter for the Hybrid IV's or V's 90 degree hi/lo plate.",
-    "Last edited time" : "2026-12-16T16:05:10.596Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Name" : "Hybrid IV and V 90° Hi/Low Plate Adapter",
     "WebsiteURL" : "https://www.chapman-leonard.com/product/90-degree-adapter-hi-low-plate/",
@@ -53470,13 +53738,19 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/hybrid-iv-and-v-90-hi-low-plate-adapter-758e669cb2.jpg"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "North America" : "Hire"
+      }
+    }
   },
   {
     "Category" : "Dolly Accessories",
     "Created Date" : "2026-12-14T22:01:44.499Z",
     "DescriptionText" : "A bar that slots into the front of the Hybrid IV or V, for lifting the dolly.",
-    "Last edited time" : "2026-12-16T16:05:10.596Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Name" : "Hybrid IV and V Front Lifting Bar",
     "WebsiteURL" : "https://www.chapman-leonard.com/product/hybrid-iv/",
@@ -53504,13 +53778,20 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/hybrid-iv-and-v-front-lifting-bar-badfb4b882.png"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "Europe" : "Hire",
+        "North America" : "Hire"
+      }
+    }
   },
   {
     "Category" : "Dolly Accessories",
     "Created Date" : "2026-12-14T22:01:44.499Z",
     "DescriptionText" : "A pad on the back of the Hybrid IV or V, to save the grip's shins.",
-    "Last edited time" : "2026-12-16T16:05:10.596Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Name" : "Hybrid IV and V Rear Shin Pad",
     "WebsiteURL" : "https://www.chapman-leonard.com/product/hybrid-iv/",
@@ -53538,7 +53819,14 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/hybrid-iv-and-v-rear-shin-pad-5a5d064aba.png"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "Europe" : "Hire",
+        "North America" : "Hire"
+      }
+    }
   },
   {
     "Category" : "Jib Arms",
@@ -53552,7 +53840,7 @@
       "On the Magnum's base it can also go on the Movietech Crane Column",
       "Maker's code: 1301"
     ],
-    "Last edited time" : "2026-12-16T16:05:10.596Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Movietech",
     "Max. Length" : "3.5m",
     "Min. Length" : "1m",
@@ -53573,7 +53861,13 @@
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/movietech-gizmo-jib-bec08d5854.jpg",
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/movietech-gizmo-jib-6bca5baf6f.jpg",
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/movietech-gizmo-jib-474c719352.png"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "Europe" : "Hire or Buy"
+      }
+    }
   },
   {
     "Category" : "Jib Arms",
@@ -53585,7 +53879,7 @@
       "Lifts and lowers with the Magnum's column",
       "The 272cm is the highest platform, to the Euro adapter, on the standard version"
     ],
-    "Last edited time" : "2026-12-16T16:05:10.596Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Movietech",
     "Max. Column/Jib Height (Standard Version)" : "272cm",
     "Name" : "Movietech Kirin Duo Jib",
@@ -53602,7 +53896,13 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/movietech-kirin-duo-jib-61ff18564c.jpg"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "Europe" : "Hire or Buy"
+      }
+    }
   },
   {
     "Category" : "Jib Arms",
@@ -53614,7 +53914,7 @@
       "Movietech also print a max payload of 72kg, beside its max load of 40kg at its shortest and 30kg at its longest",
       "Maker's code: 2114-01"
     ],
-    "Last edited time" : "2026-12-16T16:05:10.596Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Movietech",
     "Max. Length" : "215cm",
     "Min. Length" : "165cm",
@@ -53632,13 +53932,19 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/movietech-moviejib-6a331fcaca.jpg"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "Europe" : "Buy"
+      }
+    }
   },
   {
     "Category" : "Dolly Accessories",
     "Created Date" : "2026-12-14T22:01:44.499Z",
     "DescriptionText" : "A soft pad held by Velcro on the back of the S-Type EVO. Panther name it only in the S-Type EVO manual.",
-    "Last edited time" : "2026-12-16T16:05:10.596Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Panther Europe",
     "Name" : "S-Type EVO Bumper",
     "WebsiteURL" : "https://cdn.prod.website-files.com/66c4628200b7a480134830bb/69145e6784505ea317b8ade3_stype_evo_instruction_manual_compressed.pdf",
@@ -53662,13 +53968,21 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/s-type-evo-bumper-a3a49914ce.png"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "Europe" : "Buy",
+        "North America" : "Buy",
+        "UK" : "Buy"
+      }
+    }
   },
   {
     "Category" : "Dolly Accessories",
     "Created Date" : "2026-12-14T22:01:44.499Z",
     "DescriptionText" : "A pad on the back of the Super PeeWee IV or V, to save the grip's shins.",
-    "Last edited time" : "2026-12-16T16:05:10.596Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Name" : "Super PeeWee IV and V Rear Kick Pad",
     "WebsiteURL" : "https://www.chapman-leonard.com/product/super-peewee-iv/",
@@ -53696,7 +54010,13 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/super-peewee-iv-and-v-rear-kick-pad-ccf9c87aff.png"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "North America" : "Hire"
+      }
+    }
   },
   {
     "Category" : "Camera Support",
@@ -53810,7 +54130,7 @@
     }
   },
   {
-    "Category" : "Camera Support",
+    "Category" : "Handheld",
     "Created Date" : "2026-12-16T09:55:54.131Z",
     "DescriptionText" : "8Sinn's side handle for shoulder rigs and handheld bars: a reversible extension arm with a grip that can be fitted for either hand, joined by ARRI rosettes and fitted without tools. It is sold as one arm and one grip, so a pair of handheld bars takes two; 8Sinn's pictures of its 15mm rod clamp show one on each side.",
     "Features" : [
@@ -53826,7 +54146,7 @@
       "Aluminium arm, composite grip",
       "Maker's code: 8-SA-SR+DSG"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T19:36:52.665Z",
     "Manufacturers" : "8Sinn",
     "Name" : "8Sinn Side Arm for Shoulder Rigs + Dual Side Grip",
     "WebsiteURL" : "https://www.8sinn.com/8sinn-side-arm-for-shoulder-rigs-dual-side-grip.html",
@@ -54184,7 +54504,7 @@
     }
   },
   {
-    "Category" : "Camera Support",
+    "Category" : "Jib Arms",
     "Created Date" : "2026-12-16T09:55:54.131Z",
     "DescriptionText" : "An 80 cm extra section for the GF-Mod Jib that takes its reach past the normal 400 cm to 480 cm. It joins by the same dovetail as the other sections.",
     "Features" : [
@@ -54193,7 +54513,7 @@
       "Part of the GF-Mod Jib Full Set (GF-7900SP)",
       "Maker's code: GF-7901"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T19:33:59.583Z",
     "Manufacturers" : "Grip Factory Munich",
     "Min. Weight" : "7.5kg",
     "Name" : "Add On Extension for GF-Mod Jib (80cm)",
@@ -54303,7 +54623,7 @@
       "Comes with a 6 bar hand pump",
       "Pan Drag Version (H564) also made"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Cartoni",
     "Min. Weight" : "15.5kg",
     "Min. Weight (Pan Drag Version)" : "15.8kg",
@@ -54331,7 +54651,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -54388,7 +54708,7 @@
     }
   },
   {
-    "Category" : "Camera Support",
+    "Category" : "Handheld",
     "Created Date" : "2026-12-16T09:55:54.131Z",
     "DescriptionText" : "A gimbal support vest with two spring-tensioned arms that hold a ring or top-handle gimbal from the sides, taking its weight onto the operator's body. It also works overhead for eye-level operating.",
     "Features" : [
@@ -54397,7 +54717,7 @@
       "Overhead mode for operating from eye level",
       "Arms slide off the vest; the kit has a vest dock and waist supports"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T19:39:25.837Z",
     "Manufacturers" : "Tilta",
     "Name" : "Armorman 3.0",
     "Payload" : "50lb",
@@ -54474,7 +54794,7 @@
     "Features" : [
       "Maker’s code: RF80066"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Name" : "Arri to Euro Adapter 12in Offset Bowl",
     "WebsiteURL" : "http://www.ronfordbaker.co.uk/products/general-accessories/",
@@ -54491,6 +54811,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -54583,7 +54904,7 @@
     ],
     "Fluid Drag" : "15 stages with a free position",
     "Height" : "254mm",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Weight" : "13kg",
     "Name" : "Atlas",
@@ -54608,6 +54929,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -54628,7 +54950,7 @@
       "Sealed"
     ],
     "Fluid Drag" : "4 steps",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Weight" : "7kg",
     "Name" : "Atlas 0.4",
@@ -54651,6 +54973,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -54668,7 +54991,7 @@
       "Platform balanced by a ratchet mount with a fine nodal adjuster"
     ],
     "Fluid Drag" : "15 variations with 0 at both ends",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Name" : "Atlas 7 360 Rollover Rig",
     "Roll Range" : "360°",
@@ -54689,6 +55012,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -54712,7 +55036,7 @@
     ],
     "Fluid Drag" : "7 steps with 0 positions at both ends",
     "Height" : "26cm",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "18cm",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Weight" : "9kg",
@@ -54738,6 +55062,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -54759,7 +55084,7 @@
     ],
     "Fluid Drag" : "7 steps with 0 positions at both ends",
     "Height" : "265mm",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "175mm",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Weight" : "10.50kg",
@@ -54784,6 +55109,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -55455,7 +55781,7 @@
       "Baby (16 mm) pin and junior (28 mm) receiver",
       "Maker's codes: F1200"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "51cm",
     "Manufacturers" : "Manfrotto/Avenger",
     "Min. Weight" : "3.1kg",
@@ -55490,6 +55816,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy"
       }
     }
@@ -55502,7 +55829,7 @@
       "16 mm pin at each end",
       "Maker's codes: E250"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Manfrotto/Avenger",
     "Min. Weight" : "0.15kg",
     "Name" : "Avenger Double 5/8'' Baby Pin",
@@ -55535,7 +55862,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -55865,7 +56192,7 @@
       "Keeps the lamp level whatever the boom angle",
       "Maker's codes: E710"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Manfrotto/Avenger",
     "Min. Weight" : "0.9kg",
     "Name" : "Avenger Junior Drop Down Pin",
@@ -55898,7 +56225,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -55913,7 +56240,7 @@
       "28 mm junior receiver and 28 mm junior pin",
       "Maker's codes: F100"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "50cm",
     "Manufacturers" : "Manfrotto/Avenger",
     "Min. Weight" : "1.5kg",
@@ -55947,7 +56274,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -57646,7 +57973,7 @@
       "Maker's codes: B7034FF-2",
       "Folds to a footprint of 63.5cm x 46cm"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Manfrotto/Avenger",
     "Max. Height" : "338cm",
     "Min. Height" : "134.5cm",
@@ -57683,6 +58010,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "North America" : "Buy"
       }
     }
@@ -58037,7 +58365,7 @@
       "The Tranquilizer is for underslung use only",
       "Ships in a wheeled flight case"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Flowcine",
     "Max. Payload (Complete)" : "32kg",
     "Max. Payload (Standard)" : "13kg",
@@ -58057,7 +58385,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -58922,7 +59250,7 @@
       "Balances cameras from 7 kg upwards"
     ],
     "Fluid Drag" : "7 steps + 0",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Cartoni",
     "Min. Weight (100mm)" : "6.5kg",
     "Min. Weight (150mm)" : "7kg",
@@ -58962,7 +59290,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -59523,7 +59851,7 @@
       "Also made in black: BC420100, BC420101",
       "Matthews' Matthellini² page says the new clamp 'supports up to 22 lbs / 10 kg', 'like its predecessor' (this clamp); this clamp's own page prints no load"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Matthews Studio Equipment Inc",
     "Min. Weight (2in)" : "1.5lb",
     "Min. Weight (3in)" : "1.5lb",
@@ -59542,7 +59870,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Hire or Buy",
         "UK" : "Buy"
@@ -60118,7 +60446,7 @@
       "Separate speed knobs for pan, tilt and roll; 65 gives a 1:1 move",
       "Battery 4750 mAh (18.21Wh), lasting 5 hours; charges in 2.5 hours"
     ],
-    "Last edited time" : "2026-12-16T09:55:54.131Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "DJI",
     "Name" : "DJI Force Pro",
     "Operating Temperature" : "-20° to 40°C",
@@ -60142,7 +60470,14 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/dji-force-pro-5706f0fd94.png"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "Australia & New Zealand" : "Hire",
+        "Europe" : "Hire"
+      }
+    }
   },
   {
     "Category" : "Gimbal Accessories",
@@ -60160,7 +60495,7 @@
       "Runs on two TB50 batteries, the Ronin 2's own, for up to 18 hours",
       "Sold as a 2-axis or a 3-axis set"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "DJI",
     "Name" : "DJI Master Wheels",
     "Operating Temperature" : "-20° to 50°C",
@@ -60188,6 +60523,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Hire or Buy",
         "North America" : "Buy"
       }
     }
@@ -60205,7 +60541,7 @@
       "Suits remote head use in narrow spaces and car interiors",
       "Up to three focus motors"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "DJI",
     "Min. Weight (With Hand Grip Adapter and Cable)" : "0.725kg",
     "Name" : "DJI Ronin 4D Flex",
@@ -60223,7 +60559,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -60242,7 +60578,7 @@
       "Ports for a focus motor, a video transmitter and camera control",
       "Not waterproof: its power and data port must be kept dry"
     ],
-    "Last edited time" : "2026-12-16T09:55:54.131Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "DJI",
     "Min. Weight (Gimbal Only)" : "0.96kg",
     "Name" : "DJI RS 2",
@@ -60273,7 +60609,15 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/dji-rs-2-e3bc729c97.png"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "Australia & New Zealand" : "Hire",
+        "Europe" : "Hire",
+        "North America" : "Hire"
+      }
+    }
   },
   {
     "Axis" : "3",
@@ -60289,7 +60633,7 @@
     ],
     "Height" : "415mm",
     "Height (Folded, Without Grip)" : "68mm",
-    "Last edited time" : "2026-12-16T09:55:54.131Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length (Folded, Without Grip)" : "268mm",
     "Manufacturers" : "DJI",
     "Min. Weight (Gimbal Only)" : "1.143kg",
@@ -60322,7 +60666,15 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/dji-rs-3-pro-4ea07c9665.png"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "Australia & New Zealand" : "Hire",
+        "Europe" : "Hire",
+        "North America" : "Hire"
+      }
+    }
   },
   {
     "Axis" : "3",
@@ -60781,7 +61133,7 @@
       "Also made in black: BC420110, BC420210 (Black Matthellini Clamps)",
       "Matthews' Matthellini² page says the new clamp 'supports up to 22 lbs / 10 kg', 'like its predecessor' (this clamp); this clamp's own page prints no load"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Matthews Studio Equipment Inc",
     "Min. Weight (2in)" : "1.5lb",
     "Min. Weight (6in)" : "2lb",
@@ -60803,7 +61155,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Hire or Buy",
         "UK" : "Buy"
@@ -61148,7 +61500,7 @@
       "TÜV/SÜD certified",
       "Maker's codes: C461-1"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Manfrotto/Avenger",
     "Max. Inside Diameter" : "52mm",
     "Min. Inside Diameter" : "48mm",
@@ -61184,7 +61536,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "UK" : "Buy"
       }
@@ -61994,7 +62346,7 @@
     }
   },
   {
-    "Category" : "Camera Support",
+    "Category" : "Handheld",
     "Created Date" : "2026-12-16T09:55:54.131Z",
     "DescriptionText" : "A body-worn support for handheld gimbals such as the DJI RS series: a vest and spring-loaded arm carry a carbon-fibre post with the gimbal on top and batteries below. It can also control DJI RS gimbals wirelessly from a thumb controller.",
     "Features" : [
@@ -62006,7 +62358,7 @@
       "Vest fits 600mm to 1200mm",
       "Thumb controller range 50-70m"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T19:36:52.665Z",
     "Manufacturers" : "Tilta",
     "Name" : "Float",
     "Payload" : "10kg",
@@ -62045,7 +62397,7 @@
       "Built from standard Fluid 7 parts plus one angle bracket"
     ],
     "Fluid Drag" : "7 stages on each axis",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Name" : "Fluid 7 MkIV 3 Axis Head",
     "Pan Range" : "360°",
@@ -62066,6 +62418,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Hire or Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -62190,7 +62543,7 @@
       "Fabric and stands not included",
       "Maker's codes: 6x6 H2006, 8x8 H2008, 12x8 H2010, 12x12 H2012"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Manfrotto/Avenger",
     "Min. Weight (12x12)" : "17.6kg",
     "Min. Weight (12x8)" : "14.4kg",
@@ -62226,7 +62579,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -62242,7 +62595,7 @@
       "Transport size, 12x12: 191x17x9cm",
       "Maker's codes: 8x8 H2508, 12x12 H2512"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Manfrotto/Avenger",
     "Min. Weight (12x12)" : "16kg",
     "Min. Weight (8x8)" : "13kg",
@@ -62276,7 +62629,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -63389,7 +63742,7 @@
       "Fits all GFM track",
       "Maker's codes: 50cm 62cm Gauge TR-40506, 90cm 62cm Gauge TR-40906, 90cm 100cm Gauge TR-40901, 160cm 62cm Gauge TR-41606, 160cm 100cm Gauge TR-41601, 230cm 62cm Gauge TR-42306, 230cm 100cm Gauge TR-42301"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Grip Factory Munich",
     "Max. Length" : "230cm",
     "Min. Length" : "50cm",
@@ -63426,7 +63779,8 @@
       "checked" : "2026-12-16",
       "regions" : {
         "Europe" : "Hire or Buy",
-        "North America" : "Buy"
+        "North America" : "Buy",
+        "UK" : "Buy"
       }
     }
   },
@@ -65527,7 +65881,7 @@
       "Builds flat, so it adds almost no height",
       "Maker's codes: 18cm AL-2132, 25cm AL-2131, 35cm AL-2130"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Grip Factory Munich",
     "Min. Weight (18cm)" : "2.2kg",
     "Min. Weight (25cm)" : "2.6kg",
@@ -65556,7 +65910,8 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Europe" : "Hire or Buy"
+        "Europe" : "Hire or Buy",
+        "UK" : "Buy"
       }
     }
   },
@@ -66444,7 +66799,7 @@
       "Half ball for a 150 mm bowl, with a 3/8in screw on top",
       "A bubble level in the rim, and a tie-down underneath"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Grip Factory Munich",
     "Min. Weight" : "1.3kg",
     "Name" : "GFM Tripod Adapter 150 mm with 3/8in Screw",
@@ -66462,7 +66817,8 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Europe" : "Hire or Buy"
+        "Europe" : "Hire or Buy",
+        "UK" : "Buy"
       }
     }
   },
@@ -68212,7 +68568,7 @@
       "Base has three Mitchell keyway positions at 0°, 45° and 90°",
       "The 3-Axis Pro Kit adds the third wheel and extra cables"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Nodo",
     "Min. Weight" : "12lb",
     "Name" : "Inertia Wheels",
@@ -68234,7 +68590,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -68431,7 +68787,7 @@
       "Comes with the 022 G-Peso counterweight",
       "Maker's codes: D650"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Manfrotto/Avenger",
     "Min. Weight" : "14.8kg",
     "Name" : "Junior Boom, w/Built-in Grip Head & counterweight",
@@ -68466,7 +68822,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -68625,7 +68981,7 @@
       "Baby pin (16 mm, 5/8in) on top",
       "Maker's codes: A5042CS"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length (Closed)" : "142cm",
     "Manufacturers" : "Manfrotto/Avenger",
     "Max. Height" : "420cm",
@@ -68663,7 +69019,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -68679,7 +69035,7 @@
       "Baby pin (16 mm, 5/8in) on top",
       "Maker's codes: A5036CS"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length (Closed)" : "130cm",
     "Manufacturers" : "Manfrotto/Avenger",
     "Max. Height" : "309cm",
@@ -68717,7 +69073,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -68725,7 +69081,7 @@
     }
   },
   {
-    "Category" : "Camera Support",
+    "Category" : "Handheld",
     "Created Date" : "2026-12-16T09:55:54.131Z",
     "DescriptionText" : "The 15mm version of Bright Tangerine's KASBAH handheld bars: a rod bridge for 15mm lightweight or 15mm studio rods, two articulating arms and two KASBAH handgrips on ARRI-standard rosettes.",
     "Features" : [
@@ -68735,7 +69091,7 @@
       "Arms have 3/8in anti-twist and 1/4in threads for monitors and accessories (dealer AbelCine)",
       "Maker's code: B6000.0002 (dealer AbelCine)"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T19:36:52.665Z",
     "Manufacturers" : "Bright Tangerine",
     "Name" : "KASBAH System – 15mm LWS/15mm Studio Hand Grip Kit",
     "WebsiteURL" : "https://brighttangerine.com/product/15mm-lws-studio-handle-kit/",
@@ -68760,7 +69116,7 @@
     }
   },
   {
-    "Category" : "Camera Support",
+    "Category" : "Handheld",
     "Created Date" : "2026-12-16T09:55:54.131Z",
     "DescriptionText" : "Bright Tangerine's handheld bars: a rod bridge for 15mm lightweight or 19mm studio rods, two articulating arms and two KASBAH handgrips, all joined by ARRI-standard rosettes.",
     "Features" : [
@@ -68772,7 +69128,7 @@
       "Glove-friendly knobs (dealer AbelCine)",
       "Maker's code: B6000.0001 (dealer AbelCine)"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T19:36:52.665Z",
     "Manufacturers" : "Bright Tangerine",
     "Name" : "KASBAH System – 15mm LWS/19mm Hand Grip Kit",
     "WebsiteURL" : "https://brighttangerine.com/product/15mm-lws-19mm-handle-kit/",
@@ -68911,7 +69267,7 @@
     }
   },
   {
-    "Category" : "Camera Support",
+    "Category" : "Handheld",
     "Created Date" : "2026-12-16T09:55:54.131Z",
     "DescriptionText" : "A pair of foam handgrips on long extensions, mounted on ARRI's Lightweight Bridge Support LBS-2, which clamps to 15mm lightweight rods so the camera can be carried and operated by hand.",
     "Features" : [
@@ -68922,7 +69278,7 @@
       "Maker's code: KK.0005674",
       "Also sold with one switched (run/stop) handgrip: LBS-2 Handgrip Set On/Off RS-3pin, KK.0005676"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T19:39:25.837Z",
     "Manufacturers" : "Arri",
     "Name" : "LBS-2 Handgrip Set",
     "WebsiteURL" : "https://www.arri.com/en/cine-systems/mechanical-accessories/camera-support-systems/camera-independent-accessories/handgrips-and-shoulder-support#product-KK.0005674",
@@ -69206,7 +69562,7 @@
       "150 mm bowl as standard; Mitchell plate or 100 mm bowl to order (the page prints ‘150cm’ and ‘100cm’)",
       "Legs of 5/8 in aluminium tube"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Max. Height (2 Stage)" : "62.5in",
     "Max. Height (Reverse Leg)" : "48in",
@@ -69238,6 +69594,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -69256,7 +69613,7 @@
       "Tie-down points on the head and at the foot of the telescopic legs",
       "Transit case: 21¼ x 13¼ x 10¼ in, 14lb"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Max. Height" : "2ft 11in",
     "Min. Height" : "7.5in",
@@ -69278,6 +69635,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Hire or Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -69710,7 +70068,7 @@
       "Also made with a 1/4in-20 thread: 429780",
       "Safety hole at the end; knurled undercut; thread machined in one piece"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Matthews Studio Equipment Inc",
     "Min. Weight (3/8in-16 male)" : "0.2lb",
     "Name" : "Matthews 5/8in Baby Pin",
@@ -69728,7 +70086,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -72546,7 +72904,7 @@
       "Maker's codes: 366066, black B366066",
       "Stainless-steel Helicoil inserts in the riser castings"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Matthews Studio Equipment Inc",
     "Max. Height" : "76.5in",
     "Min. Height" : "33.5in",
@@ -72568,7 +72926,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -73438,7 +73796,7 @@
       "Kit: BH-30 ball head with dovetail plate on a 10in cup; two 6in cups with 5/8in pins; hot shoe adapter; one 8in and four 20in MICROgrip rods; two MINIgrip heads; carrying bags",
       "Matthews give the 40lb capacity with no condition (still or moving); they say always to use auxiliary straps (not included) to secure the camera on a moving vehicle"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Matthews Studio Equipment Inc",
     "Name" : "Matthews Master Mount System",
     "Payload" : "40lb",
@@ -73456,7 +73814,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Hire or Buy",
         "UK" : "Buy"
@@ -73742,7 +74100,7 @@
       "200mm plate adapter 861863 sold separately",
       "For monitors up to 65lbs (30kg): machined from billet, not cast"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Matthews Studio Equipment Inc",
     "Min. Weight" : "6.8lb",
     "Name" : "Matthews Monitor Mount",
@@ -73761,7 +74119,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Hire or Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -73777,7 +74135,7 @@
       "3in casters, double riser, black chrome, rocky mountain leg, knurled and welded 5/8in baby pin",
       "Accessories: Baby Double Header 429581, Monitor Mount 861862, 200x200 adapter plate 861863, Baby Ball Head Adapter 415173, DIT Tray Kit 861832"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Matthews Studio Equipment Inc",
     "Max. Height" : "75in",
     "Min. Height" : "29in",
@@ -73799,7 +74157,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Hire or Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -74503,7 +74861,7 @@
       "Two rocky mountain legs; collapsed height 25in; machine-welded junior receiver; minimum working height a foot lower than a standard low boy combo",
       "Wheels: set of 3, 249563"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length (Closed)" : "25in",
     "Manufacturers" : "Matthews Studio Equipment Inc",
     "Max. Height" : "46in",
@@ -74526,7 +74884,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Hire or Buy",
         "UK" : "Buy"
@@ -75383,7 +75741,7 @@
       "150 mm bowl as standard; Mitchell plate or 100 mm bowl to order (the page prints ‘150cm’ and ‘100cm’)",
       "Legs of 3/4 in aluminium tube"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Max. Height (2 Stage)" : "64in",
     "Max. Height (Reverse Leg)" : "49in",
@@ -75415,7 +75773,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Hire",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -75808,7 +76166,7 @@
       "Maker's codes: D600, D600CB",
       "Extends from 117cm to 212cm"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Manfrotto/Avenger",
     "Min. Weight" : "3.7kg",
     "Name" : "Mini Boom, Chrome Steel Silver w/Built-In Grip Head",
@@ -75843,7 +76201,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -75908,7 +76266,7 @@
       "The 3/8in threaded version comes with a jam nut to stop it turning",
       "The other version is the Mini Matthellini Clamp 2in End Jaw, PN 420112-S15, also 1lb"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Matthews Studio Equipment Inc",
     "Min. Weight" : "1lb",
     "Name" : "Mini Matthellini",
@@ -75926,7 +76284,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -75979,7 +76337,7 @@
       "Maker's code: B377701",
       "Works on a 105in arc, from 16ft high to 3ft below horizontal; three rocky mountain legs for uneven ground; no rear rails or counterbalance pipes"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Matthews Studio Equipment Inc",
     "Name" : "Mini MAX",
     "Payload (8ft High, 8ft Horizontal Extension)" : "20lb",
@@ -75997,7 +76355,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -89087,7 +89445,7 @@
       "Works with the Mōvi Pro, Carbon and XL through their COM port",
       "Discontinued: Freefly stopped selling Mōvi kit in April 2026; service until April 2028"
     ],
-    "Last edited time" : "2026-12-16T09:55:54.131Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Freefly Systems",
     "Min. Weight (Without Monitor and Battery Plate)" : "0.95kg",
     "Name" : "Mōvi Controller",
@@ -89111,7 +89469,14 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/movi-controller-bce196e1dd.jpg"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "Europe" : "Hire",
+        "North America" : "Hire"
+      }
+    }
   },
   {
     "Category" : "Gimbal Accessories",
@@ -89123,7 +89488,7 @@
       "Quick-release top handle; quick-release clamps let the handles slide along the cross bar",
       "13mm quick-release monitor mount"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Freefly Systems",
     "Name" : "Mōvi Pro Classic Handle",
     "WebsiteURL" : "https://store.freeflysystems.com/products/movi-pro-classic-handle",
@@ -89144,7 +89509,8 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "North America" : "Buy"
+        "North America" : "Buy",
+        "UK" : "Buy"
       }
     }
   },
@@ -89264,7 +89630,7 @@
     }
   },
   {
-    "Category" : "Gimbal Accessories",
+    "Category" : "Handheld",
     "Created Date" : "2026-12-16T09:55:54.131Z",
     "DescriptionText" : "A plate that lets the Trinity head be used on its own, without the post and sled, as a hand-held two-axis gimbal. With a Euro or Mitchell mount it can also go on a dolly or crane.",
     "Features" : [
@@ -89274,7 +89640,7 @@
       "Takes the CSS Euro mount or Mitchell mount",
       "For the Trinity 2 and the first Trinity"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T19:36:52.665Z",
     "Manufacturers" : "Arri",
     "Name" : "MSP-1 Multi Support Plate",
     "WebsiteURL" : "https://www.arri.com/service/product/62552/288676?view=asOverviewCollectionOverlay",
@@ -89585,7 +89951,7 @@
       "1 levelling leg",
       "Maker's codes: A3042CS"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length (Closed)" : "135cm",
     "Manufacturers" : "Manfrotto/Avenger",
     "Max. Height" : "423cm",
@@ -89623,6 +89989,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy"
       }
     }
@@ -89692,7 +90059,7 @@
       "1 levelling leg",
       "Maker's codes: A3058CS"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length (Closed)" : "182cm",
     "Manufacturers" : "Manfrotto/Avenger",
     "Max. Height" : "579cm",
@@ -89730,7 +90097,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -89747,7 +90114,7 @@
       "1 levelling leg",
       "Maker's codes: A3059CS"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length (Closed)" : "167cm",
     "Manufacturers" : "Manfrotto/Avenger",
     "Max. Height" : "588cm",
@@ -89779,6 +90146,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy"
       }
@@ -89794,7 +90162,7 @@
       "2 levelling legs",
       "Maker's codes: A3065CS"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length (Closed)" : "197cm",
     "Manufacturers" : "Manfrotto/Avenger",
     "Max. Height" : "638cm",
@@ -89832,7 +90200,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -90077,7 +90445,7 @@
       "Mounts: Mitchell, 130/150mm tube (310390), scaffold or speedrail 48mm (310396) or 45-51mm (310422)",
       "Case 100566 (12kg) carries it with up to two Spring 5s"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Panther Europe",
     "Min. Weight" : "14kg",
     "Name" : "Panther Maxi Shock Absorber",
@@ -90105,6 +90473,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Hire",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -90230,7 +90599,7 @@
       "Tool-free fitting",
       "Maker's codes: 145990; in bag 100559"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Panther Europe",
     "Min. Weight" : "4.5kg",
     "Name" : "Panther Multi Mount",
@@ -90261,6 +90630,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Hire",
         "Europe" : "Hire or Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -90497,7 +90867,7 @@
       "Case: 314312",
       "Panther's web page gives 90 kg; their user manual gives 85 kg, which is shown here"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Panther Europe",
     "Min. Weight" : "6.9kg",
     "Name" : "Panther Vibration Isolator",
@@ -90525,6 +90895,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Hire",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -91324,7 +91695,7 @@
       "Maker's code: 429042",
       "Also known as the Platypus or Duck Bill"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Matthews Studio Equipment Inc",
     "Min. Weight" : "2lb",
     "Name" : "Quacker Clamp",
@@ -91344,7 +91715,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -91490,7 +91861,7 @@
     }
   },
   {
-    "Category" : "Camera Support",
+    "Category" : "Handheld",
     "Created Date" : "2026-12-16T09:55:54.131Z",
     "DescriptionText" : "Two rubber-gripped quick-release handles on a rod bloc that clamps to 15mm rods, for holding a lighter camera rig by hand.",
     "Features" : [
@@ -91500,7 +91871,7 @@
       "Machined, hard-anodised aluminium",
       "Maker's code: HAND5"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T19:39:25.837Z",
     "Manufacturers" : "Shape",
     "Name" : "Quick Handles Rod Bloc",
     "WebsiteURL" : "https://www.shapewlb.com/products/shape-quick-handles-rod-bloc",
@@ -91517,7 +91888,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -91560,7 +91931,7 @@
     }
   },
   {
-    "Category" : "Camera Support",
+    "Category" : "Handheld",
     "Created Date" : "2026-12-16T09:55:54.131Z",
     "DescriptionText" : "A body-worn support for handheld gimbals: a hip-and-back frame with two carbon-fibre arms that carry the gimbal's weight on bungee cords, so the operator steers it rather than holds it. Fitting the ProArms raises the payload.",
     "Features" : [
@@ -91572,7 +91943,7 @@
       "With CineMilled's PRO-Ring and spindles it works as a small jib for low-to-high moves",
       "ProArms can be used locked or unlocked, and take a monitor on the arm"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T19:36:52.665Z",
     "Manufacturers" : "Ready Rig",
     "Name" : "Ready Rig GS",
     "WebsiteURL" : "https://cinemilled.com/p/readyrig/",
@@ -91592,7 +91963,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -91600,14 +91971,14 @@
     }
   },
   {
-    "Category" : "Camera Support",
+    "Category" : "Handheld",
     "Created Date" : "2026-12-16T09:55:54.131Z",
     "DescriptionText" : "RED's pair of adjustable handgrips on arms that fix straight to the V-RAPTOR's side ribs or to any standard rosette, for handheld work without a rod bridge.",
     "Features" : [
       "Two grips that fix directly to V-RAPTOR side ribs or other rosette mounts",
       "Not for DSMC, DSMC2 or KOMODO; fits RED RANGER and other cinema cameras with standard rosettes"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T19:36:52.665Z",
     "Manufacturers" : "RED Digital Cinema",
     "Name" : "RED Production Grips",
     "WebsiteURL" : "https://www.red.com/red-production-grips",
@@ -91675,7 +92046,7 @@
     "Features" : [
       "Maker’s code: RF80040"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Name" : "Ronford Baker 100mm to 150mm Bowl Adapter",
     "WebsiteURL" : "http://www.ronfordbaker.co.uk/products/general-accessories/",
@@ -91692,6 +92063,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -91707,7 +92079,7 @@
       "No tools needed to fit or adjust",
       "Brochure picture labels: 12in to 16in riser, and 24in to 40in wind-up"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Max. Height (Long)" : "1000mm",
     "Max. Height (Short)" : "410mm",
@@ -91728,6 +92100,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -91738,7 +92111,7 @@
     "Category" : "Camera Support",
     "Created Date" : "2026-12-16T09:55:54.131Z",
     "DescriptionText" : "An adaptor that clamps onto scaffold tube and carries the receiver for Ronford Baker’s Large Quick Release Plate.",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Name" : "Ronford Baker Large Quick Release to Scaff Adapter",
     "WebsiteURL" : "http://www.ronfordbaker.co.uk/products/general-accessories/",
@@ -91755,6 +92128,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -91768,7 +92142,7 @@
     "Features" : [
       "Maker’s code: RF80008V"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Name" : "Ronford Baker Large Quick Release Vibe Plate",
     "WebsiteURL" : "http://www.ronfordbaker.co.uk/products/general-accessories/",
@@ -91785,6 +92159,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -91805,7 +92180,7 @@
       "Also sold with one switched (run/stop) handle: RF.80200.SW",
       "Maker's code: RF.80200"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Name" : "Ronford Baker Moose Bars",
     "WebsiteURL" : "http://www.ronfordbaker.co.uk/products/video-accessories/",
@@ -91831,6 +92206,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -91844,7 +92220,7 @@
     "Features" : [
       "Maker’s code: RF80140"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Name" : "Ronford Baker Portrait Plate",
     "WebsiteURL" : "http://www.ronfordbaker.co.uk/products/general-accessories/",
@@ -91861,6 +92237,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -91876,7 +92253,7 @@
       "Three-leg design of a custom extrusion, CNC machined alloy and stainless steel; no welding, so easy to repair",
       "Every part joins by Ronford Baker’s quick Mitchell connection: spin down the nut and pull the lock lever"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Name" : "Ronford Baker Riser Elements",
     "WebsiteURL" : "http://www.ronfordbaker.co.uk/products/billet-bazooka/",
@@ -91893,6 +92270,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -91907,7 +92285,7 @@
       "Lengths are measured from the centre to a foot",
       "Spread set by large locking handwheels; held by an elastic clip-down"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Max. Length" : "2ft 1in",
     "Min. Length" : "1ft 5in",
@@ -91927,6 +92305,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -91942,7 +92321,7 @@
       "Gives the Ronin 2 a mounting point for a jib, vehicle mount or cable cam",
       "Comes in the box with the Ronin 2 Professional Combo"
     ],
-    "Last edited time" : "2026-12-16T09:55:54.131Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "DJI",
     "Name" : "Ronin 2 Universal Mount",
     "WebsiteURL" : "https://store.dji.com/product/ronin-2-universal-mount",
@@ -91955,7 +92334,14 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/ronin-2-universal-mount-c357894e8d.png"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "Europe" : "Hire",
+        "North America" : "Hire"
+      }
+    }
   },
   {
     "Category" : "Modtruss/Modulus-X",
@@ -92504,7 +92890,7 @@
       "Quick release camera plate with safety stops and a scale; two pan bars can be fitted"
     ],
     "Fluid Drag" : "4 positions, one lever",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Weight" : "7.5lb",
     "Name" : "Series 2003",
@@ -92524,6 +92910,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -92542,7 +92929,7 @@
       "Quick release camera plate with safety stops and a scale; two pan bars can be fitted"
     ],
     "Fluid Drag" : "4 positions, one lever",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Ronford Baker Engineering",
     "Min. Weight" : "14lb",
     "Name" : "Series 2004",
@@ -92562,6 +92949,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
+        "Australia & New Zealand" : "Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -92603,7 +92991,7 @@
     }
   },
   {
-    "Category" : "Camera Support",
+    "Category" : "Handheld",
     "Created Date" : "2026-12-16T09:55:54.131Z",
     "DescriptionText" : "ARRI's pair of handgrips on arms from a mounting plate that fixes under the camera or its bridge plate, so the camera can go from tripod to shoulder or handheld quickly.",
     "Features" : [
@@ -92611,7 +92999,7 @@
       "Also mounts under ARRI bridge plates such as BP-8/9 and BP-12/13",
       "Maker's code: K2.47093.0"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T19:36:52.665Z",
     "Manufacturers" : "Arri",
     "Name" : "Shoulder Set S-4",
     "WebsiteURL" : "https://www.arri.com/en/cine-systems/mechanical-accessories/camera-support-systems/camera-independent-accessories/handgrips-and-shoulder-support#product-K2.47093.0",
@@ -92777,7 +93165,7 @@
     }
   },
   {
-    "Category" : "Camera Support",
+    "Category" : "Handheld",
     "Created Date" : "2026-12-16T09:55:54.131Z",
     "DescriptionText" : "SmallRig's handheld bars for 15mm LWS rods: a bar that clamps across the two rods, with an arm at each end that turns and extends, and a foam handgrip on each arm. The grips can be taken off and ARRI-rosette handles fitted instead, using the rosette supplied.",
     "Features" : [
@@ -92793,7 +93181,7 @@
       "Maker's code: 5205",
       "The two arms are also sold alone, without handles or rod clamp: Shoulder Rig Extension Arm Adapter with ARRI Rosette (2PCS), 5206"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T19:36:52.665Z",
     "Manufacturers" : "SmallRig",
     "Min. Weight" : "1.045kg",
     "Name" : "SmallRig Shoulder Rig Dual-Handle for 15mm LWS Rods",
@@ -92835,7 +93223,7 @@
     }
   },
   {
-    "Category" : "Camera Support",
+    "Category" : "Handheld",
     "Created Date" : "2026-12-16T09:55:54.131Z",
     "DescriptionText" : "SmallRig's rosette handheld bars: a 15mm rod clamp with an ARRI rosette at each end, two rosette arms and two rubber rosette handles. Arms and handles each turn on their rosettes and are set independently.",
     "Features" : [
@@ -92847,7 +93235,7 @@
       "Maker's code: 2002F",
       "SmallRig: 'Maximum load 30KG', given under the rod clamp and its rosette joints; they don't say what it is measured on"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T19:36:52.665Z",
     "Manufacturers" : "SmallRig",
     "Min. Weight" : "0.7kg",
     "Name" : "SmallRig Shoulder Rig Handle Kit",
@@ -93053,7 +93441,7 @@
       "The head is 15cm deep; the ring is 26cm across"
     ],
     "Height" : "65.2cm",
-    "Last edited time" : "2026-12-16T09:55:54.131Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length" : "24.6cm",
     "Manufacturers" : "Arri",
     "Min. Weight" : "11.6kg",
@@ -93075,7 +93463,13 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/srh-360-408f3d28c5.jpg"
-    ]
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "Europe" : "Hire"
+      }
+    }
   },
   {
     "Category" : "Sliders",
@@ -93828,7 +94222,7 @@
       "1 levelling leg",
       "Maker's code: B6040X"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Length (Closed)" : "196cm",
     "Manufacturers" : "Manfrotto/Avenger",
     "Max. Height" : "386cm",
@@ -93860,7 +94254,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -94231,7 +94625,7 @@
     }
   },
   {
-    "Category" : "Camera Support",
+    "Category" : "Handheld",
     "Created Date" : "2026-12-16T09:55:54.131Z",
     "DescriptionText" : "Shape's handheld bars: a rod bloc for 15mm lightweight to 19mm studio rods with a pair of telescopic handgrips on ARRI rosettes, in a hard case.",
     "Features" : [
@@ -94244,7 +94638,7 @@
       "Maker's code: HAND12KIT",
       "The handles are also sold alone, to fit straight to ARRI rosettes: Telescopic Handles ARRI Rosette, HAND12 (black: HAND12SHADOW)"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T19:36:52.665Z",
     "Manufacturers" : "Shape",
     "Name" : "Telescopic Handles ARRI Rosette with Rod Bloc and Shock-Resistant Case",
     "WebsiteURL" : "https://www.shapewlb.com/products/shape-telescopic-handles-arri-rosette-with-rod-bloc-and-shock-resistant-case",
@@ -94671,7 +95065,7 @@
       "Clicks together, then locks with a lever"
     ],
     "Height (Receiver with Toad)" : "40mm",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T18:57:15.553Z",
     "Manufacturers" : "Freefly Systems",
     "Name" : "Toad in the Hole Quick Release",
     "WebsiteURL" : "https://freeflysystems.com/knowledge-base/what-are-the-dimensions-of-the-toad-in-the-hole-quick-release",
@@ -94700,7 +95094,8 @@
       "checked" : "2026-12-16",
       "regions" : {
         "Europe" : "Buy",
-        "North America" : "Buy"
+        "North America" : "Buy",
+        "UK" : "Buy"
       }
     }
   },
@@ -95011,7 +95406,7 @@
     }
   },
   {
-    "Category" : "Camera Support",
+    "Category" : "Handheld",
     "Created Date" : "2026-12-16T09:55:54.131Z",
     "DescriptionText" : "A pair of foam handgrips on long extensions, mounted on ARRI's Universal Bridge Support UBS-3, which clamps to the camera's rods so the camera can be carried and operated by hand. The bridge takes 15mm lightweight, 15mm studio or 19mm studio rods.",
     "Features" : [
@@ -95022,7 +95417,7 @@
       "Maker's code: KK.0005675",
       "Also sold with one switched (run/stop) handgrip: UBS-3 Handgrip Set On/Off RS-3pin, KK.0005677"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T19:39:25.837Z",
     "Manufacturers" : "Arri",
     "Name" : "UBS-3 Handgrip Set",
     "WebsiteURL" : "https://www.arri.com/en/cine-systems/mechanical-accessories/camera-support-systems/camera-independent-accessories/handgrips-and-shoulder-support#product-KK.0005675",
@@ -95299,7 +95694,7 @@
     }
   },
   {
-    "Category" : "Camera Support",
+    "Category" : "Handheld",
     "Created Date" : "2026-12-16T09:55:54.131Z",
     "DescriptionText" : "Tilta's handheld bars: a snap-on rod bridge, two adjustable rosette extension arms and two foam handgrips on ARRI-standard rosettes. Made in two bridge versions, for 15mm lightweight with 15mm studio rods, or 15mm lightweight with 19mm studio rods.",
     "Features" : [
@@ -95311,7 +95706,7 @@
       "The bridge is also sold alone: Quick Release Hand Grip Bridge, WLC-T03-BR",
       "The arms and grips are also sold as a pair alone: Professional Handgrip Side Arms with Foam Handgrips, TT-H03"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T19:36:52.665Z",
     "Manufacturers" : "Tilta",
     "Min. Weight" : "2.6lb",
     "Name" : "Universal Pro Hand Grip System",
@@ -95329,7 +95724,7 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "Australia & New Zealand" : "Buy",
+        "Australia & New Zealand" : "Hire or Buy",
         "Europe" : "Buy",
         "North America" : "Buy",
         "UK" : "Buy"
@@ -95709,7 +96104,7 @@
     }
   },
   {
-    "Category" : "Camera Support",
+    "Category" : "Handheld",
     "Created Date" : "2026-12-16T09:55:54.131Z",
     "DescriptionText" : "A rod-mounted pair of handgrips from Wooden Camera's Elite Handheld range: a crossbar that clamps to the camera's rods, two 6 inch extension arms and two padded grips, all on rosettes. Made in 19mm studio, 15mm studio and 15mm lightweight versions.",
     "Features" : [
@@ -95724,7 +96119,7 @@
       "1/4in-20 and 3/8in-16 accessory points on each extension",
       "Maker's codes: 19mm Studio A01002, 15mm Studio A01001, 15mm LWS A01000"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-16T19:36:52.665Z",
     "Manufacturers" : "Wooden Camera",
     "Min. Weight (15mm LWS)" : "1.102kg",
     "Min. Weight (15mm Studio)" : "1.089kg",
@@ -96105,16 +96500,19 @@
     "Name" : "Modern Corner for 4in Irrigation Pipe",
     "WebsiteURL" : "https://modernstudio.com/products/corner-for-4-irrigation-pipe",
     "id" : "59A792B0-D79B-464A-B78E-E9CA9BF7A73C",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/modern-corner-for-4in-irrigation-pipe-f03c9ca0e0.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/modern-corner-for-4in-irrigation-pipe-eb7cd263d6.heic"
+    },
     "photoDescriptions" : {
-      "https://cdn.shopify.com/s/files/1/1173/8592/files/010-2034_A.jpg?v=1689634274" : "A dimension drawing of the corner for 4in irrigation pipe: two sleeves welded at 90° with a gusset.",
-      "https://cdn.shopify.com/s/files/1/1173/8592/products/010-2034_fc4bd725-6a63-45b8-ad87-e44cc8035ae2.jpg?v=1633550372" : "A studio photograph of Modern's Corner for 4\" Irrigation Pipe, on a white background."
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/modern-corner-for-4in-irrigation-pipe-8be348b635.jpg" : "A dimension drawing of the corner for 4in irrigation pipe: two sleeves welded at 90° with a gusset.",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/modern-corner-for-4in-irrigation-pipe-f03c9ca0e0.jpg" : "A studio photograph of Modern's Corner for 4\" Irrigation Pipe, on a white background."
     },
     "photoKinds" : {
-      "https://cdn.shopify.com/s/files/1/1173/8592/files/010-2034_A.jpg?v=1689634274" : "Spec Drawing"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/modern-corner-for-4in-irrigation-pipe-8be348b635.jpg" : "Spec Drawing"
     },
     "photoURLs" : [
-      "https://cdn.shopify.com/s/files/1/1173/8592/products/010-2034_fc4bd725-6a63-45b8-ad87-e44cc8035ae2.jpg?v=1633550372",
-      "https://cdn.shopify.com/s/files/1/1173/8592/files/010-2034_A.jpg?v=1689634274"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/modern-corner-for-4in-irrigation-pipe-f03c9ca0e0.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/modern-corner-for-4in-irrigation-pipe-8be348b635.jpg"
     ],
     "whereToGet" : {
       "checked" : "2026-12-16",
@@ -96139,16 +96537,19 @@
     "Name" : "Modern Ear for 4in Irrigation Pipe",
     "WebsiteURL" : "https://modernstudio.com/products/ear-for-4-irrigation-pipe",
     "id" : "C355AAFB-3C93-4A53-9D49-33A71057398A",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/modern-ear-for-4in-irrigation-pipe-2d37388df5.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/modern-ear-for-4in-irrigation-pipe-06571532c1.heic"
+    },
     "photoDescriptions" : {
-      "https://cdn.shopify.com/s/files/1/1173/8592/files/010-2035_A.jpg?v=1689635884" : "A dimension drawing of the ear for 4in irrigation pipe: a long sleeve with a round slotted ear under it.",
-      "https://cdn.shopify.com/s/files/1/1173/8592/products/010-2035.jpg?v=1633550444" : "A studio photograph of Modern's Ear for 4\" Irrigation Pipe, on a white background."
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/modern-ear-for-4in-irrigation-pipe-09e008142b.jpg" : "A dimension drawing of the ear for 4in irrigation pipe: a long sleeve with a round slotted ear under it.",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/modern-ear-for-4in-irrigation-pipe-2d37388df5.jpg" : "A studio photograph of Modern's Ear for 4\" Irrigation Pipe, on a white background."
     },
     "photoKinds" : {
-      "https://cdn.shopify.com/s/files/1/1173/8592/files/010-2035_A.jpg?v=1689635884" : "Spec Drawing"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/modern-ear-for-4in-irrigation-pipe-09e008142b.jpg" : "Spec Drawing"
     },
     "photoURLs" : [
-      "https://cdn.shopify.com/s/files/1/1173/8592/products/010-2035.jpg?v=1633550444",
-      "https://cdn.shopify.com/s/files/1/1173/8592/files/010-2035_A.jpg?v=1689635884"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/modern-ear-for-4in-irrigation-pipe-2d37388df5.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/modern-ear-for-4in-irrigation-pipe-09e008142b.jpg"
     ],
     "whereToGet" : {
       "checked" : "2026-12-16",
@@ -96173,11 +96574,14 @@
     "Name" : "Modern Large Trailer Hitch Adapter for Speed-Rail®",
     "WebsiteURL" : "https://modernstudio.com/products/large-trailer-hitch-adapter-for-1-1-4-speed-rail",
     "id" : "BD706ACD-77E1-4525-BEAC-2CCE18F16187",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/modern-large-trailer-hitch-adapter-for-s-bd7558a1f5.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/modern-large-trailer-hitch-adapter-for-s-ff74109a28.heic"
+    },
     "photoDescriptions" : {
-      "https://cdn.shopify.com/s/files/1/1173/8592/products/016-4035-BZ_2041fed5-8218-4a41-8cc1-a667750c8725.jpg?v=1632867076" : "A longer black trailer-hitch bar carrying several pipe receivers for 1-1/2in Speed-Rail."
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/modern-large-trailer-hitch-adapter-for-s-bd7558a1f5.jpg" : "A longer black trailer-hitch bar carrying several pipe receivers for 1-1/2in Speed-Rail."
     },
     "photoURLs" : [
-      "https://cdn.shopify.com/s/files/1/1173/8592/products/016-4035-BZ_2041fed5-8218-4a41-8cc1-a667750c8725.jpg?v=1632867076"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/modern-large-trailer-hitch-adapter-for-s-bd7558a1f5.jpg"
     ],
     "whereToGet" : {
       "checked" : "2026-12-16",
@@ -96202,16 +96606,19 @@
     "Name" : "Modern Sleeve for 4in Irrigation Pipe",
     "WebsiteURL" : "https://modernstudio.com/products/sleeve-for-4-irrigation-pipe",
     "id" : "94FDCB44-6512-4BF4-B715-842A02752F5E",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/modern-sleeve-for-4in-irrigation-pipe-810a3138c1.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/modern-sleeve-for-4in-irrigation-pipe-c8f2e6df51.heic"
+    },
     "photoDescriptions" : {
-      "https://cdn.shopify.com/s/files/1/1173/8592/files/010-2036_A.jpg?v=1689636309" : "A dimension drawing of the sleeve for 4in irrigation pipe: its length and diameter.",
-      "https://cdn.shopify.com/s/files/1/1173/8592/products/010-2036.jpg?v=1633550590" : "A studio photograph of Modern's Sleeve for 4\" Irrigation Pipe, on a white background."
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/modern-sleeve-for-4in-irrigation-pipe-810a3138c1.jpg" : "A studio photograph of Modern's Sleeve for 4\" Irrigation Pipe, on a white background.",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/modern-sleeve-for-4in-irrigation-pipe-e0d1ac850a.jpg" : "A dimension drawing of the sleeve for 4in irrigation pipe: its length and diameter."
     },
     "photoKinds" : {
-      "https://cdn.shopify.com/s/files/1/1173/8592/files/010-2036_A.jpg?v=1689636309" : "Spec Drawing"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/modern-sleeve-for-4in-irrigation-pipe-e0d1ac850a.jpg" : "Spec Drawing"
     },
     "photoURLs" : [
-      "https://cdn.shopify.com/s/files/1/1173/8592/products/010-2036.jpg?v=1633550590",
-      "https://cdn.shopify.com/s/files/1/1173/8592/files/010-2036_A.jpg?v=1689636309"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/modern-sleeve-for-4in-irrigation-pipe-810a3138c1.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/modern-sleeve-for-4in-irrigation-pipe-e0d1ac850a.jpg"
     ],
     "whereToGet" : {
       "checked" : "2026-12-16",
@@ -96236,13 +96643,17 @@
     "Name" : "Modern Small Trailer Hitch Adapter for Speed-Rail®",
     "WebsiteURL" : "https://modernstudio.com/products/small-trailer-hitch-adapter-for-1-1-4",
     "id" : "A140908F-3961-44EA-9783-B2F6775C7B3D",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/modern-small-trailer-hitch-adapter-for-s-00163660c4.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/modern-small-trailer-hitch-adapter-for-s-82247ac1d4.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/modern-small-trailer-hitch-adapter-for-s-c488a971bf.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/modern-small-trailer-hitch-adapter-for-s-239f0ecf47.heic"
+    },
     "photoDescriptions" : {
-      "https://cdn.shopify.com/s/files/1/1173/8592/files/016-4034-BZ.jpg?v=1710879260" : "A black square trailer-hitch bar carrying three pipe receivers for 1-1/2in Speed-Rail.",
-      "https://cdn.shopify.com/s/files/1/1173/8592/products/016-4033.jpg?v=1651271243" : "A black square trailer-hitch bar carrying three pipe receivers for 1-1/4in Speed-Rail."
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/modern-small-trailer-hitch-adapter-for-s-00163660c4.jpg" : "A black square trailer-hitch bar carrying three pipe receivers for 1-1/4in Speed-Rail.",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/modern-small-trailer-hitch-adapter-for-s-c488a971bf.jpg" : "A black square trailer-hitch bar carrying three pipe receivers for 1-1/2in Speed-Rail."
     },
     "photoURLs" : [
-      "https://cdn.shopify.com/s/files/1/1173/8592/products/016-4033.jpg?v=1651271243",
-      "https://cdn.shopify.com/s/files/1/1173/8592/files/016-4034-BZ.jpg?v=1710879260"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/modern-small-trailer-hitch-adapter-for-s-00163660c4.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/modern-small-trailer-hitch-adapter-for-s-c488a971bf.jpg"
     ],
     "whereToGet" : {
       "checked" : "2026-12-16",
@@ -96265,11 +96676,14 @@
     "Name" : "Modern Tee for 4in Irrigation Pipe",
     "WebsiteURL" : "https://modernstudio.com/products/tee-for-4-irrigation-pipe",
     "id" : "399C647B-10E0-45DD-8B1B-80834C6E86D7",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/modern-tee-for-4in-irrigation-pipe-ac04002710.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/modern-tee-for-4in-irrigation-pipe-42a283e1bc.heic"
+    },
     "photoDescriptions" : {
-      "https://cdn.shopify.com/s/files/1/1173/8592/products/010-2037_f965c8e9-47de-4abf-a1a2-0ca1c4f63c27.jpg?v=1633550613" : "A studio photograph of Modern's Tee for 4\" Irrigation Pipe, on a white background."
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/modern-tee-for-4in-irrigation-pipe-ac04002710.jpg" : "A studio photograph of Modern's Tee for 4\" Irrigation Pipe, on a white background."
     },
     "photoURLs" : [
-      "https://cdn.shopify.com/s/files/1/1173/8592/products/010-2037_f965c8e9-47de-4abf-a1a2-0ca1c4f63c27.jpg?v=1633550613"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/modern-tee-for-4in-irrigation-pipe-ac04002710.jpg"
     ],
     "whereToGet" : {
       "checked" : "2026-12-16",
