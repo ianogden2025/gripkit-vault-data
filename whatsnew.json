@@ -1,32 +1,45 @@
 {
   "added" : [
-
+    "4×6 Tracking Vehicle with Crane",
+    "1988 Chevy Triple Axle Camera Car",
+    "1997 H1 Hummer Insert Car",
+    "2001 Silverado Camera Car",
+    "2002 F-350 V-10 Insert Car",
+    "2007 Ford F350 Triple Axle Camera Car",
+    "2021 F-350 PowerStroke Insert Car",
+    "A-Frame",
+    "A-Frame",
+    "A-Frame",
+    "… +845 more"
   ],
   "counts" : {
-    "added" : 0,
+    "added" : 855,
     "removed" : 0,
-    "updated" : 249
+    "updated" : 58
   },
   "date" : "2026-12-16",
   "notes" : [
-
+    "Updated company: Chapman UK",
+    "Updated company: Bickers Action",
+    "Updated company: Action 99 Cars",
+    "Updated company: Cineworks"
   ],
   "removed" : [
 
   ],
-  "summary" : "Updated Monopod (Alana); Updated Arrihead 2; Updated Super Falcon II; Updated DJI Ronin 4D; Updated DJI RS 3; Updated Hand Held Bars (15mm); Updated O’Connor 2060; Updated Adjustable Wedge Plate; and 245 more",
+  "summary" : "Added 855 items: 331 in Cart Accessories, 302 in Tracking Vehicles, 104 in Heavy Duty Carts, 65 in Collapsible, 49 in Upright Trolleys, 3 in Remote Systems, 1 in Specialist Rigs; Updated MX5 Array Vehicle; Updated Mini Cooper S Plate Shot / Array Vehicle; Updated Discovery 4X4 Tracking Vehicles - Pursuit/Escort; Updated Electric Assisted Bicycle - ETV; Updated High Speed Quad; Updated Cheyenne Elite; Updated Bandit Solo; and 62 more",
   "updated" : [
-    "Monopod (Alana)",
-    "Arrihead 2",
-    "Super Falcon II",
-    "DJI Ronin 4D",
-    "DJI RS 3",
-    "Hand Held Bars (15mm)",
-    "O’Connor 2060",
-    "Adjustable Wedge Plate",
-    "Large Quick Release Plate",
-    "Universal Rolling Spider",
-    "… +239 more"
+    "MX5 Array Vehicle",
+    "Mini Cooper S Plate Shot / Array Vehicle",
+    "Discovery 4X4 Tracking Vehicles - Pursuit/Escort",
+    "Electric Assisted Bicycle - ETV",
+    "High Speed Quad",
+    "Cheyenne Elite",
+    "Bandit Solo",
+    "Panther 4X4 Elite",
+    "Audi RS4 High Speed",
+    "Air-Ride Low Loader No.1",
+    "… +48 more"
   ],
-  "version" : "v2.0.23"
+  "version" : "v2.0.24"
 }
