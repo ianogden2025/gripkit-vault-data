@@ -86,6 +86,7 @@
             "Weight",
             "Rear"
           ],
+          "modular" : true,
           "name" : "Jib Arms",
           "pro" : true,
           "symbol" : "kit.jib"
@@ -98,6 +99,7 @@
             "Riders",
             "Weight"
           ],
+          "modular" : true,
           "name" : "Fixed Arm Cranes",
           "pro" : true,
           "symbol" : "kit.fixedarmcrane"
