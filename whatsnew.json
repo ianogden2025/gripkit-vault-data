@@ -1,22 +1,42 @@
 {
   "added" : [
-
+    "Chapman Locking Swivel Seat",
+    "Chapman Rear Lift/Push Bar",
+    "Chapman Tracking Bar Extension",
+    "Cobra Battery Tray",
+    "Cobra Sand Bag Plate",
+    "Egripment Seat Extension",
+    "Egripment Seat Riser",
+    "Elemack Tipula Jib",
+    "GF-Base Dolly Pneumatic Wheel Set",
+    "Hustler IV and V Battery Tray",
+    "… +1100 more"
   ],
   "counts" : {
-    "added" : 0,
+    "added" : 1110,
     "removed" : 0,
-    "updated" : 1
+    "updated" : 229
   },
-  "date" : "2026-12-15",
+  "date" : "2026-12-16",
   "notes" : [
-
+    "Added company: CamMotion"
   ],
   "removed" : [
 
   ],
-  "summary" : "Updated Maxima; Added 18 Makers’ Names and Codes; Updated 314728; Updated 314729; Updated 314580; Updated 310147; Updated Jib Around Kit; Updated 314732",
+  "summary" : "Added 1110 items: 369 in Lighting Stands & Equipment, 220 in Camera Support, 123 in Rigging, 92 in Clamps, 79 in Specialist Rigging, 22 in Modtruss/Modulus-X, 21 in Track, 20 in Woodwork, 19 in Fluid Heads, 18 in Dolly Accessories, 18 in Sliders, 17 in Gimbal Accessories, 16 in Mobile Crane Bases, 10 in Fixed Arm Cranes, 10 in Remote Heads, 8 in Dollies, 8 in Stabilised Heads, 7 in Jib Arms, 6 in Levelling Heads, 6 in Vibration Isolators, 5 in Heavy Duty Carts, 4 in Gimbals, 4 in Remote Systems, 4 in Tracking Vehicles, 2 in Boxes & Crates, 1 in Motion Control, 1 in Telescopic Cranes; Updated Trinity 2; Updated DJI Ronin 4D; Updated DJI RS 3; Updated Mitchell Plate (male) to Modulus-X®; Updated Mitchell Plate to Modulus-X®; Updated Mitchell Riser for Modulus-X®; Updated Modulus-X® Rotary Adapter; and 230 more",
   "updated" : [
-    "Maxima"
+    "Trinity 2",
+    "DJI Ronin 4D",
+    "DJI RS 3",
+    "Mitchell Plate (male) to Modulus-X®",
+    "Mitchell Plate to Modulus-X®",
+    "Mitchell Riser for Modulus-X®",
+    "Modulus-X® Rotary Adapter",
+    "Counterweight Rod Plate for Modulus-X®",
+    "Scaffold Clamp Plate for Modulus-X®",
+    "Levelling Leg for Modulus-X®",
+    "… +219 more"
   ],
-  "version" : "v2.0.19"
+  "version" : "v2.0.20"
 }
