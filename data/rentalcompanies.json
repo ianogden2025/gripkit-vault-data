@@ -1114,5 +1114,29 @@
     "phones" : [
 
     ]
+  },
+  {
+    "AccentColor" : "000000",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/cammotion-d865b094c9.png",
+    "Name" : "CamMotion",
+    "WebsiteURL" : "https://www.cammotion.co.uk",
+    "availableItemIDs" : [
+      "265",
+      "327",
+      "328",
+      "329",
+      "38D4F949-93F1-41CD-BBFB-472383AE6D11",
+      "391DB216-7B42-44AA-8EE2-54A895EEDFFC",
+      "495",
+      "CBF89825-4181-4B48-A14A-BA07F09AEFAC"
+    ],
+    "emails" : [
+
+    ],
+    "id" : "BE87A1CF-08A4-4026-B6AF-CD40667D97FD",
+    "phones" : [
+
+    ],
+    "region" : "UK"
   }
 ]
