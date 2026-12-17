@@ -20362,7 +20362,7 @@
     ],
     "Height" : "643 mm",
     "Inside Width" : "260 mm",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-17T18:02:20.718Z",
     "Length" : "484 mm",
     "Manufacturers" : "Mo-Sys",
     "Max. Weight" : "57kg",
@@ -20387,12 +20387,8 @@
     "pdfURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/mo-sys-g30-a5d2398b83.pdf"
     ],
-    "photoKinds" : {
-      "https://www.mo-sys.com/uploads/images/uploads/product/postcards/G30-Dimention-Diagram-V1.2-for-web-product-page-v2.jpg" : "Spec Drawing"
-    },
     "photoURLs" : [
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mo-sys-g30-2548fde4cd.jpg",
-      "https://www.mo-sys.com/uploads/images/uploads/product/postcards/G30-Dimention-Diagram-V1.2-for-web-product-page-v2.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mo-sys-g30-2548fde4cd.jpg"
     ],
     "videoURLs" : [
       "https://youtu.be/HyWLxtCWyMU?list=TLGGBXFK4M7oRhAyODA5MjAyNQ"
@@ -21228,9 +21224,9 @@
       "Top flap closes with Velcro so nothing falls out",
       "Rubberised carrying handle"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-17T17:40:20.685Z",
     "Manufacturers" : "CGE Tools",
-    "Name" : "DollyMate Archetype",
+    "Name" : "DollyMate - Archetype",
     "WebsiteURL" : "https://cgetools.com/archetype",
     "id" : "453",
     "photoCutouts" : {
@@ -21260,10 +21256,10 @@
       "Stiff plastic walls keep its shape when full",
       "Works with DollyMate plates and the DollyMate top cover"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-17T17:40:14.556Z",
     "Manufacturers" : "CGE Tools",
-    "Name" : "DollyMate ToolBox",
-    "WebsiteURL" : "https://cgetools.com/toolbox",
+    "Name" : "DollyMate - ToolBox",
+    "WebsiteURL" : "https://link.amazon/B04nQxej3",
     "id" : "454",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/dollymate-toolbox-97e2b40f09.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/dollymate-toolbox-2e2f93bcd2.heic"
@@ -21291,10 +21287,10 @@
       "Room for a drink and a bottle of squeak spray",
       "Has a place for CGE’s Industry Marks"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-17T17:40:17.924Z",
     "Manufacturers" : "CGE Tools",
-    "Name" : "DollyMate MiniMate",
-    "WebsiteURL" : "https://cgetools.com/minimate",
+    "Name" : "DollyMate - MiniMate",
+    "WebsiteURL" : "https://link.amazon/B0iAwfph1",
     "id" : "455",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/dollymate-minimate-1c1097455c.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/dollymate-minimate-7680917b20.heic"
@@ -23132,36 +23128,6 @@
     "whereToGet" : {
       "checked" : "2026-12-16",
       "regions" : {
-        "UK" : "Buy"
-      }
-    }
-  },
-  {
-    "Category" : "Tools",
-    "Created Date" : "January 1, 2025 10:22 PM",
-    "DescriptionText" : "SCAN Work Gloves are durable protective gloves used in the TV and film industry to ensure safety while handling equipment and props, providing grip and preventing injuries during production activities.",
-    "Features" : [
-      "Nitrile foam palm on a nylon and spandex liner",
-      "Grip in the wet and the dry",
-      "Resist oil and grease",
-      "Sizes M to XXL (8 to 11)",
-      "EN 388: abrasion 4, cut 1, tear 3, puncture 1"
-    ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
-    "Manufacturers" : "SCAN",
-    "Name" : "Work Gloves",
-    "WebsiteURL" : "https://www.scan-safety.com/p/SCAGLONITMFM/Breathable-Nitrile-Micro-Foam-Gloves",
-    "id" : "510",
-    "photoCutouts" : {
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/work-gloves-6c30f22e66.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/work-gloves-b37fa25b6c.heic"
-    },
-    "photoURLs" : [
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/work-gloves-6c30f22e66.jpg"
-    ],
-    "whereToGet" : {
-      "checked" : "2026-12-16",
-      "regions" : {
-        "Europe" : "Buy",
         "UK" : "Buy"
       }
     }
@@ -30297,13 +30263,16 @@
       "Stop at 90°",
       "Plain hex tips, chamfered to seat in the screw"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-17T17:31:23.832Z",
     "Manufacturers" : "Bondhus",
     "Name" : "Gorilla Grip Fold-up Metric Allen Keys (3-10mm)",
     "WebsiteURL" : "https://bondhus.co.uk/products/bondhus-gorilla-grip-hex-fold-up-metric-key-set-3-10mm-hex-hf6m?pr_prod_strat=e5_desc&pr_rec_id=f8ac6a722&pr_rec_pid=8945867292998&pr_ref_pid=8945857397062&pr_seq=uniform",
     "id" : "AA7BF08A-B4CF-4698-8B27-5E1B3C29AF07",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/gorilla-grip-fold-up-metric-allen-keys-3-eff4a6767f.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/gorilla-grip-fold-up-metric-allen-keys-3-e745c8c21d.heic"
+    },
     "photoURLs" : [
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/gorilla-grip-fold-up-metric-allen-keys-3-d7e39f43d8.jpg"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/gorilla-grip-fold-up-metric-allen-keys-3-eff4a6767f.jpg"
     ],
     "whereToGet" : {
       "checked" : "2026-12-16",
@@ -31699,10 +31668,10 @@
     "Category" : "Modtruss/Modulus-X",
     "Created Date" : "2025-12-23T17:05:09.404Z",
     "DescriptionText" : "The MightyMODS ROTATOR-BRAKE from Hudson Spider is a heavy-duty rotator built around a crossed-roller bearing, with a lever-operated brake to lock it. It attaches by the universal utility hole pattern or a Mitchell mount and has four threaded studs, so part of a rig can turn smoothly and then be locked off.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-17T18:02:09.740Z",
     "Manufacturers" : "Hudson Spider",
     "Name" : "MightyMODS™ ROTATOR-BRAKE",
-    "WebsiteURL" : "https://www.hudsonspider.com/shop/p/mightymods-mod-rotator-brake-mod",
+    "WebsiteURL" : "https://www.hudsonspider.com/shop/p/rotator-bearing-with-brake",
     "id" : "E8EAD0DF-C8E9-4E12-95D2-4385D214006C",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mightymods-rotator-brake-edf6dc2b10.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/mightymods-rotator-brake-989473114c.heic"
@@ -31858,55 +31827,6 @@
       "checked" : "2026-12-16",
       "regions" : {
         "Europe" : "Buy"
-      }
-    }
-  },
-  {
-    "Category" : "Remote Systems",
-    "Controls" : "Joystick, Pedals, Smartphone App",
-    "Created Date" : "2026-02-15T11:21:43.335Z",
-    "DescriptionText" : "Developed by professional cameramen, the patented Multi Slider can be changed from a linear to a curved slider within seconds. Thanks to the innovative modular systems it can be ordered at any length and achieve almost any demanded radius.",
-    "Features" : [
-      "High Speed, ultra silent brushless motor",
-      "Custom lengths built to any length, easily shapeable on set for infinite possiblities."
-    ],
-    "Height" : "2.5in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
-    "Manufacturers" : "Waterbird",
-    "Name" : "Multi Slider XL",
-    "Operating Temperature" : "-20° to +40° C",
-    "Payload" : "15kg",
-    "Speed" : "1.4 m/s",
-    "WebsiteURL" : "https://waterbird.at/products/ms-xl/",
-    "Width" : "5.5in",
-    "id" : "F1C86370-032E-4963-96C1-931188FCB107",
-    "pdfTitles" : [
-      "Manual"
-    ],
-    "pdfTypes" : [
-      "Manual"
-    ],
-    "pdfURLs" : [
-      "https://waterbird.at/wp-content/uploads/2021/01/User_Manual_Waterbird_MSXL_v1-0.pdf"
-    ],
-    "photoCutouts" : {
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/multi-slider-xl-9d376c4d8e.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/multi-slider-xl-434b73e87b.heic",
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/multi-slider-xl-c458476c09.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/multi-slider-xl-6949e26beb.heic"
-    },
-    "photoURLs" : [
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/multi-slider-xl-9d376c4d8e.png",
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/multi-slider-xl-c458476c09.jpg",
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/multi-slider-xl-53c2eb8eea.jpg"
-    ],
-    "videoURLs" : [
-      "https://vimeo.com/268596554?fl=pl&fe=cm"
-    ],
-    "whereToGet" : {
-      "checked" : "2026-12-16",
-      "regions" : {
-        "Europe" : "Buy",
-        "North America" : "Buy",
-        "UK" : "Buy"
       }
     }
   },
@@ -79573,7 +79493,7 @@
       "Maker's code: 063-1155",
       "Measures 0.8in x 0.9in x 5.75in"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-17T11:37:50.567Z",
     "Manufacturers" : "Modern Studio Equipment",
     "Name" : "Modern Camera Wedge",
     "WebsiteURL" : "https://modernstudio.com/products/track-wedge-2-x-4-x-12-each",
@@ -79588,7 +79508,7 @@
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/modern-camera-wedge-ec739cd88a.jpg"
     ],
     "whereToGet" : {
-      "checked" : "2026-12-16",
+      "checked" : "2026-12-17",
       "regions" : {
         "North America" : "Buy",
         "UK" : "None"
@@ -123283,7 +123203,7 @@
     "Inside Length (Stationary Shelf)" : "34.50in",
     "Inside Width (Adjustable Shelves)" : "20.50in",
     "Inside Width (Stationary Shelf)" : "21.25in",
-    "Last edited time" : "2026-12-16T23:04:20.962Z",
+    "Last edited time" : "2026-12-17T18:04:21.042Z",
     "Length" : "54.50in",
     "Manufacturers" : "Studio Carts",
     "Min. Weight" : "265lb",
@@ -123292,14 +123212,14 @@
     "Width" : "30in",
     "id" : "8DD477FB-56DA-493C-ACF0-3DD6EC401F4D",
     "photoCutouts" : {
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mini-duz-all-cart-4151bf8bac.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/mini-duz-all-cart-5f39fc5f21.heic"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mini-duz-all-cart-4151bf8bac.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/mini-duz-all-cart-5f39fc5f21.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mini-duz-all-cart-6033d3c205.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/mini-duz-all-cart-2e08454e4b.heic"
     },
     "photoDescriptions" : {
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mini-duz-all-cart-4151bf8bac.jpg" : "A grey cart with combo stands and C-stands along its side and sandbags underneath.",
-      "https://studiocarts.com/wp-content/uploads/2018/04/Mini-Duz-All-5.jpg — words: 'A grey grip cart from the front: apple boxes and drawer cases on three shelves, milk crates in an end compartment, C-stands across the top and combo stands on the end.'" : "(picture)"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mini-duz-all-cart-4151bf8bac.jpg" : "A grey cart with combo stands and C-stands along its side and sandbags underneath."
     },
     "photoURLs" : [
-      "https://studiocarts.com/wp-content/uploads/2018/04/Mini-Duz-All-5.jpg — words: 'A grey grip cart from the front: apple boxes and drawer cases on three shelves, milk crates in an end compartment, C-stands across the top and combo stands on the end.'",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mini-duz-all-cart-6033d3c205.jpg",
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mini-duz-all-cart-4151bf8bac.jpg"
     ],
     "whereToGet" : {
@@ -124375,7 +124295,7 @@
       "Maker's code: CTDT01WHT01"
     ],
     "Height" : "2000mm",
-    "Last edited time" : "2026-12-16T23:04:20.962Z",
+    "Last edited time" : "2026-12-17T18:04:38.082Z",
     "Length" : "1200mm",
     "Manufacturers" : "Mule Carts",
     "Name" : "Mule Carts Cart Tent DIT",
@@ -124392,8 +124312,7 @@
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mule-carts-cart-tent-dit-5474909029.jpg",
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mule-carts-cart-tent-dit-aa46d29685.jpg",
-      "https://cdn.shopify.com/s/files/1/0564/5117/0503/files/Cart_Tent_long_1.png (first): 'Mule's DIT tent with pale grey full-length walls closed over a black Mule Utility Cart, on a white background.'"
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mule-carts-cart-tent-dit-aa46d29685.jpg"
     ],
     "whereToGet" : {
       "checked" : "2026-12-16",
@@ -126864,7 +126783,7 @@
     ],
     "Height" : "1130mm",
     "Height (Folded)" : "730mm",
-    "Last edited time" : "2026-12-16T23:04:20.962Z",
+    "Last edited time" : "2026-12-17T18:04:57.303Z",
     "Length" : "620mm",
     "Manufacturers" : "RuXXac",
     "Min. Weight" : "6.1kg",
@@ -126881,7 +126800,7 @@
       "Spec Sheet"
     ],
     "pdfURLs" : [
-      "https://img1.wsimg.com/blobby/go/9cca7ef6-06f1-4fe6-a348-d79aab772b26/downloads/Business%20XL%20V3%20-%20Data%20Sheet.pdf (Spec Sheet /  Spec Sheet)  /  https://img1.wsimg.com/blobby/go/9cca7ef6-06f1-4fe6-a348-d79aab772b26/downloads/Measures%20RuXXac%20Business%20XL%20V3.pdf (Dimensions /  Spec Sheet)"
+      "https://img1.wsimg.com/blobby/go/9cca7ef6-06f1-4fe6-a348-d79aab772b26/downloads/Business%20XL%20V3%20-%20Data%20Sheet.pdf (Spec Sheet /  Spec Sheet)  /  https://img1.wsimg.com/blobby/go/9cca7ef6-06f1-4fe6-a348-d79aab772b26/downloads/Measures%20RuXXac%20Business%20XL%20V3.pdf"
     ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/ruxxac-business-xl-b52615b576.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/ruxxac-business-xl-fffd1ba8ed.heic"
@@ -126914,7 +126833,7 @@
     ],
     "Height" : "1120mm",
     "Height (Folded)" : "740mm",
-    "Last edited time" : "2026-12-16T23:04:20.962Z",
+    "Last edited time" : "2026-12-17T18:05:43.202Z",
     "Manufacturers" : "RuXXac",
     "Min. Weight" : "6.3kg",
     "Name" : "RuXXac Cross",
@@ -126930,7 +126849,7 @@
       "Spec Sheet"
     ],
     "pdfURLs" : [
-      "https://img1.wsimg.com/blobby/go/9cca7ef6-06f1-4fe6-a348-d79aab772b26/downloads/Cross%20V3%20-%20Data%20Sheet.pdf (Spec Sheet /  Spec Sheet)  /  https://img1.wsimg.com/blobby/go/9cca7ef6-06f1-4fe6-a348-d79aab772b26/downloads/a4bd2364-8d8d-4401-8596-97ea535f2872/Measures%20RuXXac%20Cross%20V3%20cm_V2.pdf (Dimensions /  Spec Sheet)"
+      "https://img1.wsimg.com/blobby/go/9cca7ef6-06f1-4fe6-a348-d79aab772b26/downloads/a4bd2364-8d8d-4401-8596-97ea535f2872/Measures%20RuXXac%20Cross%20V3%20cm_V2.pdf"
     ],
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/ruxxac-cross-d3b8ec3dad.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/ruxxac-cross-b352df3e6f.heic"
@@ -131212,5 +131131,239 @@
         "UK" : "Buy"
       }
     }
+  },
+  {
+    "Category" : "Remote Systems",
+    "Created Date" : "2026-12-17T13:25:05.629Z",
+    "Crew Required" : [
+      "Tech"
+    ],
+    "DescriptionText" : "MS PRO mkII is a patented slider from Waterbird for straight and curved camera tracks, suited to time-lapse, nature, and product shots. Two brake levers lock the radius, and segments adjust via Allen keys or mount on tripods, whilst the control unit pairs with the app or switches to manual.",
+    "Features" : [
+      "UNC 3/8 inch mounting port on the bottom of each segment",
+      "Allen keys on all segments allow a user-defined adjustment",
+      "Motorized versions can be changed to manual control by hand – just remove the belt",
+      "Mounting orientation: Horizontal + vertical",
+      "Mounting bottom: 3/8”-16 port every 10 cm",
+      "Mounting top (carriage): 3/8”-16 screw",
+      "Working mechanism: Glide bearings on plastic tracks",
+      "Carriage material: CNC-machined aluminium, black anodized"
+    ],
+    "Last edited time" : "2026-12-17T13:27:26.891Z",
+    "Length" : "150 cm",
+    "Manufacturers" : "Waterbird",
+    "Min. Transport Required" : [
+      "Van"
+    ],
+    "Min. Weight" : "3.8 kg",
+    "Name" : "MS PRO mkII",
+    "Operating Temperature" : "-20 to +40 °C",
+    "Payload (Horizontal)" : "3.6 kg",
+    "Speed" : "5 cm/sec (1.9 in/sec)",
+    "Travel" : "90 cm",
+    "WebsiteURL" : "https://waterbird.at/ms-pro/",
+    "id" : "129911AC-A130-4DE9-9CBB-3CF67739358B",
+    "pdfTitles" : [
+      "Manual",
+      "Manual",
+      "Quick setup guide",
+      "Slider comparison"
+    ],
+    "pdfTypes" : [
+      "Manual",
+      "Manual",
+      "Quick setup guide",
+      "Slider comparison"
+    ],
+    "pdfURLs" : [
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/ms-pro-mkii-49a52a8f49.pdf",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/ms-pro-mkii-f88270cd5f.pdf",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/ms-pro-mkii-0333e7e55a.pdf",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/ms-pro-mkii-c6dd17c6b8.pdf"
+    ],
+    "photoURLs" : [
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/ms-pro-mkii-0a36f61432.jpg"
+    ]
+  },
+  {
+    "Category" : "Remote Systems",
+    "Created Date" : "2026-12-17T13:25:40.834Z",
+    "Crew Required" : [
+      "Tech"
+    ],
+    "DescriptionText" : "The MS Swift is a Waterbird motion control kit combining a high-speed, whisper-quiet BLDC servo motor and advanced control for tasks like interviews, webcasts, and automated photo booths. It uses ball-bearing carriage gliding and bends for travel, with SL or SE variants offering wired DMX, app, or Ethernet integration.",
+    "Features" : [
+      "Mounting bottom: 3/8”-16 port every 10 cm",
+      "Mounting top (carriage): 3/8”-16 screw",
+      "Carriage material: CNC-machined aluminium, black anodized",
+      "Working mechanism: Non-friction ball bearings on composite plastic tracks"
+    ],
+    "Last edited time" : "2026-12-17T18:09:59.418Z",
+    "Manufacturers" : "Waterbird",
+    "Min. Transport Required" : [
+      "Van"
+    ],
+    "Min. Weight" : "3.5 kg",
+    "Name" : "MS Swift",
+    "Operating Temperature" : "-20 to +40 °C",
+    "Payload (Horizontal)" : "4.5 kg",
+    "Speed" : "1 m/sec (3 fps)",
+    "Travel" : "120 cm",
+    "WebsiteURL" : "https://waterbird.at/ms-swift/",
+    "id" : "AE73F495-EDBF-4351-BB7D-7A00A16A12C9",
+    "pdfTitles" : [
+      "Manual"
+    ],
+    "pdfTypes" : [
+      "Manual"
+    ],
+    "pdfURLs" : [
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/ms-swift-b82ede23d0.pdf"
+    ],
+    "photoURLs" : [
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/ms-swift-a881664bf8.jpg"
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-17",
+      "regions" : {
+        "UK" : "Hire"
+      }
+    }
+  },
+  {
+    "Category" : "Remote Systems",
+    "Created Date" : "2026-12-17T13:26:36.887Z",
+    "Crew Required" : [
+      "Tech"
+    ],
+    "DescriptionText" : "MS XL mkII.2 is a bendable, modular motion control system from Waterbird, combining track segments and a brushless DC servo motor for quiet, fast movement. It mounts upright or upside-down on tripods, using the XL Motion Controller for integration with camera setups. The rails roll up for transport and extend via added segments.",
+    "Features" : [
+      "3/8″-16 mounting port on the bottom of each segment for tripod mounting",
+      "Motorized MS XL Leg 1 adds a vertical axis to your MS XL / PanaTrack system",
+      "Mounting bottom: 3/8”-16 port every 15 cm",
+      "Mounting top (carriage): 3/8”-16 screw",
+      "Power input: 24–36 Vdc",
+      "Motorised carriage with XL Motion Controller V2",
+      "B-Mount battery plate",
+      "Cable holder"
+    ],
+    "Height" : "80 mm",
+    "Last edited time" : "2026-12-17T13:27:26.891Z",
+    "Length" : "227 mm",
+    "Manufacturers" : "Waterbird",
+    "Min. Transport Required" : [
+      "Van"
+    ],
+    "Min. Weight" : "17 kg",
+    "Name" : "MS XL mkII.2",
+    "Operating Temperature" : "-20 to +40 °C",
+    "Payload" : "25 kg",
+    "Payload (Horizontal)" : "25 kg",
+    "Speed" : "1.4 m/sec (4.6 fps)",
+    "Track Length" : "200 cm",
+    "Travel" : "160 cm",
+    "WebsiteURL" : "https://waterbird.at/ms-xl/",
+    "Width" : "190 mm",
+    "id" : "1EF8B9EC-2A5C-46A1-9A5A-860583FB28A5",
+    "pdfTitles" : [
+      "Manual",
+      "Manual",
+      "Setup guide"
+    ],
+    "pdfTypes" : [
+      "Manual",
+      "Manual",
+      "Setup guide"
+    ],
+    "pdfURLs" : [
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/ms-xl-mkii-2-e713e2c38c.pdf",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/ms-xl-mkii-2-0be181ed02.pdf",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/ms-xl-mkii-2-5e12693e26.pdf"
+    ],
+    "photoURLs" : [
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/ms-xl-mkii-2-8c7f6cc707.jpg"
+    ]
+  },
+  {
+    "Category" : "Tools",
+    "Created Date" : "2026-12-17T17:24:59.077Z",
+    "DescriptionText" : "Nerrad Tools NTSWS4 Super Wide Stubby Wrench Jaw, Black, 54 mm is a tool jaw. It is used for gripping and turning fittings, functioning as a stubby wrench component with a wide jaw.",
+    "Features" : [
+      "CRV construction",
+      "Stubby handle"
+    ],
+    "Last edited time" : "2026-12-17T17:24:59.077Z",
+    "Length" : "54 mm",
+    "Manufacturers" : "Super Wide Stubby Wrench Jaw : Amazon.co.uk: DIY & Tools",
+    "Min. Weight" : "0.45kg",
+    "Name" : "Nerrad Tools NTSWS4 Super Wide Stubby Wrench Jaw, Black, 54 mm",
+    "WebsiteURL" : "https://www.amazon.co.uk/dp/B079NCYNNP?linkCode=sl2&tag=gripkitvault-21&linkId=30fad630a2bf07162333fc0ffd4b289d&gaOptInStatus=true&ascsubtag=srctok-5a9c3cb19227b2c6&btn_type=ss&btn_ref=srctok-5a9c3cb19227b2c6",
+    "id" : "BA435E36-E447-4D51-9C96-082976FDB191",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/nerrad-tools-ntsws4-super-wide-stubby-wr-09b95cd239.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/nerrad-tools-ntsws4-super-wide-stubby-wr-9e2abd04e0.heic"
+    },
+    "photoURLs" : [
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/nerrad-tools-ntsws4-super-wide-stubby-wr-09b95cd239.jpg"
+    ]
+  },
+  {
+    "Category" : "Consumables",
+    "Created Date" : "2026-12-17T17:26:54.718Z",
+    "DescriptionText" : "KAYGO Safety Work Gloves MicroFoam Nitrile Coated are seamless knit nylon liner gloves coated in microfoam nitrile. They provide a non-slip grip in oily conditions and high dexterity, intended for warehouse, automotive, and DIY work.",
+    "Features" : [
+      "Abrasion Resistant",
+      "Palm Coated",
+      "Rubberized Cuff"
+    ],
+    "Last edited time" : "2026-12-17T17:26:54.718Z",
+    "Manufacturers" : "Kaygo",
+    "Name" : "Safety Work Gloves",
+    "WebsiteURL" : "https://www.amazon.co.uk/dp/B0D95HN9CL?th=1&linkCode=sl2&tag=gripkitvault-21&linkId=e95604e983ce9251a6e2c9cf81509469&gaOptInStatus=true&ascsubtag=srctok-40521777f3e9d706&btn_type=ss&btn_ref=srctok-40521777f3e9d706",
+    "id" : "4DBC2AC7-589F-4E57-93A0-393862FA4F44",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/safety-work-gloves-e90fd174d0.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/safety-work-gloves-70f7fcc438.heic"
+    },
+    "photoURLs" : [
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/safety-work-gloves-e90fd174d0.jpg"
+    ]
+  },
+  {
+    "Category" : "Tools",
+    "Created Date" : "2026-12-17T17:38:13.285Z",
+    "DescriptionText" : "DollyMate Plate (Frontbox Plate) is a tool listed for purchase, with the manufacturer's own page noting that imported variants may differ from local stock regarding fit and labelling. The supplied information covers terms and delivery rather than the plate's physical construction or use on set.",
+    "Features" : [
+      "Compatible with MiniMate, ToolBox, and CaseyCup DollyMates",
+      "Enclosure Material: Alloy Steel"
+    ],
+    "Height" : "7.6 cm",
+    "Last edited time" : "2026-12-17T17:39:17.993Z",
+    "Manufacturers" : "CGE Tools",
+    "Min. Weight" : "1.09 kg",
+    "Name" : "DollyMate Plate (Frontbox Plate)",
+    "WebsiteURL" : "https://www.amazon.co.uk/Generic-DollyMate-Plate-Frontbox/dp/B0BSP6GZC4?dib=eyJ2IjoiMSJ9.6QDWQ-Dajhdv1DFnUlQJcg0C2MwpjWdUHd99Fl97jWn-sWIl6T05pximO_EvXtMXVJvjzccYAc2ZeiU1V2IPjz1rIigh1LIRaSUxKiUCoauZme8dA_Eld6ObfdBO2lxQD_wh4Yy1jjxrQL-dzYtNY5i5VsWAAXFUNcK_JTDQ1L7XCij7uzMZzIN12Ovk3aT2Sr8NWscfC0iW-2R_66m3UYwScyQuj0cPzvak1uc-xlzdESwAWPDMcwLX71YsX64y9hOJk5Zn6kiKnUVHAV3_1yJwVg_eKznLqVepJ0w86Ic.qpmsJw65K4D41Zfcl24D6jy-jy9am5EB257BDvs_shw&dib_tag=se&keywords=cge+tools&qid=1797528955&sr=8-16&linkCode=sl2&tag=gripkitvault-21&linkId=e0a81766e659a4cc374296bc1e484d83&gaOptInStatus=true&ascsubtag=srctok-0c15e471d303bfd4&btn_type=ss&btn_ref=srctok-0c15e471d303bfd4",
+    "id" : "70FEBB0F-9038-4BF2-96B0-26601FE6A257",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/dollymate-plate-frontbox-plate-e8f8d85360.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/dollymate-plate-frontbox-plate-16b17e1365.heic"
+    },
+    "photoURLs" : [
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/dollymate-plate-frontbox-plate-e8f8d85360.jpg"
+    ]
+  },
+  {
+    "Category" : "Tools",
+    "Created Date" : "2026-12-17T17:39:11.104Z",
+    "DescriptionText" : "DollyMate - CaseyCup (Black, Regular) is a tool from the maker's range, shown in the photos as a black cup component. We use it to fit and secure dolly parts, with imported variants sometimes differing from local stock in fit and labelling.",
+    "Last edited time" : "2026-12-17T17:39:11.104Z",
+    "Manufacturers" : "CGE Tools",
+    "Min. Weight" : "0.136kg",
+    "Name" : "DollyMate - CaseyCup (Black, Regular)",
+    "WebsiteURL" : "https://www.amazon.co.uk/DollyMate-CaseyCup-Limited-2-Regular/dp/B0GTRY4F1N?dib=eyJ2IjoiMSJ9.6QDWQ-Dajhdv1DFnUlQJcg0C2MwpjWdUHd99Fl97jWn-sWIl6T05pximO_EvXtMXVJvjzccYAc2ZeiU1V2IPjz1rIigh1LIRaSUxKiUCoauZme8dA_Eld6ObfdBO2lxQD_wh4Yy1jjxrQL-dzYtNY5i5VsWAAXFUNcK_JTDQ1L7XCij7uzMZzIN12Ovk3aT2Sr8NWscfC0iW-2R_66m3UYwScyQuj0cPzvak1uc-xlzdESwAWPDMcwLX71YsX64y9hOJk5Zn6kiKnUVHAV3_1yJwVg_eKznLqVepJ0w86Ic.qpmsJw65K4D41Zfcl24D6jy-jy9am5EB257BDvs_shw&dib_tag=se&keywords=cge%2Btools&qid=1797528955&sr=8-8&ufe=app_do%3Aamzn1.fos.86d93ebb-3483-421a-a6d2-ad6811793efa&th=1&linkCode=sl2&tag=gripkitvault-21&linkId=93b764ec49bcc10e85bafd92dc36f5bf&gaOptInStatus=true&ascsubtag=srctok-37eb0b5695a1709e&btn_type=ss&btn_ref=srctok-37eb0b5695a1709e",
+    "id" : "1186871A-6012-46EA-B94C-D3739F629DBD",
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/dollymate-caseycup-black-regular-53ea83fc6b.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/dollymate-caseycup-black-regular-a2d5bfaecd.heic"
+    },
+    "photoURLs" : [
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/dollymate-caseycup-black-regular-53ea83fc6b.jpg"
+    ]
   }
 ]
