@@ -5,18 +5,19 @@
   "counts" : {
     "added" : 0,
     "removed" : 0,
-    "updated" : 0
+    "updated" : 2
   },
   "date" : "2026-12-17",
   "notes" : [
-
+    "Updated company: Sunbelt Rentals"
   ],
   "removed" : [
 
   ],
-  "summary" : "Added 368 Makers’ Names and Codes; Updated StarterTrack; Updated run-up",
+  "summary" : "Updated Titan LTB; Updated Tesla Model Y with U-Crane Mini Accessories; Updated Sunbelt Rentals; Added 368 Makers’ Names and Codes; Updated StarterTrack; Updated run-up",
   "updated" : [
-
+    "Titan LTB",
+    "Tesla Model Y with U-Crane Mini Accessories"
   ],
-  "version" : "v2.0.26"
+  "version" : "v2.0.27"
 }
