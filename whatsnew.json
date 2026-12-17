@@ -1,23 +1,39 @@
 {
   "added" : [
-
+    "MS PRO mkII",
+    "MS Swift",
+    "MS XL mkII.2",
+    "Nerrad Tools NTSWS4 Super Wide Stubby Wrench Jaw, Black, 54 mm",
+    "Safety Work Gloves",
+    "DollyMate Plate (Frontbox Plate)",
+    "DollyMate - CaseyCup (Black, Regular)"
   ],
   "counts" : {
-    "added" : 0,
-    "removed" : 0,
-    "updated" : 2
+    "added" : 7,
+    "removed" : 2,
+    "updated" : 11
   },
   "date" : "2026-12-17",
   "notes" : [
-    "Updated company: Sunbelt Rentals"
+    "Updated company: Camera Revolution"
   ],
   "removed" : [
-
+    "Work Gloves",
+    "Multi Slider XL"
   ],
-  "summary" : "Updated Titan LTB; Updated Tesla Model Y with U-Crane Mini Accessories; Updated Sunbelt Rentals; Added 368 Makers’ Names and Codes; Updated StarterTrack; Updated run-up",
+  "summary" : "Updated Mo-Sys G30; Updated DollyMate - Archetype; Updated DollyMate - ToolBox; Updated DollyMate - MiniMate; Updated Gorilla Grip Fold-up Metric Allen Keys (3-10mm); Updated MightyMODS™ ROTATOR-BRAKE; Updated Modern Camera Wedge; Updated Mini Duz-All Cart; and 16 more",
   "updated" : [
-    "Titan LTB",
-    "Tesla Model Y with U-Crane Mini Accessories"
+    "Mo-Sys G30",
+    "DollyMate - Archetype",
+    "DollyMate - ToolBox",
+    "DollyMate - MiniMate",
+    "Gorilla Grip Fold-up Metric Allen Keys (3-10mm)",
+    "MightyMODS™ ROTATOR-BRAKE",
+    "Modern Camera Wedge",
+    "Mini Duz-All Cart",
+    "Mule Carts Cart Tent DIT",
+    "RuXXac Business XL",
+    "… +1 more"
   ],
-  "version" : "v2.0.27"
+  "version" : "v2.0.28"
 }
