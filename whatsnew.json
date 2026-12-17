@@ -1,45 +1,31 @@
 {
   "added" : [
-    "4×6 Tracking Vehicle with Crane",
-    "1988 Chevy Triple Axle Camera Car",
-    "1997 H1 Hummer Insert Car",
-    "2001 Silverado Camera Car",
-    "2002 F-350 V-10 Insert Car",
-    "2007 Ford F350 Triple Axle Camera Car",
-    "2021 F-350 PowerStroke Insert Car",
-    "A-Frame",
-    "A-Frame",
-    "A-Frame",
-    "… +845 more"
+
   ],
   "counts" : {
-    "added" : 855,
+    "added" : 0,
     "removed" : 0,
-    "updated" : 58
+    "updated" : 0
   },
-  "date" : "2026-12-16",
+  "date" : "2026-12-17",
   "notes" : [
-    "Updated company: Chapman UK",
-    "Updated company: Bickers Action",
-    "Updated company: Action 99 Cars",
-    "Updated company: Cineworks"
+    "Updated company: Panavision",
+    "Updated company: Optical Support",
+    "Updated company: Sunbelt Rentals",
+    "Updated company: Arri Rental",
+    "Updated company: Camera Revolution",
+    "Updated company: One Stop Films",
+    "Updated company: Shoot Blue",
+    "Updated company: No Drama",
+    "Updated company: HI10",
+    "Updated company: CamMotion"
   ],
   "removed" : [
 
   ],
-  "summary" : "Added 855 items: 331 in Cart Accessories, 302 in Tracking Vehicles, 104 in Heavy Duty Carts, 65 in Collapsible, 49 in Upright Trolleys, 3 in Remote Systems, 1 in Specialist Rigs; Updated MX5 Array Vehicle; Updated Mini Cooper S Plate Shot / Array Vehicle; Updated Discovery 4X4 Tracking Vehicles - Pursuit/Escort; Updated Electric Assisted Bicycle - ETV; Updated High Speed Quad; Updated Cheyenne Elite; Updated Bandit Solo; and 62 more",
+  "summary" : "Updated Panavision; Updated Optical Support; Updated Sunbelt Rentals; Updated Arri Rental; Updated Camera Revolution; Updated One Stop Films; Updated Shoot Blue; Updated No Drama; and 5 more",
   "updated" : [
-    "MX5 Array Vehicle",
-    "Mini Cooper S Plate Shot / Array Vehicle",
-    "Discovery 4X4 Tracking Vehicles - Pursuit/Escort",
-    "Electric Assisted Bicycle - ETV",
-    "High Speed Quad",
-    "Cheyenne Elite",
-    "Bandit Solo",
-    "Panther 4X4 Elite",
-    "Audi RS4 High Speed",
-    "Air-Ride Low Loader No.1",
-    "… +48 more"
+
   ],
-  "version" : "v2.0.24"
+  "version" : "v2.0.25"
 }
