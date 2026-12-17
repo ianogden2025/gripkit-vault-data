@@ -9,23 +9,14 @@
   },
   "date" : "2026-12-17",
   "notes" : [
-    "Updated company: Panavision",
-    "Updated company: Optical Support",
-    "Updated company: Sunbelt Rentals",
-    "Updated company: Arri Rental",
-    "Updated company: Camera Revolution",
-    "Updated company: One Stop Films",
-    "Updated company: Shoot Blue",
-    "Updated company: No Drama",
-    "Updated company: HI10",
-    "Updated company: CamMotion"
+
   ],
   "removed" : [
 
   ],
-  "summary" : "Updated Panavision; Updated Optical Support; Updated Sunbelt Rentals; Updated Arri Rental; Updated Camera Revolution; Updated One Stop Films; Updated Shoot Blue; Updated No Drama; and 5 more",
+  "summary" : "Added 368 Makers’ Names and Codes; Updated StarterTrack; Updated run-up",
   "updated" : [
 
   ],
-  "version" : "v2.0.25"
+  "version" : "v2.0.26"
 }
