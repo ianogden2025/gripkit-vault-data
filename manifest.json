@@ -1,60 +1,60 @@
 {
-  "commit" : "fe2a899780b23dd2f7934caabc371179a2e8a7a1",
+  "commit" : "82e3d99d72ba546594bae42079d45abef2f656c0",
   "currentTag" : "v2.0.0",
-  "dataVersion" : "v2.0.30",
+  "dataVersion" : "v2.0.31",
   "files" : [
     {
       "name" : "items",
       "path" : "data/items.json",
       "schemaVersion" : 1,
-      "sha256" : "bdfe9a46f5ae8a1f02caec12c70faa17013df73350634f11722f332514d28422",
-      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@fe2a899780b23dd2f7934caabc371179a2e8a7a1/data/items.json"
+      "sha256" : "0f11917085645a385b6d12ce86c180a2c1325eaf7536872cec84c3ccd0a62018",
+      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@82e3d99d72ba546594bae42079d45abef2f656c0/data/items.json"
     },
     {
       "name" : "rentalcompanies",
       "path" : "data/rentalcompanies.json",
       "schemaVersion" : 1,
-      "sha256" : "310b2c75b96cc4fd647b5d0e60e276cca0ab03e7d9b55e02706561f39daaab80",
-      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@fe2a899780b23dd2f7934caabc371179a2e8a7a1/data/rentalcompanies.json"
+      "sha256" : "00521e067299f530d2fd957bbb39e6ee1c36472e5341830cb013c05e09f146ec",
+      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@82e3d99d72ba546594bae42079d45abef2f656c0/data/rentalcompanies.json"
     },
     {
       "name" : "guide",
       "path" : "data/guide.json",
       "schemaVersion" : 1,
-      "sha256" : "9965c845f35323fe75147b420048edcfb4346a1771aa104b66e3ff08e2597e97",
-      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@fe2a899780b23dd2f7934caabc371179a2e8a7a1/data/guide.json"
+      "sha256" : "ac70b9cbc90459468eb33f073b05e2c4d86c5efeb3de391322af929e9247876d",
+      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@82e3d99d72ba546594bae42079d45abef2f656c0/data/guide.json"
     },
     {
       "name" : "shelves",
       "path" : "data/shelves.json",
       "schemaVersion" : 1,
       "sha256" : "07159457ad7e98aec46e645b962e0a5d1062cb5e7fd23587449e27536e14519f",
-      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@fe2a899780b23dd2f7934caabc371179a2e8a7a1/data/shelves.json"
+      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@82e3d99d72ba546594bae42079d45abef2f656c0/data/shelves.json"
     },
     {
       "name" : "searchtags",
       "path" : "data/searchtags.json",
       "schemaVersion" : 1,
       "sha256" : "fd0b854210241387e48dc6ed41328bc9141eab413675d5af7380852e43c63943",
-      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@fe2a899780b23dd2f7934caabc371179a2e8a7a1/data/searchtags.json"
+      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@82e3d99d72ba546594bae42079d45abef2f656c0/data/searchtags.json"
     },
     {
       "name" : "brands",
       "path" : "data/brands.json",
       "schemaVersion" : 1,
-      "sha256" : "d9bffc624ce677fca8faf673fa3d351c3a9071977f9413b4172589c2a7c7a66e",
-      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@fe2a899780b23dd2f7934caabc371179a2e8a7a1/data/brands.json"
+      "sha256" : "180303ca77b2241498746b1d5937a0034873ca47cdb6b2243c339cf1bd40b2d7",
+      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@82e3d99d72ba546594bae42079d45abef2f656c0/data/brands.json"
     },
     {
       "name" : "shops",
       "path" : "data/shops.json",
       "schemaVersion" : 1,
-      "sha256" : "ae9698ea19f0056207f372b0a97633208a04f67d69c6c56ddde15543d585c9cb",
-      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@fe2a899780b23dd2f7934caabc371179a2e8a7a1/data/shops.json"
+      "sha256" : "1a8ac58d60e6a567b9f8cef594c87b549f9b05ca03794517bef0d5aab5b8c075",
+      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@82e3d99d72ba546594bae42079d45abef2f656c0/data/shops.json"
     }
   ],
-  "lastUpdated" : "2026-12-18T11:43:25Z",
+  "lastUpdated" : "2026-12-18T15:45:43Z",
   "manifestVersion" : 1,
-  "whatsNewSHA256" : "8f5f418dcc7c25414cfa54b24a724b38325f77dbf9278c58b4e62cde9e7af384",
-  "whatsNewURL" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@fe2a899780b23dd2f7934caabc371179a2e8a7a1/whatsnew.json"
+  "whatsNewSHA256" : "17c6d6260d06024ca7ba25bc629aa7a73e7462836ca05e9b68ff7d6e72730278",
+  "whatsNewURL" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@82e3d99d72ba546594bae42079d45abef2f656c0/whatsnew.json"
 }
