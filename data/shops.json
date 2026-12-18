@@ -468,14 +468,14 @@
     ]
   },
   {
-    "AccentColor" : "ffffff",
+    "AccentColor" : "000000",
     "Address" : "Flints, Unit 2 Newtons Court, Crossways Business Park, Dartford, DA2 6QL",
     "ContactEmail" : "sales@flints.co.uk",
-    "LogoURL" : "",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/flints-aa2d19efed.jpg",
     "Name" : "Flints",
     "Notes" : "A theatre chandler near Dartford with a trade counter, supplying scenic paints, tools, hardware and rigging to theatre and film art departments.",
     "PhoneNumber" : "+44 (0) 20 7703 9786",
-    "TextColor" : "000000",
+    "TextColor" : "FBFFFF",
     "WebsiteURL" : "https://www.flints.co.uk/",
     "checked" : "2026-12-18",
     "emails" : [

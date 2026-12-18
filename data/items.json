@@ -2115,11 +2115,13 @@
       "Moves around the stage on a hydraulic rail",
       "Takes moves planned in Maya"
     ],
+    "Fulcrum Height" : "2.6m",
     "Fulcrum to Long End" : "9.73 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "4.8 m",
     "Manufacturers" : "Mark Roberts Motion Control",
-    "Max. Lens Height" : "9.35 m",
+    "Max. Height" : "9.35m",
+    "Max. Lens Height" : "9m",
     "Max. Track Length" : "18 m",
     "Min. Lens Height" : "0.25 m",
     "Min. Weight" : "3572 kg",
@@ -2169,9 +2171,10 @@
       "Runs on any length of track, in 3 m sections",
       "Sets up in 1.5 hours"
     ],
-    "Fulcrum to Long End" : "9.06 m",
-    "Fulcrum to Short End" : "2.16 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Fulcrum Height" : "1.7m",
+    "Fulcrum to Long End" : "8.51m",
+    "Fulcrum to Short End" : "1.61m",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length (With Head)" : "4.84 m",
     "Length (Without Head)" : "4.2 m",
     "Manufacturers" : "Mark Roberts Motion Control",
@@ -2346,8 +2349,9 @@
       "Runs on 110 to 240 V mains, or a 6.5 kVA generator",
       "Moves come from, and go back to, 3D and CGI software"
     ],
+    "Fulcrum Height" : "1.5m",
     "Fulcrum to Long End" : "3.09 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Mark Roberts Motion Control",
     "Max. Lens Height" : "4.1 m",
     "Max. Lens Height (Long Arm)" : "6 m",
@@ -2406,8 +2410,9 @@
       "Needs three-phase 380 V, or an 8 kVA generator",
       "Sends its position live to Unreal Engine"
     ],
+    "Fulcrum Height" : "1.5m",
     "Fulcrum to Long End" : "6.1 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Mark Roberts Motion Control",
     "Max. Lens Height" : "6.1 m",
     "Max. Weight" : "1456 kg",
@@ -2442,6 +2447,7 @@
     "versions" : {
       "Long Arm" : {
         "figures" : {
+          "Fulcrum Height" : "1.5m",
           "Fulcrum to Long End" : "6.1 m",
           "Max. Lens Height" : "6.1 m",
           "Max. Weight" : "1456 kg",
@@ -2483,8 +2489,9 @@
       "Can move a model instead of a camera",
       "May need counterweights, depending on shot and track"
     ],
+    "Fulcrum Height" : "1.05m",
     "Fulcrum to Long End" : "1.5 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Mark Roberts Motion Control",
     "Max. Lens Height" : "2.5 m",
     "Min. Lens Height" : "0 m",
@@ -2544,8 +2551,9 @@
       "Can move a model instead of a camera",
       "May need counterweights, depending on shot and track"
     ],
+    "Fulcrum Height" : "1.5m",
     "Fulcrum to Long End" : "2 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Mark Roberts Motion Control",
     "Max. Lens Height" : "3.5 m",
     "Min. Lens Height" : "0 m",
@@ -2599,8 +2607,9 @@
       "Sets up in under an hour",
       "An extra head adds its own pan, tilt and roll"
     ],
+    "Fulcrum Height" : "1.4m",
     "Fulcrum to Long End" : "3.2 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Mark Roberts Motion Control",
     "Max. Lens Height (Overslung)" : "4.3m",
     "Min. Lens Height" : "-1.3 m",
@@ -2660,8 +2669,9 @@
       "Arm weighs 66 kg, and its base 47 kg",
       "Track is 61 cm wide, or 116 cm with stabilisers"
     ],
+    "Fulcrum Height" : "1.3m",
     "Fulcrum to Long End" : "1.75 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Mark Roberts Motion Control",
     "Max. Lens Height (On Track)" : "3.2 m",
     "Min. Lens Height" : "0 m",
@@ -3095,12 +3105,14 @@
     "Fulcrum to Long End" : "10.5 m",
     "Fulcrum to Rear" : "2.4 m",
     "Height" : "1.95 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "4.45 m",
     "Manufacturers" : "MovieBird",
+    "Max. Fulcrum Height" : "2.05m",
     "Max. Lens Height (Overslung)" : "9.8 m",
     "Max. Lens Height (Underslung)" : "8.8 m",
     "Max. Weight" : "1880 kg",
+    "Min. Fulcrum Height" : "1.6m",
     "Name" : "MB35",
     "Payload" : "80 kg",
     "Speed" : "2.05 m/s",
@@ -3160,12 +3172,14 @@
     "Fulcrum to Rear" : "6ft 6in",
     "Fulcrum to Short End" : "4ft 8in",
     "Height" : "6ft 3in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "11ft 3in",
     "Manufacturers" : "MovieBird",
+    "Max. Fulcrum Height" : "2.06m",
     "Max. Lens Height (Overslung)" : "6.4 m",
     "Max. Lens Height (Underslung)" : "5.4 m",
     "Max. Weight" : "700kg",
+    "Min. Fulcrum Height" : "1.66m",
     "Min. Weight" : "210kg",
     "Name" : "MB17",
     "Other Requirements" : [
@@ -4777,8 +4791,9 @@
       "Arm is under 12 in square",
       "Cable system is mandatory on every manned build, and on the builds marked for it"
     ],
+    "Fulcrum Height" : "7ft 4in",
     "Fulcrum to Long End" : "38ft 4in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Max. Lens Height (Underslung)" : "37ft 4in",
     "Max. Weight" : "3704lb",
@@ -4809,6 +4824,7 @@
     "versions" : {
       "Configuration 1" : {
         "figures" : {
+          "Fulcrum Height" : "4ft",
           "Fulcrum to Long End" : "4ft 9in",
           "Max. Lens Height (Underslung)" : "7ft 5in",
           "Max. Weight" : "1555lb",
@@ -4819,6 +4835,7 @@
       },
       "Configuration 10" : {
         "figures" : {
+          "Fulcrum Height" : "3ft 2in",
           "Fulcrum to Long End" : "19ft",
           "Max. Lens Height (Underslung)" : "16ft 6in",
           "Max. Weight" : "1889lb",
@@ -4829,6 +4846,7 @@
       },
       "Configuration 11" : {
         "figures" : {
+          "Fulcrum Height" : "4ft",
           "Fulcrum to Long End" : "9ft 2in",
           "Max. Lens Height (Underslung)" : "10ft 8in",
           "Max. Weight" : "2309lb",
@@ -4839,6 +4857,7 @@
       },
       "Configuration 12" : {
         "figures" : {
+          "Fulcrum Height" : "4ft",
           "Fulcrum to Long End" : "13ft 10in",
           "Max. Lens Height (Underslung)" : "14ft 1in",
           "Max. Weight" : "2070lb",
@@ -4849,6 +4868,7 @@
       },
       "Configuration 13" : {
         "figures" : {
+          "Fulcrum Height" : "4ft",
           "Fulcrum to Long End" : "18ft 5in",
           "Max. Lens Height (Underslung)" : "17ft 4in",
           "Max. Weight" : "1974lb",
@@ -4859,6 +4879,7 @@
       },
       "Configuration 14" : {
         "figures" : {
+          "Fulcrum Height" : "5ft 3in",
           "Fulcrum to Long End" : "7ft 3in",
           "Max. Lens Height (Underslung)" : "10ft 8in",
           "Max. Weight" : "2108lb",
@@ -4869,6 +4890,7 @@
       },
       "Configuration 15" : {
         "figures" : {
+          "Fulcrum Height" : "5ft 3in",
           "Fulcrum to Long End" : "8ft 11in",
           "Max. Lens Height (Underslung)" : "12ft",
           "Max. Weight" : "2305lb",
@@ -4879,6 +4901,7 @@
       },
       "Configuration 16" : {
         "figures" : {
+          "Fulcrum Height" : "5ft 3in",
           "Fulcrum to Long End" : "13ft 4in",
           "Max. Lens Height (Underslung)" : "15ft 4in",
           "Max. Weight" : "2243lb",
@@ -4889,6 +4912,7 @@
       },
       "Configuration 17" : {
         "figures" : {
+          "Fulcrum Height" : "5ft 3in",
           "Fulcrum to Long End" : "16ft 2in",
           "Max. Lens Height (Underslung)" : "17ft 4in",
           "Max. Weight" : "2165lb",
@@ -4899,6 +4923,7 @@
       },
       "Configuration 18" : {
         "figures" : {
+          "Fulcrum Height" : "5ft 3in",
           "Fulcrum to Long End" : "20ft 8in",
           "Max. Lens Height (Underslung)" : "20ft 8in",
           "Max. Weight" : "2067lb",
@@ -4909,6 +4934,7 @@
       },
       "Configuration 19" : {
         "figures" : {
+          "Fulcrum Height" : "5ft 3in",
           "Fulcrum to Long End" : "22ft 3in",
           "Max. Lens Height (Underslung)" : "22ft",
           "Max. Weight" : "2014lb",
@@ -4919,6 +4945,7 @@
       },
       "Configuration 2" : {
         "figures" : {
+          "Fulcrum Height" : "4ft",
           "Fulcrum to Long End" : "7ft 9in",
           "Max. Lens Height (Underslung)" : "9ft 5in",
           "Max. Weight" : "1298lb",
@@ -4929,6 +4956,7 @@
       },
       "Configuration 20" : {
         "figures" : {
+          "Fulcrum Height" : "6ft 1in",
           "Fulcrum to Long End" : "8ft 10in",
           "Max. Lens Height (Underslung)" : "12ft 10in",
           "Max. Weight" : "2190lb",
@@ -4939,6 +4967,7 @@
       },
       "Configuration 21" : {
         "figures" : {
+          "Fulcrum Height" : "6ft 1in",
           "Fulcrum to Long End" : "11ft 7in",
           "Max. Lens Height (Underslung)" : "14ft 11in",
           "Max. Weight" : "2504lb",
@@ -4949,6 +4978,7 @@
       },
       "Configuration 22" : {
         "figures" : {
+          "Fulcrum Height" : "6ft 1in",
           "Fulcrum to Long End" : "13ft 2in",
           "Max. Lens Height (Underslung)" : "16ft 2in",
           "Max. Weight" : "2397lb",
@@ -4959,6 +4989,7 @@
       },
       "Configuration 23" : {
         "figures" : {
+          "Fulcrum Height" : "6ft 1in",
           "Fulcrum to Long End" : "17ft 7in",
           "Max. Lens Height (Underslung)" : "19ft 6in",
           "Max. Weight" : "2215lb",
@@ -4969,6 +5000,7 @@
       },
       "Configuration 24" : {
         "figures" : {
+          "Fulcrum Height" : "6ft 1in",
           "Fulcrum to Long End" : "22ft",
           "Max. Lens Height (Underslung)" : "22ft 9in",
           "Max. Weight" : "2125lb",
@@ -4979,6 +5011,7 @@
       },
       "Configuration 25" : {
         "figures" : {
+          "Fulcrum Height" : "6ft 1in",
           "Fulcrum to Long End" : "26ft 5in",
           "Max. Lens Height (Underslung)" : "26ft 1in",
           "Max. Weight" : "2081lb",
@@ -4989,6 +5022,7 @@
       },
       "Configuration 26" : {
         "figures" : {
+          "Fulcrum Height" : "6ft 6in",
           "Fulcrum to Long End" : "8ft 9in",
           "Max. Lens Height (Underslung)" : "13ft 3in",
           "Max. Weight" : "2134lb",
@@ -4998,6 +5032,7 @@
       },
       "Configuration 27" : {
         "figures" : {
+          "Fulcrum Height" : "6ft 6in",
           "Fulcrum to Long End" : "13ft 2in",
           "Max. Lens Height (Underslung)" : "16ft 7in",
           "Max. Weight" : "2440lb",
@@ -5008,6 +5043,7 @@
       },
       "Configuration 28" : {
         "figures" : {
+          "Fulcrum Height" : "6ft 6in",
           "Fulcrum to Long End" : "20ft 3in",
           "Max. Lens Height (Underslung)" : "21ft 11in",
           "Max. Weight" : "2192lb",
@@ -5018,6 +5054,7 @@
       },
       "Configuration 29" : {
         "figures" : {
+          "Fulcrum Height" : "6ft 6in",
           "Fulcrum to Long End" : "21ft 11in",
           "Max. Lens Height (Underslung)" : "23ft 2in",
           "Max. Weight" : "2155lb",
@@ -5028,6 +5065,7 @@
       },
       "Configuration 3" : {
         "figures" : {
+          "Fulcrum Height" : "4ft",
           "Fulcrum to Long End" : "9ft 6in",
           "Max. Lens Height (Underslung)" : "10ft 10in",
           "Max. Weight" : "1225lb",
@@ -5038,6 +5076,7 @@
       },
       "Configuration 30" : {
         "figures" : {
+          "Fulcrum Height" : "6ft 6in",
           "Fulcrum to Long End" : "24ft 8in",
           "Max. Lens Height (Underslung)" : "25ft 4in",
           "Max. Weight" : "2122lb",
@@ -5048,6 +5087,7 @@
       },
       "Configuration 31" : {
         "figures" : {
+          "Fulcrum Height" : "6ft 6in",
           "Fulcrum to Long End" : "26ft 3in",
           "Max. Lens Height (Underslung)" : "26ft 6in",
           "Max. Weight" : "2100lb",
@@ -5058,6 +5098,7 @@
       },
       "Configuration 32" : {
         "figures" : {
+          "Fulcrum Height" : "7ft 4in",
           "Fulcrum to Long End" : "15ft 9in",
           "Max. Lens Height (Underslung)" : "19ft 6in",
           "Max. Weight" : "2426lb",
@@ -5068,6 +5109,7 @@
       },
       "Configuration 33" : {
         "figures" : {
+          "Fulcrum Height" : "7ft 4in",
           "Fulcrum to Long End" : "17ft 4in",
           "Max. Lens Height (Underslung)" : "20ft 8in",
           "Max. Weight" : "2364lb",
@@ -5078,6 +5120,7 @@
       },
       "Configuration 34" : {
         "figures" : {
+          "Fulcrum Height" : "7ft 4in",
           "Fulcrum to Long End" : "20ft 1in",
           "Max. Lens Height (Underslung)" : "22ft 8in",
           "Max. Weight" : "2290lb",
@@ -5088,6 +5131,7 @@
       },
       "Configuration 35" : {
         "figures" : {
+          "Fulcrum Height" : "7ft 4in",
           "Fulcrum to Long End" : "21ft 8in",
           "Max. Lens Height (Underslung)" : "24ft",
           "Max. Weight" : "2251lb",
@@ -5098,6 +5142,7 @@
       },
       "Configuration 36" : {
         "figures" : {
+          "Fulcrum Height" : "7ft 4in",
           "Fulcrum to Long End" : "24ft 5in",
           "Max. Lens Height (Underslung)" : "26ft 2in",
           "Max. Weight" : "2206lb",
@@ -5108,6 +5153,7 @@
       },
       "Configuration 37" : {
         "figures" : {
+          "Fulcrum Height" : "7ft 4in",
           "Fulcrum to Long End" : "26ft",
           "Max. Lens Height (Underslung)" : "27ft 4in",
           "Max. Weight" : "2184lb",
@@ -5118,6 +5164,7 @@
       },
       "Configuration 38" : {
         "figures" : {
+          "Fulcrum Height" : "7ft 4in",
           "Fulcrum to Long End" : "28ft 8in",
           "Max. Lens Height (Underslung)" : "29ft 5in",
           "Max. Weight" : "2140lb",
@@ -5128,6 +5175,7 @@
       },
       "Configuration 39" : {
         "figures" : {
+          "Fulcrum Height" : "7ft 4in",
           "Fulcrum to Long End" : "30ft 4in",
           "Max. Lens Height (Underslung)" : "30ft 6in",
           "Max. Weight" : "2144lb",
@@ -5138,6 +5186,7 @@
       },
       "Configuration 4" : {
         "figures" : {
+          "Fulcrum Height" : "4ft 10in",
           "Fulcrum to Long End" : "9ft 2in",
           "Max. Lens Height (Underslung)" : "11ft 7in",
           "Max. Weight" : "1344lb",
@@ -5148,6 +5197,7 @@
       },
       "Configuration 40" : {
         "figures" : {
+          "Fulcrum Height" : "5ft 3in",
           "Fulcrum to Long End" : "25ft",
           "Max. Lens Height (Underslung)" : "24ft",
           "Max. Weight" : "2108lb",
@@ -5158,6 +5208,7 @@
       },
       "Configuration 41" : {
         "figures" : {
+          "Fulcrum Height" : "6ft 6in",
           "Fulcrum to Long End" : "17ft 6in",
           "Max. Lens Height (Underslung)" : "18ft 8in",
           "Max. Weight" : "2251lb",
@@ -5168,6 +5219,7 @@
       },
       "Configuration 42" : {
         "figures" : {
+          "Fulcrum Height" : "6ft 6in",
           "Fulcrum to Long End" : "29ft",
           "Max. Lens Height (Underslung)" : "28ft 6in",
           "Max. Weight" : "2169lb",
@@ -5178,6 +5230,7 @@
       },
       "Configuration 43" : {
         "figures" : {
+          "Fulcrum Height" : "7ft 4in",
           "Fulcrum to Long End" : "18ft 6in",
           "Max. Lens Height (Underslung)" : "20ft 8in",
           "Max. Weight" : "2444lb",
@@ -5188,6 +5241,7 @@
       },
       "Configuration 44" : {
         "figures" : {
+          "Fulcrum Height" : "4ft",
           "Fulcrum to Long End" : "22ft",
           "Max. Lens Height (Underslung)" : "18ft 6in",
           "Max. Weight" : "2300lb",
@@ -5198,6 +5252,7 @@
       },
       "Configuration 45" : {
         "figures" : {
+          "Fulcrum Height" : "5ft 3in",
           "Fulcrum to Long End" : "25ft 11in",
           "Max. Lens Height (Underslung)" : "22ft 8in",
           "Max. Weight" : "2368lb",
@@ -5208,6 +5263,7 @@
       },
       "Configuration 46" : {
         "figures" : {
+          "Fulcrum Height" : "5ft 3in",
           "Fulcrum to Long End" : "17ft 10in",
           "Max. Lens Height (Underslung)" : "18ft 7in",
           "Max. Weight" : "2656lb",
@@ -5218,6 +5274,7 @@
       },
       "Configuration 47" : {
         "figures" : {
+          "Fulcrum Height" : "5ft 3in",
           "Fulcrum to Long End" : "29ft 7in",
           "Max. Lens Height (Underslung)" : "27ft 4in",
           "Max. Weight" : "2456lb",
@@ -5228,6 +5285,7 @@
       },
       "Configuration 48" : {
         "figures" : {
+          "Fulcrum Height" : "6ft 6in",
           "Fulcrum to Long End" : "20ft 3in",
           "Max. Lens Height (Underslung)" : "21ft 11in",
           "Max. Weight" : "2843lb",
@@ -5238,6 +5296,7 @@
       },
       "Configuration 49" : {
         "figures" : {
+          "Fulcrum Height" : "9ft 10in",
           "Fulcrum to Long End" : "29ft 5in",
           "Max. Lens Height (Underslung)" : "33ft 2in",
           "Max. Weight" : "1932lb",
@@ -5248,6 +5307,7 @@
       },
       "Configuration 5" : {
         "figures" : {
+          "Fulcrum Height" : "4ft 10in",
           "Fulcrum to Long End" : "12ft 1in",
           "Max. Lens Height (Underslung)" : "13ft 8in",
           "Max. Weight" : "1273lb",
@@ -5258,6 +5318,7 @@
       },
       "Configuration 50" : {
         "figures" : {
+          "Fulcrum Height" : "6ft 6in",
           "Fulcrum to Long End" : "23ft 11in",
           "Max. Lens Height (Underslung)" : "23ft 2in",
           "Max. Weight" : "3925lb",
@@ -5268,6 +5329,7 @@
       },
       "Configuration 51" : {
         "figures" : {
+          "Fulcrum Height" : "6ft 6in",
           "Fulcrum to Long End" : "26ft 3in",
           "Max. Lens Height (Underslung)" : "26ft 6in",
           "Max. Weight" : "3792lb",
@@ -5278,6 +5340,7 @@
       },
       "Configuration 52" : {
         "figures" : {
+          "Fulcrum Height" : "6ft 6in",
           "Fulcrum to Long End" : "30ft 4in",
           "Max. Lens Height (Underslung)" : "29ft 9in",
           "Max. Weight" : "3703lb",
@@ -5288,6 +5351,7 @@
       },
       "Configuration 53" : {
         "figures" : {
+          "Fulcrum Height" : "6ft 6in",
           "Fulcrum to Long End" : "34ft 4in",
           "Max. Lens Height (Underslung)" : "33ft 2in",
           "Max. Weight" : "3644lb",
@@ -5298,6 +5362,7 @@
       },
       "Configuration 54" : {
         "figures" : {
+          "Fulcrum Height" : "6ft 6in",
           "Fulcrum to Long End" : "38ft",
           "Max. Lens Height (Underslung)" : "36ft 5in",
           "Max. Weight" : "3600lb",
@@ -5308,6 +5373,7 @@
       },
       "Configuration 55" : {
         "figures" : {
+          "Fulcrum Height" : "7ft 4in",
           "Fulcrum to Long End" : "21ft 8in",
           "Max. Lens Height (Underslung)" : "24ft",
           "Max. Weight" : "3700lb",
@@ -5318,6 +5384,7 @@
       },
       "Configuration 56" : {
         "figures" : {
+          "Fulcrum Height" : "7ft 4in",
           "Fulcrum to Long End" : "26ft",
           "Max. Lens Height (Underslung)" : "27ft 4in",
           "Max. Weight" : "3921lb",
@@ -5328,6 +5395,7 @@
       },
       "Configuration 57" : {
         "figures" : {
+          "Fulcrum Height" : "7ft 4in",
           "Fulcrum to Long End" : "30ft 4in",
           "Max. Lens Height (Underslung)" : "30ft 8in",
           "Max. Weight" : "3842lb",
@@ -5338,6 +5406,7 @@
       },
       "Configuration 58" : {
         "figures" : {
+          "Fulcrum Height" : "7ft 4in",
           "Fulcrum to Long End" : "34ft 4in",
           "Max. Lens Height (Underslung)" : "33ft 11in",
           "Max. Weight" : "3755lb",
@@ -5348,6 +5417,7 @@
       },
       "Configuration 59" : {
         "figures" : {
+          "Fulcrum Height" : "7ft 4in",
           "Fulcrum to Long End" : "38ft 4in",
           "Max. Lens Height (Underslung)" : "37ft 4in",
           "Max. Weight" : "3704lb",
@@ -5358,6 +5428,7 @@
       },
       "Configuration 6" : {
         "figures" : {
+          "Fulcrum Height" : "3ft 2in",
           "Fulcrum to Long End" : "4ft 9in",
           "Max. Lens Height (Underslung)" : "6ft 7in",
           "Max. Weight" : "2013lb",
@@ -5368,6 +5439,7 @@
       },
       "Configuration 60" : {
         "figures" : {
+          "Fulcrum Height" : "9ft 10in",
           "Fulcrum to Long End" : "25ft 6in",
           "Max. Lens Height (Underslung)" : "29ft 9in",
           "Max. Weight" : "1472lb",
@@ -5378,6 +5450,7 @@
       },
       "Configuration 7" : {
         "figures" : {
+          "Fulcrum Height" : "3ft 2in",
           "Fulcrum to Long End" : "7ft 9in",
           "Max. Lens Height (Underslung)" : "8ft 7in",
           "Max. Weight" : "2257lb",
@@ -5388,6 +5461,7 @@
       },
       "Configuration 8" : {
         "figures" : {
+          "Fulcrum Height" : "3ft 2in",
           "Fulcrum to Long End" : "9ft 6in",
           "Max. Lens Height (Underslung)" : "9ft 10in",
           "Max. Weight" : "2120lb",
@@ -5398,6 +5472,7 @@
       },
       "Configuration 9" : {
         "figures" : {
+          "Fulcrum Height" : "3ft 2in",
           "Fulcrum to Long End" : "14ft 3in",
           "Max. Lens Height (Underslung)" : "13ft 3in",
           "Max. Weight" : "1931lb",
@@ -5434,8 +5509,9 @@
       "On a PeeWee, Hybrid or Hustler hydraulic arm: 50 lb maximum load",
       "Builds 9 and 17 use the small bucket; builds 10 and 18, the same arm, the two-row bucket"
     ],
+    "Fulcrum Height" : "6ft 5in",
     "Fulcrum to Long End" : "28ft 6in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Max. Lens Height (Underslung)" : "28ft 2in",
     "Max. Weight" : "1971lb",
@@ -5469,6 +5545,7 @@
     "versions" : {
       "Configuration 1" : {
         "figures" : {
+          "Fulcrum Height" : "2ft 6in",
           "Fulcrum to Long End" : "2ft 6in",
           "Max. Lens Height (Underslung)" : "2ft 4in",
           "Max. Weight" : "1360lb",
@@ -5479,6 +5556,7 @@
       },
       "Configuration 10" : {
         "figures" : {
+          "Fulcrum Height" : "3ft 1in",
           "Fulcrum to Long End" : "7ft 6in",
           "Max. Lens Height (Underslung)" : "7ft 3in",
           "Max. Weight" : "1932lb",
@@ -5489,6 +5567,7 @@
       },
       "Configuration 11" : {
         "figures" : {
+          "Fulcrum Height" : "3ft 1in",
           "Fulcrum to Long End" : "8ft 6in",
           "Max. Lens Height (Underslung)" : "8ft 1in",
           "Max. Weight" : "1857lb",
@@ -5499,6 +5578,7 @@
       },
       "Configuration 12" : {
         "figures" : {
+          "Fulcrum Height" : "3ft 1in",
           "Fulcrum to Long End" : "9ft 6in",
           "Max. Lens Height (Underslung)" : "8ft 11in",
           "Max. Weight" : "1812lb",
@@ -5509,6 +5589,7 @@
       },
       "Configuration 13" : {
         "figures" : {
+          "Fulcrum Height" : "3ft 1in",
           "Fulcrum to Long End" : "10ft 6in",
           "Max. Lens Height (Underslung)" : "9ft 9in",
           "Max. Weight" : "1822lb",
@@ -5519,6 +5600,7 @@
       },
       "Configuration 14" : {
         "figures" : {
+          "Fulcrum Height" : "3ft 1in",
           "Fulcrum to Long End" : "11ft 6in",
           "Max. Lens Height (Underslung)" : "10ft 7in",
           "Max. Weight" : "1769lb",
@@ -5529,6 +5611,7 @@
       },
       "Configuration 15" : {
         "figures" : {
+          "Fulcrum Height" : "4ft 2in",
           "Fulcrum to Long End" : "7ft 6in",
           "Max. Lens Height (Underslung)" : "8ft 1in",
           "Max. Weight" : "1137lb",
@@ -5539,6 +5622,7 @@
       },
       "Configuration 16" : {
         "figures" : {
+          "Fulcrum Height" : "4ft 2in",
           "Fulcrum to Long End" : "8ft 6in",
           "Max. Lens Height (Underslung)" : "8ft 11in",
           "Max. Weight" : "1102lb",
@@ -5549,6 +5633,7 @@
       },
       "Configuration 17" : {
         "figures" : {
+          "Fulcrum Height" : "4ft 2in",
           "Fulcrum to Long End" : "9ft 6in",
           "Max. Lens Height (Underslung)" : "9ft 9in",
           "Max. Weight" : "1065lb",
@@ -5559,6 +5644,7 @@
       },
       "Configuration 18" : {
         "figures" : {
+          "Fulcrum Height" : "3ft 11in",
           "Fulcrum to Long End" : "9ft 6in",
           "Max. Lens Height (Underslung)" : "9ft 9in",
           "Max. Weight" : "2345lb",
@@ -5569,6 +5655,7 @@
       },
       "Configuration 19" : {
         "figures" : {
+          "Fulcrum Height" : "3ft 11in",
           "Fulcrum to Long End" : "10ft 6in",
           "Max. Lens Height (Underslung)" : "10ft 7in",
           "Max. Weight" : "1948lb",
@@ -5579,6 +5666,7 @@
       },
       "Configuration 2" : {
         "figures" : {
+          "Fulcrum Height" : "2ft 6in",
           "Fulcrum to Long End" : "3ft 6in",
           "Max. Lens Height (Underslung)" : "3ft 2in",
           "Max. Weight" : "1105lb",
@@ -5589,6 +5677,7 @@
       },
       "Configuration 20" : {
         "figures" : {
+          "Fulcrum Height" : "3ft 11in",
           "Fulcrum to Long End" : "11ft 6in",
           "Max. Lens Height (Underslung)" : "11ft 5in",
           "Max. Weight" : "1901lb",
@@ -5599,6 +5688,7 @@
       },
       "Configuration 21" : {
         "figures" : {
+          "Fulcrum Height" : "3ft 11in",
           "Fulcrum to Long End" : "12ft 6in",
           "Max. Lens Height (Underslung)" : "12ft 3in",
           "Max. Weight" : "1851lb",
@@ -5609,6 +5699,7 @@
       },
       "Configuration 22" : {
         "figures" : {
+          "Fulcrum Height" : "3ft 11in",
           "Fulcrum to Long End" : "14ft 6in",
           "Max. Lens Height (Underslung)" : "13ft 11in",
           "Max. Weight" : "1829lb",
@@ -5619,6 +5710,7 @@
       },
       "Configuration 23" : {
         "figures" : {
+          "Fulcrum Height" : "5ft",
           "Fulcrum to Long End" : "9ft 6in",
           "Max. Lens Height (Underslung)" : "10ft 7in",
           "Max. Weight" : "1180lb",
@@ -5629,6 +5721,7 @@
       },
       "Configuration 24" : {
         "figures" : {
+          "Fulcrum Height" : "5ft",
           "Fulcrum to Long End" : "10ft 6in",
           "Max. Lens Height (Underslung)" : "11ft 5in",
           "Max. Weight" : "1145lb",
@@ -5639,6 +5732,7 @@
       },
       "Configuration 25" : {
         "figures" : {
+          "Fulcrum Height" : "5ft",
           "Fulcrum to Long End" : "11ft 6in",
           "Max. Lens Height (Underslung)" : "12ft 3in",
           "Max. Weight" : "1124lb",
@@ -5649,6 +5743,7 @@
       },
       "Configuration 26" : {
         "figures" : {
+          "Fulcrum Height" : "5ft",
           "Fulcrum to Long End" : "12ft 6in",
           "Max. Lens Height (Underslung)" : "13ft 1in",
           "Max. Weight" : "1106lb",
@@ -5659,6 +5754,7 @@
       },
       "Configuration 27" : {
         "figures" : {
+          "Fulcrum Height" : "4ft 9in",
           "Fulcrum to Long End" : "14ft 6in",
           "Max. Lens Height (Underslung)" : "14ft 9in",
           "Max. Weight" : "1946lb",
@@ -5669,6 +5765,7 @@
       },
       "Configuration 28" : {
         "figures" : {
+          "Fulcrum Height" : "4ft 9in",
           "Fulcrum to Long End" : "16ft 6in",
           "Max. Lens Height (Underslung)" : "16ft 5in",
           "Max. Weight" : "1898lb",
@@ -5679,6 +5776,7 @@
       },
       "Configuration 29" : {
         "figures" : {
+          "Fulcrum Height" : "4ft 9in",
           "Fulcrum to Long End" : "18ft 6in",
           "Max. Lens Height (Underslung)" : "18ft 6in",
           "Max. Weight" : "1888lb",
@@ -5689,6 +5787,7 @@
       },
       "Configuration 3" : {
         "figures" : {
+          "Fulcrum Height" : "2ft 6in",
           "Fulcrum to Long End" : "4ft 6in",
           "Max. Lens Height (Underslung)" : "4ft",
           "Max. Weight" : "995lb",
@@ -5699,6 +5798,7 @@
       },
       "Configuration 30" : {
         "figures" : {
+          "Fulcrum Height" : "5ft 10in",
           "Fulcrum to Long End" : "11ft 6in",
           "Max. Lens Height (Underslung)" : "13ft 3in",
           "Max. Weight" : "1188lb",
@@ -5709,6 +5809,7 @@
       },
       "Configuration 31" : {
         "figures" : {
+          "Fulcrum Height" : "5ft 10in",
           "Fulcrum to Long End" : "12ft 6in",
           "Max. Lens Height (Underslung)" : "13ft 11in",
           "Max. Weight" : "1192lb",
@@ -5719,6 +5820,7 @@
       },
       "Configuration 32" : {
         "figures" : {
+          "Fulcrum Height" : "5ft 10in",
           "Fulcrum to Long End" : "14ft 6in",
           "Max. Lens Height (Underslung)" : "15ft 7in",
           "Max. Weight" : "1144lb",
@@ -5729,6 +5831,7 @@
       },
       "Configuration 33" : {
         "figures" : {
+          "Fulcrum Height" : "5ft 7in",
           "Fulcrum to Long End" : "16ft 6in",
           "Max. Lens Height (Underslung)" : "17ft 3in",
           "Max. Weight" : "1999lb",
@@ -5739,6 +5842,7 @@
       },
       "Configuration 34" : {
         "figures" : {
+          "Fulcrum Height" : "5ft 7in",
           "Fulcrum to Long End" : "18ft 6in",
           "Max. Lens Height (Underslung)" : "18ft 11in",
           "Max. Weight" : "1997lb",
@@ -5749,6 +5853,7 @@
       },
       "Configuration 35" : {
         "figures" : {
+          "Fulcrum Height" : "5ft 7in",
           "Fulcrum to Long End" : "20ft 6in",
           "Max. Lens Height (Underslung)" : "20ft 4in",
           "Max. Weight" : "1970lb",
@@ -5759,6 +5864,7 @@
       },
       "Configuration 36" : {
         "figures" : {
+          "Fulcrum Height" : "6ft 5in",
           "Fulcrum to Long End" : "16ft 6in",
           "Max. Lens Height (Underslung)" : "18ft 1in",
           "Max. Weight" : "2097lb",
@@ -5769,6 +5875,7 @@
       },
       "Configuration 37" : {
         "figures" : {
+          "Fulcrum Height" : "6ft 5in",
           "Fulcrum to Long End" : "18ft 6in",
           "Max. Lens Height (Underslung)" : "19ft 9in",
           "Max. Weight" : "2085lb",
@@ -5779,6 +5886,7 @@
       },
       "Configuration 38" : {
         "figures" : {
+          "Fulcrum Height" : "6ft 5in",
           "Fulcrum to Long End" : "20ft 6in",
           "Max. Lens Height (Underslung)" : "21ft 5in",
           "Max. Weight" : "2035lb",
@@ -5789,6 +5897,7 @@
       },
       "Configuration 39" : {
         "figures" : {
+          "Fulcrum Height" : "6ft 5in",
           "Fulcrum to Long End" : "22ft 6in",
           "Max. Lens Height (Underslung)" : "23ft 1in",
           "Max. Weight" : "2028lb",
@@ -5799,6 +5908,7 @@
       },
       "Configuration 4" : {
         "figures" : {
+          "Fulcrum Height" : "2ft 6in",
           "Fulcrum to Long End" : "5ft 6in",
           "Max. Lens Height (Underslung)" : "4ft 10in",
           "Max. Weight" : "947lb",
@@ -5809,6 +5919,7 @@
       },
       "Configuration 40" : {
         "figures" : {
+          "Fulcrum Height" : "7ft 6in",
           "Fulcrum to Long End" : "16ft 6in",
           "Max. Lens Height (Underslung)" : "18ft 11in",
           "Max. Weight" : "1241lb",
@@ -5819,6 +5930,7 @@
       },
       "Configuration 41" : {
         "figures" : {
+          "Fulcrum Height" : "7ft 6in",
           "Fulcrum to Long End" : "18ft 6in",
           "Max. Lens Height (Underslung)" : "20ft 7in",
           "Max. Weight" : "1229lb",
@@ -5829,6 +5941,7 @@
       },
       "Configuration 42" : {
         "figures" : {
+          "Fulcrum Height" : "7ft 3in",
           "Fulcrum to Long End" : "20ft 6in",
           "Max. Lens Height (Underslung)" : "22ft 3in",
           "Max. Weight" : "2107lb",
@@ -5839,6 +5952,7 @@
       },
       "Configuration 43" : {
         "figures" : {
+          "Fulcrum Height" : "7ft 3in",
           "Fulcrum to Long End" : "22ft 6in",
           "Max. Lens Height (Underslung)" : "23ft 11in",
           "Max. Weight" : "2070lb",
@@ -5849,6 +5963,7 @@
       },
       "Configuration 44" : {
         "figures" : {
+          "Fulcrum Height" : "7ft 3in",
           "Fulcrum to Long End" : "24ft 6in",
           "Max. Lens Height (Underslung)" : "25ft 6in",
           "Max. Weight" : "2050lb",
@@ -5859,6 +5974,7 @@
       },
       "Configuration 45" : {
         "figures" : {
+          "Fulcrum Height" : "5ft 7in",
           "Fulcrum to Long End" : "22ft 6in",
           "Max. Lens Height (Underslung)" : "22ft 3in",
           "Max. Weight" : "1955lb",
@@ -5869,6 +5985,7 @@
       },
       "Configuration 46" : {
         "figures" : {
+          "Fulcrum Height" : "5ft 7in",
           "Fulcrum to Long End" : "24ft 6in",
           "Max. Lens Height (Underslung)" : "23ft 11in",
           "Max. Weight" : "1948lb",
@@ -5879,6 +5996,7 @@
       },
       "Configuration 47" : {
         "figures" : {
+          "Fulcrum Height" : "5ft 7in",
           "Fulcrum to Long End" : "26ft 6in",
           "Max. Lens Height (Underslung)" : "25ft 7in",
           "Max. Weight" : "1935lb",
@@ -5889,6 +6007,7 @@
       },
       "Configuration 48" : {
         "figures" : {
+          "Fulcrum Height" : "6ft 5in",
           "Fulcrum to Long End" : "24ft 6in",
           "Max. Lens Height (Underslung)" : "24ft 9in",
           "Max. Weight" : "2016lb",
@@ -5899,6 +6018,7 @@
       },
       "Configuration 49" : {
         "figures" : {
+          "Fulcrum Height" : "6ft 5in",
           "Fulcrum to Long End" : "26ft 6in",
           "Max. Lens Height (Underslung)" : "26ft 5in",
           "Max. Weight" : "1997lb",
@@ -5909,6 +6029,7 @@
       },
       "Configuration 5" : {
         "figures" : {
+          "Fulcrum Height" : "2ft 3in",
           "Fulcrum to Long End" : "6ft 6in",
           "Max. Lens Height (Underslung)" : "5ft 8in",
           "Max. Weight" : "1740lb",
@@ -5919,6 +6040,7 @@
       },
       "Configuration 50" : {
         "figures" : {
+          "Fulcrum Height" : "6ft 5in",
           "Fulcrum to Long End" : "28ft 6in",
           "Max. Lens Height (Underslung)" : "28ft 2in",
           "Max. Weight" : "1971lb",
@@ -5929,6 +6051,7 @@
       },
       "Configuration 51" : {
         "figures" : {
+          "Fulcrum Height" : "6ft 10in",
           "Fulcrum to Long End" : "26ft 6in",
           "Max. Weight" : "1935lb",
           "Min. Weight" : "700lb",
@@ -5938,6 +6061,7 @@
       },
       "Configuration 6" : {
         "figures" : {
+          "Fulcrum Height" : "2ft 3in",
           "Fulcrum to Long End" : "7ft 6in",
           "Max. Lens Height (Underslung)" : "6ft 6in",
           "Max. Weight" : "1706lb",
@@ -5948,6 +6072,7 @@
       },
       "Configuration 7" : {
         "figures" : {
+          "Fulcrum Height" : "3ft 4in",
           "Fulcrum to Long End" : "5ft 6in",
           "Max. Lens Height (Underslung)" : "5ft 8in",
           "Max. Weight" : "1117lb",
@@ -5958,6 +6083,7 @@
       },
       "Configuration 8" : {
         "figures" : {
+          "Fulcrum Height" : "3ft 4in",
           "Fulcrum to Long End" : "6ft 6in",
           "Max. Lens Height (Underslung)" : "6ft 6in",
           "Max. Weight" : "1054lb",
@@ -5968,6 +6094,7 @@
       },
       "Configuration 9" : {
         "figures" : {
+          "Fulcrum Height" : "3ft 4in",
           "Fulcrum to Long End" : "7ft 6in",
           "Max. Lens Height (Underslung)" : "7ft 6in",
           "Max. Weight" : "1017lb",
@@ -6000,8 +6127,9 @@
       "Levelling control rod is built in",
       "Cable system is mandatory on every manned build, and with the Auxiliary Bucket"
     ],
+    "Fulcrum Height" : "7ft",
     "Fulcrum to Long End" : "55ft 4in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Max. Lens Height (Underslung)" : "47ft 3in",
     "Max. Weight" : "5189lb",
@@ -6031,6 +6159,7 @@
     "versions" : {
       "Configuration 1" : {
         "figures" : {
+          "Fulcrum Height" : "5ft",
           "Fulcrum to Long End" : "7ft 3in",
           "Max. Lens Height (Underslung)" : "10ft 1in",
           "Max. Weight" : "2095lb",
@@ -6041,6 +6170,7 @@
       },
       "Configuration 10" : {
         "figures" : {
+          "Fulcrum Height" : "5ft 10in",
           "Fulcrum to Long End" : "28ft 8in",
           "Max. Lens Height (Underslung)" : "26ft 5in",
           "Max. Weight" : "3395lb",
@@ -6051,6 +6181,7 @@
       },
       "Configuration 11" : {
         "figures" : {
+          "Fulcrum Height" : "5ft 10in",
           "Fulcrum to Long End" : "33ft 7in",
           "Max. Lens Height (Underslung)" : "30ft 3in",
           "Max. Weight" : "3336lb",
@@ -6061,6 +6192,7 @@
       },
       "Configuration 12" : {
         "figures" : {
+          "Fulcrum Height" : "7ft",
           "Fulcrum to Long End" : "13ft",
           "Max. Lens Height (Underslung)" : "15ft 10in",
           "Max. Weight" : "2527lb",
@@ -6071,6 +6203,7 @@
       },
       "Configuration 13" : {
         "figures" : {
+          "Fulcrum Height" : "7ft",
           "Fulcrum to Long End" : "17ft 10in",
           "Max. Lens Height (Underslung)" : "19ft 9in",
           "Max. Weight" : "3222lb",
@@ -6081,6 +6214,7 @@
       },
       "Configuration 14" : {
         "figures" : {
+          "Fulcrum Height" : "7ft",
           "Fulcrum to Long End" : "23ft 3in",
           "Max. Lens Height (Underslung)" : "23ft 7in",
           "Max. Weight" : "3650lb",
@@ -6091,6 +6225,7 @@
       },
       "Configuration 15" : {
         "figures" : {
+          "Fulcrum Height" : "7ft",
           "Fulcrum to Long End" : "28ft 8in",
           "Max. Lens Height (Underslung)" : "27ft 6in",
           "Max. Weight" : "4455lb",
@@ -6101,6 +6236,7 @@
       },
       "Configuration 16" : {
         "figures" : {
+          "Fulcrum Height" : "7ft",
           "Fulcrum to Long End" : "34ft 1in",
           "Max. Lens Height (Underslung)" : "31ft 5in",
           "Max. Weight" : "4350lb",
@@ -6111,6 +6247,7 @@
       },
       "Configuration 17" : {
         "figures" : {
+          "Fulcrum Height" : "7ft",
           "Fulcrum to Long End" : "38ft 5in",
           "Max. Lens Height (Underslung)" : "35ft 4in",
           "Max. Weight" : "4253lb",
@@ -6121,6 +6258,7 @@
       },
       "Configuration 18" : {
         "figures" : {
+          "Fulcrum Height" : "7ft",
           "Fulcrum to Long End" : "44ft 6in",
           "Max. Lens Height (Underslung)" : "39ft 3in",
           "Max. Weight" : "4230lb",
@@ -6131,6 +6269,7 @@
       },
       "Configuration 19" : {
         "figures" : {
+          "Fulcrum Height" : "7ft 9in",
           "Fulcrum to Long End" : "12ft 9in",
           "Max. Lens Height (Underslung)" : "16ft 8in",
           "Max. Weight" : "2424lb",
@@ -6141,6 +6280,7 @@
       },
       "Configuration 2" : {
         "figures" : {
+          "Fulcrum Height" : "5ft",
           "Fulcrum to Long End" : "12ft 9in",
           "Max. Lens Height (Underslung)" : "13ft 10in",
           "Max. Weight" : "3027lb",
@@ -6151,6 +6291,7 @@
       },
       "Configuration 20" : {
         "figures" : {
+          "Fulcrum Height" : "7ft 9in",
           "Fulcrum to Long End" : "18ft 4in",
           "Max. Lens Height (Underslung)" : "20ft 6in",
           "Max. Weight" : "3063lb",
@@ -6161,6 +6302,7 @@
       },
       "Configuration 21" : {
         "figures" : {
+          "Fulcrum Height" : "7ft 9in",
           "Fulcrum to Long End" : "23ft 9in",
           "Max. Lens Height (Underslung)" : "24ft 5in",
           "Max. Weight" : "3758lb",
@@ -6171,6 +6313,7 @@
       },
       "Configuration 22" : {
         "figures" : {
+          "Fulcrum Height" : "7ft 9in",
           "Fulcrum to Long End" : "28ft 8in",
           "Max. Lens Height (Underslung)" : "28ft 4in",
           "Max. Weight" : "3685lb",
@@ -6181,6 +6324,7 @@
       },
       "Configuration 23" : {
         "figures" : {
+          "Fulcrum Height" : "7ft 9in",
           "Fulcrum to Long End" : "34ft 1in",
           "Max. Lens Height (Underslung)" : "32ft 2in",
           "Max. Weight" : "3585lb",
@@ -6191,6 +6335,7 @@
       },
       "Configuration 24" : {
         "figures" : {
+          "Fulcrum Height" : "7ft 9in",
           "Fulcrum to Long End" : "39ft 6in",
           "Max. Lens Height (Underslung)" : "36ft 1in",
           "Max. Weight" : "3541lb",
@@ -6201,6 +6346,7 @@
       },
       "Configuration 25" : {
         "figures" : {
+          "Fulcrum Height" : "7ft 9in",
           "Fulcrum to Long End" : "44ft 6in",
           "Max. Lens Height (Underslung)" : "40ft",
           "Max. Weight" : "3540lb",
@@ -6211,6 +6357,7 @@
       },
       "Configuration 26" : {
         "figures" : {
+          "Fulcrum Height" : "8ft 11in",
           "Fulcrum to Long End" : "17ft 6in",
           "Max. Lens Height (Underslung)" : "21ft 8in",
           "Max. Weight" : "2850lb",
@@ -6221,6 +6368,7 @@
       },
       "Configuration 27" : {
         "figures" : {
+          "Fulcrum Height" : "8ft 11in",
           "Fulcrum to Long End" : "22ft 10in",
           "Max. Lens Height (Underslung)" : "25ft 7in",
           "Max. Weight" : "3300lb",
@@ -6231,6 +6379,7 @@
       },
       "Configuration 28" : {
         "figures" : {
+          "Fulcrum Height" : "8ft 11in",
           "Fulcrum to Long End" : "28ft 2in",
           "Max. Lens Height (Underslung)" : "29ft 6in",
           "Max. Weight" : "3163lb",
@@ -6241,6 +6390,7 @@
       },
       "Configuration 29" : {
         "figures" : {
+          "Fulcrum Height" : "8ft 11in",
           "Fulcrum to Long End" : "34ft 1in",
           "Max. Lens Height (Underslung)" : "33ft 4in",
           "Max. Weight" : "3085lb",
@@ -6251,6 +6401,7 @@
       },
       "Configuration 3" : {
         "figures" : {
+          "Fulcrum Height" : "5ft",
           "Fulcrum to Long End" : "18ft 4in",
           "Max. Lens Height (Underslung)" : "17ft 10in",
           "Max. Weight" : "2908lb",
@@ -6261,6 +6412,7 @@
       },
       "Configuration 30" : {
         "figures" : {
+          "Fulcrum Height" : "8ft 11in",
           "Fulcrum to Long End" : "39ft 6in",
           "Max. Lens Height (Underslung)" : "37ft 3in",
           "Max. Weight" : "3041lb",
@@ -6271,6 +6423,7 @@
       },
       "Configuration 31" : {
         "figures" : {
+          "Fulcrum Height" : "10ft 9in",
           "Fulcrum to Long End" : "17ft 4in",
           "Max. Lens Height (Underslung)" : "23ft 7in",
           "Max. Weight" : "2625lb",
@@ -6281,6 +6434,7 @@
       },
       "Configuration 32" : {
         "figures" : {
+          "Fulcrum Height" : "10ft 9in",
           "Fulcrum to Long End" : "22ft 7in",
           "Max. Lens Height (Underslung)" : "27ft 7in",
           "Max. Weight" : "3150lb",
@@ -6291,6 +6445,7 @@
       },
       "Configuration 33" : {
         "figures" : {
+          "Fulcrum Height" : "10ft 9in",
           "Fulcrum to Long End" : "27ft 10in",
           "Max. Lens Height (Underslung)" : "31ft 5in",
           "Max. Weight" : "3405lb",
@@ -6301,6 +6456,7 @@
       },
       "Configuration 34" : {
         "figures" : {
+          "Fulcrum Height" : "10ft 9in",
           "Fulcrum to Long End" : "33ft 1in",
           "Max. Lens Height (Underslung)" : "35ft 4in",
           "Max. Weight" : "3282lb",
@@ -6311,6 +6467,7 @@
       },
       "Configuration 35" : {
         "figures" : {
+          "Fulcrum Height" : "10ft 9in",
           "Fulcrum to Long End" : "38ft 5in",
           "Max. Lens Height (Underslung)" : "39ft 3in",
           "Max. Weight" : "3220lb",
@@ -6321,6 +6478,7 @@
       },
       "Configuration 36" : {
         "figures" : {
+          "Fulcrum Height" : "10ft 9in",
           "Fulcrum to Long End" : "44ft 6in",
           "Max. Lens Height (Underslung)" : "43ft 3in",
           "Max. Weight" : "3160lb",
@@ -6331,6 +6489,7 @@
       },
       "Configuration 37" : {
         "figures" : {
+          "Fulcrum Height" : "7ft",
           "Fulcrum to Long End" : "34ft 1in",
           "Max. Lens Height (Underslung)" : "31ft 5in",
           "Max. Weight" : "5498lb",
@@ -6341,6 +6500,7 @@
       },
       "Configuration 38" : {
         "figures" : {
+          "Fulcrum Height" : "7ft",
           "Fulcrum to Long End" : "38ft 6in",
           "Max. Lens Height (Underslung)" : "35ft 4in",
           "Max. Weight" : "5409lb",
@@ -6351,6 +6511,7 @@
       },
       "Configuration 39" : {
         "figures" : {
+          "Fulcrum Height" : "7ft",
           "Fulcrum to Long End" : "44ft 6in",
           "Max. Lens Height (Underslung)" : "39ft 3in",
           "Max. Weight" : "5350lb",
@@ -6361,6 +6522,7 @@
       },
       "Configuration 4" : {
         "figures" : {
+          "Fulcrum Height" : "5ft",
           "Fulcrum to Long End" : "23ft 9in",
           "Max. Lens Height (Underslung)" : "21ft 9in",
           "Max. Weight" : "3356lb",
@@ -6371,6 +6533,7 @@
       },
       "Configuration 40" : {
         "figures" : {
+          "Fulcrum Height" : "7ft",
           "Fulcrum to Long End" : "50ft 4in",
           "Max. Lens Height (Underslung)" : "43ft 3in",
           "Max. Weight" : "5262lb",
@@ -6381,6 +6544,7 @@
       },
       "Configuration 41" : {
         "figures" : {
+          "Fulcrum Height" : "7ft",
           "Fulcrum to Long End" : "55ft 4in",
           "Max. Lens Height (Underslung)" : "47ft 3in",
           "Max. Weight" : "5189lb",
@@ -6390,6 +6554,7 @@
       },
       "Configuration 5" : {
         "figures" : {
+          "Fulcrum Height" : "5ft",
           "Fulcrum to Long End" : "29ft 6in",
           "Max. Lens Height (Underslung)" : "25ft 7in",
           "Max. Weight" : "3275lb",
@@ -6400,6 +6565,7 @@
       },
       "Configuration 6" : {
         "figures" : {
+          "Fulcrum Height" : "5ft",
           "Fulcrum to Long End" : "35ft 6in",
           "Max. Lens Height (Underslung)" : "29ft 6in",
           "Max. Weight" : "3240lb",
@@ -6410,6 +6576,7 @@
       },
       "Configuration 7" : {
         "figures" : {
+          "Fulcrum Height" : "5ft 10in",
           "Fulcrum to Long End" : "12ft 9in",
           "Max. Lens Height (Underslung)" : "14ft 8in",
           "Max. Weight" : "2805lb",
@@ -6420,6 +6587,7 @@
       },
       "Configuration 8" : {
         "figures" : {
+          "Fulcrum Height" : "5ft 10in",
           "Fulcrum to Long End" : "18ft 4in",
           "Max. Lens Height (Underslung)" : "18ft 6in",
           "Max. Weight" : "3577lb",
@@ -6430,6 +6598,7 @@
       },
       "Configuration 9" : {
         "figures" : {
+          "Fulcrum Height" : "5ft 10in",
           "Fulcrum to Long End" : "23ft 9in",
           "Max. Lens Height (Underslung)" : "22ft 6in",
           "Max. Weight" : "3489lb",
@@ -6459,8 +6628,10 @@
       "Counterweights come from 2.5 lb to 25 lb",
       "Reaches 82in high on a Hustler IV"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
+    "Max. Fulcrum Height" : "6ft 8in",
+    "Min. Fulcrum Height" : "3ft 2in",
     "Min. Transport Required" : [
       "Van"
     ],
@@ -6695,13 +6866,13 @@
     "Fulcrum to Long End" : "13ft 10in",
     "Fulcrum to Rear" : "4ft 7in",
     "Fulcrum to Short End" : "4ft 6.5in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length (Ultra Hy Hy Base)" : "5ft 1in",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Max. Column/Jib Height" : "4ft 2in",
-    "Max. Lens Height (Overslung)" : "16ft 8in",
     "Max. Lens Height (Overslung, M7 Evo)" : "19ft 8in",
-    "Max. Lens Height (Underslung)" : "16ft 8in",
+    "Max. Lens Height (To Mitchell Mount, Overslung)" : "16ft 8in",
+    "Max. Lens Height (To Mitchell Mount, Underslung)" : "16ft 8in",
     "Max. Weight" : "820kg",
     "Min. Column/Jib Height" : "2ft 10.5in",
     "Min. Transport Required" : [
@@ -6758,13 +6929,13 @@
     "Fulcrum to Long End" : "19ft",
     "Fulcrum to Rear" : "4ft 6in",
     "Fulcrum to Short End" : "5ft 4in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Max. Column/Jib Height" : "4ft 2in",
     "Max. Length" : "5ft 1in",
-    "Max. Lens Height (Overslung)" : "20ft 6in",
     "Max. Lens Height (Overslung, M7 Evo)" : "23ft 6in",
-    "Max. Lens Height (Underslung)" : "20ft 6in",
+    "Max. Lens Height (To Mitchell Mount, Overslung)" : "20ft 6in",
+    "Max. Lens Height (To Mitchell Mount, Underslung)" : "20ft 6in",
     "Max. Weight" : "2200lb",
     "Min. Column/Jib Height" : "2ft 10.5in",
     "Min. Transport Required" : [
@@ -6799,8 +6970,8 @@
       "On Raptor" : {
         "figures" : {
           "Length" : "10ft 5.75in",
-          "Max. Lens Height (Overslung)" : "21ft 8in",
-          "Max. Lens Height (Underslung)" : "21ft 8in",
+          "Max. Lens Height (To Mitchell Mount, Overslung)" : "21ft 8in",
+          "Max. Lens Height (To Mitchell Mount, Underslung)" : "21ft 8in",
           "Max. Weight" : "4200lb",
           "Width" : "5ft 2.4in"
         },
@@ -6811,9 +6982,9 @@
           "Column/Jib Travel" : "15.5in",
           "Max. Column/Jib Height" : "4ft 2in",
           "Max. Length" : "5ft 1in",
-          "Max. Lens Height (Overslung)" : "20ft 6in",
           "Max. Lens Height (Overslung, M7 Evo)" : "23ft 6in",
-          "Max. Lens Height (Underslung)" : "20ft 6in",
+          "Max. Lens Height (To Mitchell Mount, Overslung)" : "20ft 6in",
+          "Max. Lens Height (To Mitchell Mount, Underslung)" : "20ft 6in",
           "Max. Weight" : "2200lb",
           "Min. Column/Jib Height" : "2ft 10.5in",
           "Width (Legs at 0°)" : "2ft 3in",
@@ -6853,16 +7024,18 @@
     "Fulcrum to Long End" : "32ft",
     "Fulcrum to Rear" : "8ft 8in",
     "Fulcrum to Short End" : "9ft",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length (With Outriggers)" : "6ft 8in",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Max. Column/Jib Height" : "8ft 4in",
-    "Max. Lens Height (Overslung)" : "35ft 6in",
+    "Max. Fulcrum Height" : "11ft 2in",
     "Max. Lens Height (Overslung, M7 Evo)" : "38ft 6in",
-    "Max. Lens Height (Underslung)" : "35ft 6in",
+    "Max. Lens Height (To Mitchell Mount, Overslung)" : "35ft 6in",
+    "Max. Lens Height (To Mitchell Mount, Underslung)" : "35ft 6in",
     "Max. Weight" : "3750lb",
     "Max. Width" : "5ft 9in",
     "Min. Column/Jib Height" : "3ft 9in",
+    "Min. Fulcrum Height" : "6ft 7in",
     "Min. Length" : "6ft 2.5in",
     "Min. Transport Required" : [
       "Truck"
@@ -6903,18 +7076,21 @@
           "Length" : "81in",
           "Max. Column/Jib Height (Stage One)" : "9ft",
           "Max. Column/Jib Height (Stage Two)" : "13ft",
-          "Max. Lens Height (Overslung)" : "31ft",
-          "Max. Lens Height (Underslung)" : "31ft",
+          "Max. Fulcrum Height" : "11ft 10in",
+          "Max. Lens Height (To Mitchell Mount, Overslung)" : "31ft",
+          "Max. Lens Height (To Mitchell Mount, Underslung)" : "31ft",
           "Max. Weight" : "5700lb",
           "Max. Width" : "95 1/2in",
-          "Min. Column/Jib Height" : "66in"
+          "Min. Column/Jib Height" : "66in",
+          "Min. Fulcrum Height" : "8ft 4in"
         },
         "place" : 1
       },
       "On Raptor" : {
         "figures" : {
+          "Fulcrum Height" : "7ft 8in",
           "Length" : "10ft 5.75in",
-          "Max. Lens Height (Overslung)" : "33ft 6in",
+          "Max. Lens Height (To Mitchell Mount, Overslung)" : "33ft 6in",
           "Max. Weight" : "5200lb",
           "Width" : "5ft 2.4in"
         },
@@ -6925,12 +7101,14 @@
           "Column/Jib Travel" : "4ft 7in",
           "Length (With Outriggers)" : "6ft 8in",
           "Max. Column/Jib Height" : "8ft 4in",
-          "Max. Lens Height (Overslung)" : "35ft 6in",
+          "Max. Fulcrum Height" : "11ft 2in",
           "Max. Lens Height (Overslung, M7 Evo)" : "38ft 6in",
-          "Max. Lens Height (Underslung)" : "35ft 6in",
+          "Max. Lens Height (To Mitchell Mount, Overslung)" : "35ft 6in",
+          "Max. Lens Height (To Mitchell Mount, Underslung)" : "35ft 6in",
           "Max. Weight" : "3750lb",
           "Max. Width" : "5ft 9in",
           "Min. Column/Jib Height" : "3ft 9in",
+          "Min. Fulcrum Height" : "6ft 7in",
           "Min. Length" : "6ft 2.5in",
           "Width (Caster Wheels, Track)" : "3ft 3.5in",
           "Width (Dual Pneumatic Tyres)" : "5ft 0.5in",
@@ -6968,13 +7146,15 @@
     "Fulcrum to Long End" : "70ft",
     "Fulcrum to Rear" : "13ft 7in",
     "Fulcrum to Short End" : "10ft",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Max. Column/Jib Height" : "11ft",
-    "Max. Lens Height (Overslung)" : "72ft 2in",
+    "Max. Fulcrum Height" : "15ft 7in",
     "Max. Lens Height (Overslung, M7 Evo)" : "75ft 2in",
-    "Max. Lens Height (Underslung)" : "70ft",
+    "Max. Lens Height (To Mitchell Mount, Overslung)" : "72ft 2in",
+    "Max. Lens Height (To Mitchell Mount, Underslung)" : "70ft",
     "Max. Weight" : "29000lb",
+    "Min. Fulcrum Height" : "11ft 5in",
     "Min. Transport Required" : [
       "Articulated Truck"
     ],
@@ -7000,17 +7180,19 @@
       "On HydraCar" : {
         "figures" : {
           "Length" : "27ft",
-          "Max. Lens Height (Overslung)" : "70ft",
-          "Max. Lens Height (Underslung)" : "68ft",
+          "Max. Fulcrum Height" : "14ft 10in",
+          "Max. Lens Height (To Mitchell Mount, Overslung)" : "70ft",
+          "Max. Lens Height (To Mitchell Mount, Underslung)" : "68ft",
           "Max. Weight" : "31220lb",
+          "Min. Fulcrum Height" : "10ft 3in",
           "Width" : "8ft 4in"
         },
         "place" : 2
       },
       "On Hydrabase" : {
         "figures" : {
-          "Max. Lens Height (Overslung)" : "66ft",
-          "Max. Lens Height (Underslung)" : "65ft",
+          "Max. Lens Height (To Mitchell Mount, Overslung)" : "66ft",
+          "Max. Lens Height (To Mitchell Mount, Underslung)" : "65ft",
           "Max. Weight" : "15000lb"
         },
         "place" : 1
@@ -7019,10 +7201,12 @@
         "figures" : {
           "Column/Jib Travel" : "4ft 8in",
           "Max. Column/Jib Height" : "11ft",
-          "Max. Lens Height (Overslung)" : "72ft 2in",
+          "Max. Fulcrum Height" : "15ft 7in",
           "Max. Lens Height (Overslung, M7 Evo)" : "75ft 2in",
-          "Max. Lens Height (Underslung)" : "70ft",
-          "Max. Weight" : "29000lb"
+          "Max. Lens Height (To Mitchell Mount, Overslung)" : "72ft 2in",
+          "Max. Lens Height (To Mitchell Mount, Underslung)" : "70ft",
+          "Max. Weight" : "29000lb",
+          "Min. Fulcrum Height" : "11ft 5in"
         },
         "place" : 3
       }
@@ -7056,15 +7240,17 @@
     "Fulcrum to Long End" : "40ft",
     "Fulcrum to Rear" : "9ft 2in",
     "Fulcrum to Short End" : "8ft",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length (With Outriggers)" : "6ft 8in",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Max. Column/Jib Height" : "8ft 4in",
-    "Max. Lens Height (Overslung)" : "44ft 9in",
-    "Max. Lens Height (Underslung)" : "42ft 9in",
+    "Max. Fulcrum Height" : "11ft 2in",
+    "Max. Lens Height (To Mitchell Mount, Overslung)" : "44ft 9in",
+    "Max. Lens Height (To Mitchell Mount, Underslung)" : "42ft 9in",
     "Max. Weight" : "4900lb",
     "Max. Width" : "5ft 9in",
     "Min. Column/Jib Height" : "3ft 9in",
+    "Min. Fulcrum Height" : "6ft 7in",
     "Min. Length" : "6ft 2.5in",
     "Min. Transport Required" : [
       "Truck"
@@ -7092,9 +7278,10 @@
     "versions" : {
       "On Raptor" : {
         "figures" : {
+          "Fulcrum Height" : "7ft 8in",
           "Length" : "10ft 5.75in",
-          "Max. Lens Height (Overslung)" : "42ft 5in",
-          "Max. Lens Height (Underslung)" : "40ft 5in",
+          "Max. Lens Height (To Mitchell Mount, Overslung)" : "42ft 5in",
+          "Max. Lens Height (To Mitchell Mount, Underslung)" : "40ft 5in",
           "Max. Weight" : "6300lb",
           "Width" : "5ft 2.4in"
         },
@@ -7105,11 +7292,13 @@
           "Column/Jib Travel" : "4ft 7in",
           "Length (With Outriggers)" : "6ft 8in",
           "Max. Column/Jib Height" : "8ft 4in",
-          "Max. Lens Height (Overslung)" : "44ft 9in",
-          "Max. Lens Height (Underslung)" : "42ft 9in",
+          "Max. Fulcrum Height" : "11ft 2in",
+          "Max. Lens Height (To Mitchell Mount, Overslung)" : "44ft 9in",
+          "Max. Lens Height (To Mitchell Mount, Underslung)" : "42ft 9in",
           "Max. Weight" : "4900lb",
           "Max. Width" : "5ft 9in",
           "Min. Column/Jib Height" : "3ft 9in",
+          "Min. Fulcrum Height" : "6ft 7in",
           "Min. Length" : "6ft 2.5in",
           "Width (Caster Wheels, Track)" : "3ft 3.5in",
           "Width (Dual Pneumatic Tyres)" : "5ft 0.5in",
@@ -7147,16 +7336,18 @@
     "Fulcrum to Long End" : "33ft",
     "Fulcrum to Rear" : "8ft 8in",
     "Fulcrum to Short End" : "9ft",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length (With Outriggers)" : "6ft 8in",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Max. Column/Jib Height" : "8ft 4in",
-    "Max. Lens Height (Overslung)" : "35ft 6in",
-    "Max. Lens Height (Underslung)" : "35ft 6in",
+    "Max. Fulcrum Height" : "11ft 2in",
+    "Max. Lens Height (To Mitchell Mount, Overslung)" : "35ft 6in",
+    "Max. Lens Height (To Mitchell Mount, Underslung)" : "35ft 6in",
     "Max. Weight" : "5500lb",
     "Max. Weight (Ultra CS Base, Amphibian and Hydroflex Housing)" : "5500lb",
     "Max. Width" : "5ft 9in",
     "Min. Column/Jib Height" : "3ft 9in",
+    "Min. Fulcrum Height" : "6ft 7in",
     "Min. Length" : "6ft 2.5in",
     "Min. Transport Required" : [
       "Truck"
@@ -7185,8 +7376,9 @@
     "versions" : {
       "On Raptor" : {
         "figures" : {
+          "Fulcrum Height" : "7ft 8in",
           "Length" : "10ft 5.75in",
-          "Max. Lens Height (Overslung)" : "33ft 6in",
+          "Max. Lens Height (To Mitchell Mount, Overslung)" : "33ft 6in",
           "Width" : "5ft 2.4in"
         },
         "place" : 1
@@ -7196,11 +7388,13 @@
           "Column/Jib Travel" : "4ft 7in",
           "Length (With Outriggers)" : "6ft 8in",
           "Max. Column/Jib Height" : "8ft 4in",
-          "Max. Lens Height (Overslung)" : "35ft 6in",
-          "Max. Lens Height (Underslung)" : "35ft 6in",
+          "Max. Fulcrum Height" : "11ft 2in",
+          "Max. Lens Height (To Mitchell Mount, Overslung)" : "35ft 6in",
+          "Max. Lens Height (To Mitchell Mount, Underslung)" : "35ft 6in",
           "Max. Weight" : "5500lb",
           "Max. Width" : "5ft 9in",
           "Min. Column/Jib Height" : "3ft 9in",
+          "Min. Fulcrum Height" : "6ft 7in",
           "Min. Length" : "6ft 2.5in",
           "Width (Caster Wheels, Track)" : "3ft 3.5in",
           "Width (Dual Pneumatic Tyres)" : "5ft 0.5in",
@@ -7237,13 +7431,13 @@
     "Fulcrum to Long End" : "50ft",
     "Fulcrum to Rear" : "11ft 6in",
     "Fulcrum to Short End" : "10ft 9in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "1835.3mm",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Max. Column/Jib Height" : "2228.8mm",
-    "Max. Lens Height (Overslung)" : "53ft 9in",
     "Max. Lens Height (Overslung, M7 Evo)" : "56ft 9in",
-    "Max. Lens Height (Underslung)" : "51ft 6in",
+    "Max. Lens Height (To Mitchell Mount, Overslung)" : "53ft 9in",
+    "Max. Lens Height (To Mitchell Mount, Underslung)" : "51ft 6in",
     "Max. Weight" : "8100lb",
     "Max. Weight (Olympian)" : "8600 lb",
     "Min. Column/Jib Height" : "1022.4mm",
@@ -7272,9 +7466,9 @@
         "figures" : {
           "Length" : "1835.3mm",
           "Max. Column/Jib Height" : "2228.8mm",
-          "Max. Lens Height (Overslung)" : "53ft 9in",
           "Max. Lens Height (Overslung, M7 Evo)" : "56ft 9in",
-          "Max. Lens Height (Underslung)" : "51ft 6in",
+          "Max. Lens Height (To Mitchell Mount, Overslung)" : "53ft 9in",
+          "Max. Lens Height (To Mitchell Mount, Underslung)" : "51ft 6in",
           "Max. Weight" : "8100lb",
           "Min. Column/Jib Height" : "1022.4mm"
         },
@@ -7282,8 +7476,8 @@
       },
       "On Mini Mav" : {
         "figures" : {
-          "Max. Lens Height (Overslung)" : "52ft 6in",
-          "Max. Lens Height (Underslung)" : "50ft 3in",
+          "Max. Lens Height (To Mitchell Mount, Overslung)" : "52ft 6in",
+          "Max. Lens Height (To Mitchell Mount, Underslung)" : "50ft 3in",
           "Max. Weight" : "18650lb"
         },
         "place" : 1
@@ -7317,11 +7511,13 @@
     "Fulcrum to Long End" : "8ft 6in",
     "Fulcrum to Rear" : "4ft 2in",
     "Fulcrum to Short End" : "3ft 10in",
-    "Last edited time" : "2026-12-18T08:18:20.741Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "8ft 6in",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
+    "Max. Fulcrum Height" : "5ft 6in",
     "Max. Lens Height (Overslung)" : "15ft 1in",
     "Max. Lens Height (Underslung)" : "10ft 5in",
+    "Min. Fulcrum Height" : "4ft 2in",
     "Min. Transport Required" : [
       "Van"
     ],
@@ -7353,15 +7549,19 @@
     "versions" : {
       "On Hybrid IV" : {
         "figures" : {
+          "Max. Fulcrum Height" : "6ft 7in",
           "Max. Lens Height (Overslung)" : "16ft 2in",
-          "Max. Lens Height (Underslung)" : "11ft 6in"
+          "Max. Lens Height (Underslung)" : "11ft 6in",
+          "Min. Fulcrum Height" : "3ft"
         },
         "place" : 1
       },
       "Standard" : {
         "figures" : {
+          "Max. Fulcrum Height" : "5ft 6in",
           "Max. Lens Height (Overslung)" : "15ft 1in",
-          "Max. Lens Height (Underslung)" : "10ft 5in"
+          "Max. Lens Height (Underslung)" : "10ft 5in",
+          "Min. Fulcrum Height" : "4ft 2in"
         },
         "place" : 2
       }
@@ -9726,10 +9926,11 @@
       "Tapered sections pack inside one another",
       "Comes apart to be carried by hand, or go by light van"
     ],
+    "Fulcrum Height" : "5ft 5in",
     "Fulcrum to Long End" : "31ft 6in",
     "Fulcrum to Rear" : "7ft",
     "Height" : "7ft 6in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Filmair",
     "Max. Length" : "38ft 6in",
     "Max. Lens Height (Underslung)" : "31ft",
@@ -10495,13 +10696,14 @@
       "Cables are set to length and colour-coded",
       "Packs into its own utility cart, with four weight carts"
     ],
+    "Fulcrum Height" : "5ft 9in",
     "Fulcrum to Long End" : "21ft",
     "Fulcrum to Rear" : "7ft",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "J.L. Fisher",
-    "Max. Lens Height (Overslung)" : "20ft 7in",
+    "Max. Lens Height (To Mitchell Mount)" : "20ft 7in",
     "Max. Weight" : "340lb",
-    "Min. Lens Height" : "-9ft 4in",
+    "Min. Lens Height (To Mitchell Mount)" : "-9ft 4in",
     "Min. Transport Required" : [
       "Van"
     ],
@@ -10537,9 +10739,9 @@
         "figures" : {
           "Fulcrum to Long End" : "6ft",
           "Fulcrum to Rear" : "4ft",
-          "Max. Lens Height (Overslung)" : "8ft 9in",
+          "Max. Lens Height (To Mitchell Mount)" : "8ft 9in",
           "Max. Weight" : "186lb",
-          "Min. Lens Height" : "2ft 3in",
+          "Min. Lens Height (To Mitchell Mount)" : "2ft 3in",
           "Payload" : "200lb"
         },
         "place" : 1
@@ -10548,9 +10750,9 @@
         "figures" : {
           "Fulcrum to Long End" : "9ft",
           "Fulcrum to Rear" : "4ft",
-          "Max. Lens Height (Overslung)" : "11ft 2in",
+          "Max. Lens Height (To Mitchell Mount)" : "11ft 2in",
           "Max. Weight" : "207lb",
-          "Min. Lens Height" : "-1in",
+          "Min. Lens Height (To Mitchell Mount)" : "-1in",
           "Payload" : "200lb"
         },
         "place" : 2
@@ -10559,9 +10761,9 @@
         "figures" : {
           "Fulcrum to Long End" : "9ft",
           "Fulcrum to Rear" : "7ft",
-          "Max. Lens Height (Overslung)" : "11ft 2in",
+          "Max. Lens Height (To Mitchell Mount)" : "11ft 2in",
           "Max. Weight" : "237lb",
-          "Min. Lens Height" : "-1in",
+          "Min. Lens Height (To Mitchell Mount)" : "-1in",
           "Payload" : "200lb"
         },
         "place" : 3
@@ -10570,9 +10772,9 @@
         "figures" : {
           "Fulcrum to Long End" : "12ft",
           "Fulcrum to Rear" : "7ft",
-          "Max. Lens Height (Overslung)" : "13ft 6in",
+          "Max. Lens Height (To Mitchell Mount)" : "13ft 6in",
           "Max. Weight" : "271lb",
-          "Min. Lens Height" : "-2ft 4in",
+          "Min. Lens Height (To Mitchell Mount)" : "-2ft 4in",
           "Payload" : "200lb"
         },
         "place" : 4
@@ -10581,9 +10783,9 @@
         "figures" : {
           "Fulcrum to Long End" : "15ft",
           "Fulcrum to Rear" : "7ft",
-          "Max. Lens Height (Overslung)" : "15ft 10in",
+          "Max. Lens Height (To Mitchell Mount)" : "15ft 10in",
           "Max. Weight" : "297lb",
-          "Min. Lens Height" : "-4ft 8in",
+          "Min. Lens Height (To Mitchell Mount)" : "-4ft 8in",
           "Payload" : "200lb"
         },
         "place" : 5
@@ -10592,9 +10794,9 @@
         "figures" : {
           "Fulcrum to Long End" : "18ft",
           "Fulcrum to Rear" : "7ft",
-          "Max. Lens Height (Overslung)" : "18ft 3in",
+          "Max. Lens Height (To Mitchell Mount)" : "18ft 3in",
           "Max. Weight" : "319lb",
-          "Min. Lens Height" : "-7ft",
+          "Min. Lens Height (To Mitchell Mount)" : "-7ft",
           "Payload" : "187lb"
         },
         "place" : 6
@@ -10603,9 +10805,9 @@
         "figures" : {
           "Fulcrum to Long End" : "21ft",
           "Fulcrum to Rear" : "7ft",
-          "Max. Lens Height (Overslung)" : "20ft 7in",
+          "Max. Lens Height (To Mitchell Mount)" : "20ft 7in",
           "Max. Weight" : "340lb",
-          "Min. Lens Height" : "-9ft 4in",
+          "Min. Lens Height (To Mitchell Mount)" : "-9ft 4in",
           "Payload" : "131lb"
         },
         "place" : 7
@@ -12721,10 +12923,11 @@
       "Can carry a Black-Tek Tower in place of the arm",
       "Arm weighs 180 kg with its camera"
     ],
+    "Fulcrum Height" : "2.1m",
     "Fulcrum to Long End" : "3.6m",
     "Fulcrum to Rear" : "1.1m",
     "Horse Power" : "503 BHP",
-    "Last edited time" : "2026-12-16T19:54:17.951Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Bickers Action",
     "Max. Lens Height (Underslung)" : "3.3m",
     "Min. Lens Height" : "-0.2 m",
@@ -13311,18 +13514,20 @@
       "Length and width are the standard Mercedes-AMG GLE 63 S 4MATIC's (2015-2019), from Mercedes-Benz; the camera car's platforms, frames and rigging add to them.",
       "Payload is the whole camera package, Flight Head included"
     ],
+    "Fulcrum Height" : "2.7m",
     "Fulcrum to Long End" : "4.3m",
     "Fulcrum to Long End (Long Arm)" : "7.6m",
     "Fulcrum to Rear" : "1.9m",
-    "Height (Arm Up)" : "8m",
+    "Height (Arm Up, Long Arm)" : "8m",
     "Height (Level Arm)" : "3.1m",
     "Horse Power" : "575 BHP",
-    "Last edited time" : "2026-12-16T19:54:17.951Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length (Base Vehicle)" : "4852mm",
     "Manufacturers" : "Bickers Action",
     "Max. Lens Height (Underslung)" : "4.3m",
     "Max. Lens Height (Underslung, Long Arm)" : "21ft 8in",
-    "Min. Lens Height" : "-4.1m",
+    "Min. Lens Height" : "-1.8m",
+    "Min. Lens Height (Long Arm)" : "-4.1m",
     "Min. Transport Required" : [
       "Articulated Truck"
     ],
@@ -13537,14 +13742,15 @@
     "Fulcrum to Long End" : "4.3m",
     "Fulcrum to Long End (Long Arm)" : "7.6m",
     "Fulcrum to Rear" : "1.9m",
-    "Height (Arm Up)" : "8m",
+    "Height (Arm Up, Long Arm)" : "8m",
     "Height (Level Arm)" : "3.1m",
     "Horse Power" : "450 BHP",
-    "Last edited time" : "2026-12-16T19:54:17.951Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Bickers Action",
     "Max. Lens Height (Underslung)" : "4.3m",
     "Max. Lens Height (Underslung, Long Arm)" : "21ft 8in",
-    "Min. Lens Height" : "-4.1m",
+    "Min. Lens Height" : "-1.8m",
+    "Min. Lens Height (Long Arm)" : "-4.1m",
     "Min. Transport Required" : [
       "Articulated Truck"
     ],
@@ -15019,11 +15225,12 @@
       "Rolls on pneumatic tyres, or runs on track in 10 ft lengths",
       "Sends its position to Unreal Engine, and swaps moves as FBX"
     ],
+    "Fulcrum Height" : "6ft 4in",
     "Fulcrum to Long End" : "26ft",
     "Fulcrum to Rear" : "2.71 m",
     "Fulcrum to Short End" : "6ft 5in",
     "Height" : "6ft 7in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length (Retracted)" : "4.83m",
     "Manufacturers" : "Supertechno",
     "Max. Lens Height (Overslung)" : "28 ft",
@@ -15085,12 +15292,13 @@
       "Rolls on pneumatic tyres, or runs on track in 10 ft lengths",
       "Sends its position to Unreal Engine, and swaps moves as FBX"
     ],
+    "Fulcrum Height" : "5ft 11in",
     "Fulcrum to Long End" : "14 ft",
     "Fulcrum to Rear" : "5ft 9in",
     "Fulcrum to Short End" : "3ft 1in",
     "Height (With Track)" : "6ft 8in",
     "Height (Without Track)" : "6ft 2in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "19ft 5in",
     "Manufacturers" : "Supertechno",
     "Max. Lens Height (Overslung)" : "18 ft",
@@ -15198,13 +15406,15 @@
     "Fulcrum to Short End" : "3ft 3in",
     "Height" : "6ft 11in",
     "Height (Column Down)" : "1.73 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "15ft 7in",
     "Length (Retracted)" : "2.23 m",
     "Manufacturers" : "Supertechno",
+    "Max. Fulcrum Height" : "2m",
     "Max. Lens Height (Overslung)" : "17ft 5in",
     "Max. Lens Height (Underslung)" : "14ft 6in",
     "Max. Weight" : "307 kg",
+    "Min. Fulcrum Height" : "1.66m",
     "Min. Transport Required" : [
       "Van"
     ],
@@ -15270,14 +15480,16 @@
     "Fulcrum to Short End" : "11ft 4in",
     "Height" : "2.25 m",
     "Height (Door Clearance)" : "2.08 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "7.13 m",
     "Manufacturers" : "Supertechno",
     "Max. Column/Jib Height" : "11ft 10in",
+    "Max. Fulcrum Height" : "3.29m",
     "Max. Lens Height (Overslung)" : "53ft 6in",
     "Max. Lens Height (Underslung)" : "50ft",
     "Max. Weight" : "2536 kg",
     "Min. Column/Jib Height" : "2.09m",
+    "Min. Fulcrum Height" : "1.75m",
     "Min. Transport Required" : [
       "Truck"
     ],
@@ -15339,12 +15551,14 @@
     "Fulcrum to Rear" : "15ft 9in",
     "Fulcrum to Short End" : "11ft 1in",
     "Height" : "9ft 8in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "27ft 7in",
     "Manufacturers" : "Supertechno",
+    "Max. Fulcrum Height" : "4.35m",
     "Max. Lens Height (Overslung)" : "79ft",
     "Max. Lens Height (Underslung)" : "75ft",
     "Max. Weight" : "5249kg",
+    "Min. Fulcrum Height" : "2.48m",
     "Min. Transport Required" : [
       "Truck"
     ],
@@ -15411,12 +15625,14 @@
     "Fulcrum to Rear" : "1.91 m",
     "Fulcrum to Short End" : "1.61 m",
     "Height" : "1.79 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "3.52 m",
     "Manufacturers" : "Supertechno",
+    "Max. Fulcrum Height" : "2.05m",
     "Max. Lens Height (Overslung)" : "7.6 m",
     "Max. Lens Height (Underslung)" : "6.7 m",
     "Max. Weight" : "432 kg",
+    "Min. Fulcrum Height" : "1.69m",
     "Min. Transport Required" : [
       "Truck"
     ],
@@ -16250,14 +16466,15 @@
       "TÜV certified",
       "To the tip of the remote bracket: 10831 mm, by GFM's drawing"
     ],
+    "Fulcrum Height (90 + 30cm Column)" : "184cm",
     "Fulcrum to Long End" : "1078cm",
     "Fulcrum to Rear" : "253cm",
     "Height" : "242.2cm",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "127cm",
     "Length (With Jacks)" : "154cm",
     "Manufacturers" : "Grip Factory Munich",
-    "Max. Lens Height (Underslung)" : "1054cm",
+    "Max. Lens Height (To Mitchell Mount, 90 + 30cm Column)" : "1054cm",
     "Max. Weight" : "996kg",
     "Min. Transport Required" : [
       "Van"
@@ -16299,7 +16516,7 @@
         "figures" : {
           "Column/Jib Travel" : "564cm",
           "Fulcrum to Long End" : "401cm",
-          "Max. Lens Height (Underslung)" : "483cm",
+          "Max. Lens Height (To Mitchell Mount, 90 + 30cm Column)" : "483cm",
           "Max. Weight" : "771kg",
           "Min. Weight" : "315kg",
           "Payload" : "250kg",
@@ -16311,7 +16528,7 @@
         "figures" : {
           "Column/Jib Travel" : "727cm",
           "Fulcrum to Long End" : "499cm",
-          "Max. Lens Height (Underslung)" : "564cm",
+          "Max. Lens Height (To Mitchell Mount, 90 + 30cm Column)" : "564cm",
           "Max. Weight" : "918kg",
           "Min. Weight" : "332kg",
           "Payload" : "240kg",
@@ -16323,7 +16540,7 @@
         "figures" : {
           "Column/Jib Travel" : "971cm",
           "Fulcrum to Long End" : "647cm",
-          "Max. Lens Height (Underslung)" : "687cm",
+          "Max. Lens Height (To Mitchell Mount, 90 + 30cm Column)" : "687cm",
           "Max. Weight" : "951kg",
           "Min. Weight" : "351kg",
           "Payload" : "170kg",
@@ -16335,7 +16552,7 @@
         "figures" : {
           "Column/Jib Travel" : "1054cm",
           "Fulcrum to Long End" : "697cm",
-          "Max. Lens Height (Underslung)" : "728cm",
+          "Max. Lens Height (To Mitchell Mount, 90 + 30cm Column)" : "728cm",
           "Max. Weight" : "959kg",
           "Min. Weight" : "359kg",
           "Payload" : "140kg",
@@ -16347,7 +16564,7 @@
         "figures" : {
           "Column/Jib Travel" : "1299cm",
           "Fulcrum to Long End" : "855cm",
-          "Max. Lens Height (Underslung)" : "869cm",
+          "Max. Lens Height (To Mitchell Mount, 90 + 30cm Column)" : "869cm",
           "Max. Weight" : "893kg",
           "Min. Weight" : "367kg",
           "Payload" : "80kg"
@@ -16358,7 +16575,7 @@
         "figures" : {
           "Column/Jib Travel" : "1462cm",
           "Fulcrum to Long End" : "953cm",
-          "Max. Lens Height (Underslung)" : "950cm",
+          "Max. Lens Height (To Mitchell Mount, 90 + 30cm Column)" : "950cm",
           "Max. Weight" : "966kg",
           "Min. Weight" : "378kg",
           "Payload" : "70kg"
@@ -16369,7 +16586,7 @@
         "figures" : {
           "Column/Jib Travel" : "1506cm",
           "Fulcrum to Long End" : "980cm",
-          "Max. Lens Height (Underslung)" : "973cm",
+          "Max. Lens Height (To Mitchell Mount, 90 + 30cm Column)" : "973cm",
           "Max. Weight" : "985kg",
           "Min. Weight" : "383kg",
           "Payload" : "65kg"
@@ -16380,7 +16597,7 @@
         "figures" : {
           "Column/Jib Travel" : "1660cm",
           "Fulcrum to Long End" : "1078cm",
-          "Max. Lens Height (Underslung)" : "1054cm",
+          "Max. Lens Height (To Mitchell Mount, 90 + 30cm Column)" : "1054cm",
           "Max. Weight" : "996kg",
           "Min. Weight" : "394kg",
           "Payload" : "50kg"
@@ -16413,14 +16630,15 @@
       "Versions 1 to 8 pivot at 154 cm, versions 9 to 18 at 184 cm",
       "To the tip of the remote bracket: 9353 mm, by GFM's drawing"
     ],
+    "Fulcrum Height (90 + 30cm Column)" : "184cm",
     "Fulcrum to Long End" : "930cm",
     "Fulcrum to Rear" : "243cm",
     "Height" : "180cm",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "127cm",
     "Length (With Jacks)" : "154cm",
     "Manufacturers" : "Grip Factory Munich",
-    "Max. Lens Height (Underslung)" : "931cm",
+    "Max. Lens Height (To Mitchell Mount, 90 + 30cm Column)" : "931cm",
     "Max. Weight" : "860kg",
     "Min. Transport Required" : [
       "Van"
@@ -16461,9 +16679,11 @@
       "Version 1" : {
         "figures" : {
           "Column/Jib Travel" : "319cm",
+          "Fulcrum Height (60cm Column)" : "124cm",
+          "Fulcrum Height (90cm Column)" : "154cm",
           "Fulcrum to Long End" : "253cm",
           "Fulcrum to Rear" : "220cm",
-          "Max. Lens Height (Underslung)" : "331cm",
+          "Max. Lens Height (To Mitchell Mount, 90cm Column)" : "331cm",
           "Max. Weight" : "537kg",
           "Min. Weight" : "261kg",
           "Payload" : "250kg",
@@ -16474,9 +16694,10 @@
       "Version 10" : {
         "figures" : {
           "Column/Jib Travel" : "481cm",
+          "Fulcrum Height (90 + 30cm Column)" : "184cm",
           "Fulcrum to Long End" : "351cm",
           "Fulcrum to Rear" : "220cm",
-          "Max. Lens Height (Underslung)" : "442cm",
+          "Max. Lens Height (To Mitchell Mount, 90 + 30cm Column)" : "442cm",
           "Max. Weight" : "752kg",
           "Min. Weight" : "296kg",
           "Payload" : "250kg",
@@ -16487,9 +16708,10 @@
       "Version 11" : {
         "figures" : {
           "Column/Jib Travel" : "564cm",
+          "Fulcrum Height (90 + 30cm Column)" : "184cm",
           "Fulcrum to Long End" : "401cm",
           "Fulcrum to Rear" : "220cm",
-          "Max. Lens Height (Underslung)" : "483cm",
+          "Max. Lens Height (To Mitchell Mount, 90 + 30cm Column)" : "483cm",
           "Max. Weight" : "782kg",
           "Min. Weight" : "302kg",
           "Payload" : "216kg",
@@ -16500,9 +16722,10 @@
       "Version 12" : {
         "figures" : {
           "Column/Jib Travel" : "727cm",
+          "Fulcrum Height (90 + 30cm Column)" : "184cm",
           "Fulcrum to Long End" : "499cm",
           "Fulcrum to Rear" : "220cm",
-          "Max. Lens Height (Underslung)" : "564cm",
+          "Max. Lens Height (To Mitchell Mount, 90 + 30cm Column)" : "564cm",
           "Max. Weight" : "794kg",
           "Min. Weight" : "314kg",
           "Payload" : "150kg",
@@ -16513,9 +16736,10 @@
       "Version 13" : {
         "figures" : {
           "Column/Jib Travel" : "809cm",
+          "Fulcrum Height (90 + 30cm Column)" : "184cm",
           "Fulcrum to Long End" : "549cm",
           "Fulcrum to Rear" : "220cm",
-          "Max. Lens Height (Underslung)" : "606cm",
+          "Max. Lens Height (To Mitchell Mount, 90 + 30cm Column)" : "606cm",
           "Max. Weight" : "800kg",
           "Min. Weight" : "320kg",
           "Payload" : "130kg",
@@ -16526,9 +16750,10 @@
       "Version 14" : {
         "figures" : {
           "Column/Jib Travel" : "971cm",
+          "Fulcrum Height (90 + 30cm Column)" : "184cm",
           "Fulcrum to Long End" : "657cm",
           "Fulcrum to Rear" : "220cm",
-          "Max. Lens Height (Underslung)" : "705cm",
+          "Max. Lens Height (To Mitchell Mount, 90 + 30cm Column)" : "705cm",
           "Max. Weight" : "743kg",
           "Min. Weight" : "323kg",
           "Payload" : "80kg"
@@ -16538,9 +16763,10 @@
       "Version 15" : {
         "figures" : {
           "Column/Jib Travel" : "1054cm",
+          "Fulcrum Height (90 + 30cm Column)" : "184cm",
           "Fulcrum to Long End" : "707cm",
           "Fulcrum to Rear" : "220cm",
-          "Max. Lens Height (Underslung)" : "747cm",
+          "Max. Lens Height (To Mitchell Mount, 90 + 30cm Column)" : "747cm",
           "Max. Weight" : "805kg",
           "Min. Weight" : "329kg",
           "Payload" : "80kg"
@@ -16550,9 +16776,10 @@
       "Version 16" : {
         "figures" : {
           "Column/Jib Travel" : "1217cm",
+          "Fulcrum Height (90 + 30cm Column)" : "184cm",
           "Fulcrum to Long End" : "805cm",
           "Fulcrum to Rear" : "220cm",
-          "Max. Lens Height (Underslung)" : "828cm",
+          "Max. Lens Height (To Mitchell Mount, 90 + 30cm Column)" : "828cm",
           "Max. Weight" : "820kg",
           "Min. Weight" : "340kg",
           "Payload" : "50kg"
@@ -16562,9 +16789,10 @@
       "Version 17" : {
         "figures" : {
           "Column/Jib Travel" : "1261cm",
+          "Fulcrum Height (90 + 30cm Column)" : "184cm",
           "Fulcrum to Long End" : "832cm",
           "Fulcrum to Rear" : "243cm",
-          "Max. Lens Height (Underslung)" : "850cm",
+          "Max. Lens Height (To Mitchell Mount, 90 + 30cm Column)" : "850cm",
           "Max. Weight" : "769kg",
           "Min. Weight" : "351kg",
           "Payload" : "50kg"
@@ -16574,9 +16802,10 @@
       "Version 18" : {
         "figures" : {
           "Column/Jib Travel" : "1424cm",
+          "Fulcrum Height (90 + 30cm Column)" : "184cm",
           "Fulcrum to Long End" : "930cm",
           "Fulcrum to Rear" : "243cm",
-          "Max. Lens Height (Underslung)" : "931cm",
+          "Max. Lens Height (To Mitchell Mount, 90 + 30cm Column)" : "931cm",
           "Max. Weight" : "860kg",
           "Min. Weight" : "362kg",
           "Payload" : "50kg"
@@ -16586,9 +16815,11 @@
       "Version 2" : {
         "figures" : {
           "Column/Jib Travel" : "481cm",
+          "Fulcrum Height (60cm Column)" : "124cm",
+          "Fulcrum Height (90cm Column)" : "154cm",
           "Fulcrum to Long End" : "351cm",
           "Fulcrum to Rear" : "220cm",
-          "Max. Lens Height (Underslung)" : "412cm",
+          "Max. Lens Height (To Mitchell Mount, 90cm Column)" : "412cm",
           "Max. Weight" : "741kg",
           "Min. Weight" : "285kg",
           "Payload" : "250kg",
@@ -16599,9 +16830,11 @@
       "Version 3" : {
         "figures" : {
           "Column/Jib Travel" : "564cm",
+          "Fulcrum Height (60cm Column)" : "124cm",
+          "Fulcrum Height (90cm Column)" : "154cm",
           "Fulcrum to Long End" : "401cm",
           "Fulcrum to Rear" : "220cm",
-          "Max. Lens Height (Underslung)" : "453cm",
+          "Max. Lens Height (To Mitchell Mount, 90cm Column)" : "453cm",
           "Max. Weight" : "771kg",
           "Min. Weight" : "291kg",
           "Payload" : "216kg",
@@ -16612,9 +16845,11 @@
       "Version 4" : {
         "figures" : {
           "Column/Jib Travel" : "727cm",
+          "Fulcrum Height (60cm Column)" : "124cm",
+          "Fulcrum Height (90cm Column)" : "154cm",
           "Fulcrum to Long End" : "499cm",
           "Fulcrum to Rear" : "220cm",
-          "Max. Lens Height (Underslung)" : "534cm",
+          "Max. Lens Height (To Mitchell Mount, 90cm Column)" : "534cm",
           "Max. Weight" : "783kg",
           "Min. Weight" : "303kg",
           "Payload" : "150kg",
@@ -16625,9 +16860,11 @@
       "Version 5" : {
         "figures" : {
           "Column/Jib Travel" : "809cm",
+          "Fulcrum Height (60cm Column)" : "124cm",
+          "Fulcrum Height (90cm Column)" : "154cm",
           "Fulcrum to Long End" : "549cm",
           "Fulcrum to Rear" : "220cm",
-          "Max. Lens Height (Underslung)" : "576cm",
+          "Max. Lens Height (To Mitchell Mount, 90cm Column)" : "576cm",
           "Max. Weight" : "789kg",
           "Min. Weight" : "309kg",
           "Payload" : "130kg",
@@ -16638,9 +16875,11 @@
       "Version 6" : {
         "figures" : {
           "Column/Jib Travel" : "971cm",
+          "Fulcrum Height (60cm Column)" : "124cm",
+          "Fulcrum Height (90cm Column)" : "154cm",
           "Fulcrum to Long End" : "657cm",
           "Fulcrum to Rear" : "220cm",
-          "Max. Lens Height (Underslung)" : "675cm",
+          "Max. Lens Height (To Mitchell Mount, 90cm Column)" : "675cm",
           "Max. Weight" : "732kg",
           "Min. Weight" : "312kg",
           "Payload" : "80kg"
@@ -16650,9 +16889,11 @@
       "Version 7" : {
         "figures" : {
           "Column/Jib Travel" : "1054cm",
+          "Fulcrum Height (60cm Column)" : "124cm",
+          "Fulcrum Height (90cm Column)" : "154cm",
           "Fulcrum to Long End" : "707cm",
           "Fulcrum to Rear" : "220cm",
-          "Max. Lens Height (Underslung)" : "717cm",
+          "Max. Lens Height (To Mitchell Mount, 90cm Column)" : "717cm",
           "Max. Weight" : "794kg",
           "Min. Weight" : "318kg",
           "Payload" : "80kg"
@@ -16662,9 +16903,11 @@
       "Version 8" : {
         "figures" : {
           "Column/Jib Travel" : "1217cm",
+          "Fulcrum Height (60cm Column)" : "124cm",
+          "Fulcrum Height (90cm Column)" : "154cm",
           "Fulcrum to Long End" : "805cm",
           "Fulcrum to Rear" : "220cm",
-          "Max. Lens Height (Underslung)" : "798cm",
+          "Max. Lens Height (To Mitchell Mount, 90cm Column)" : "798cm",
           "Max. Weight" : "809kg",
           "Min. Weight" : "329kg",
           "Payload" : "50kg"
@@ -16674,9 +16917,10 @@
       "Version 9" : {
         "figures" : {
           "Column/Jib Travel" : "319cm",
+          "Fulcrum Height (90 + 30cm Column)" : "184cm",
           "Fulcrum to Long End" : "253cm",
           "Fulcrum to Rear" : "220cm",
-          "Max. Lens Height (Underslung)" : "361cm",
+          "Max. Lens Height (To Mitchell Mount, 90 + 30cm Column)" : "361cm",
           "Max. Weight" : "548kg",
           "Min. Weight" : "272kg",
           "Payload" : "250kg",
@@ -16714,11 +16958,13 @@
     "Fulcrum to Long End" : "1682cm",
     "Fulcrum to Rear" : "2.79m",
     "Height" : "276.3 cm",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "177 cm",
     "Manufacturers" : "Grip Factory Munich",
-    "Max. Lens Height (Underslung)" : "1532cm",
+    "Max. Fulcrum Height" : "199cm",
+    "Max. Lens Height (To Mitchell Mount)" : "1532cm",
     "Max. Weight" : "2289kg",
+    "Min. Fulcrum Height" : "159cm",
     "Min. Transport Required" : [
       "Truck"
     ],
@@ -16762,7 +17008,7 @@
         "figures" : {
           "Column/Jib Travel" : "420cm",
           "Fulcrum to Long End" : "336cm",
-          "Max. Lens Height (Underslung)" : "424cm",
+          "Max. Lens Height (To Mitchell Mount)" : "424cm",
           "Max. Weight" : "935kg",
           "Min. Weight" : "661kg",
           "Payload" : "250kg",
@@ -16774,7 +17020,7 @@
         "figures" : {
           "Column/Jib Travel" : "1835cm",
           "Fulcrum to Long End" : "1225cm",
-          "Max. Lens Height (Underslung)" : "1131cm",
+          "Max. Lens Height (To Mitchell Mount)" : "1131cm",
           "Max. Weight" : "2223kg",
           "Min. Weight" : "893kg",
           "Payload" : "130kg",
@@ -16786,7 +17032,7 @@
         "figures" : {
           "Column/Jib Travel" : "1955cm",
           "Fulcrum to Long End" : "1286cm",
-          "Max. Lens Height (Underslung)" : "1217cm",
+          "Max. Lens Height (To Mitchell Mount)" : "1217cm",
           "Max. Weight" : "1820kg",
           "Min. Weight" : "846kg",
           "Payload" : "85kg"
@@ -16797,7 +17043,7 @@
         "figures" : {
           "Column/Jib Travel" : "2110cm",
           "Fulcrum to Long End" : "1384cm",
-          "Max. Lens Height (Underslung)" : "1295cm",
+          "Max. Lens Height (To Mitchell Mount)" : "1295cm",
           "Max. Weight" : "2016kg",
           "Min. Weight" : "882kg",
           "Payload" : "85kg"
@@ -16808,7 +17054,7 @@
         "figures" : {
           "Column/Jib Travel" : "2269cm",
           "Fulcrum to Long End" : "1484cm",
-          "Max. Lens Height (Underslung)" : "1374cm",
+          "Max. Lens Height (To Mitchell Mount)" : "1374cm",
           "Max. Weight" : "2113kg",
           "Min. Weight" : "895kg",
           "Payload" : "80kg"
@@ -16819,7 +17065,7 @@
         "figures" : {
           "Column/Jib Travel" : "2425cm",
           "Fulcrum to Long End" : "1582cm",
-          "Max. Lens Height (Underslung)" : "1452cm",
+          "Max. Lens Height (To Mitchell Mount)" : "1452cm",
           "Max. Weight" : "2309kg",
           "Min. Weight" : "915kg",
           "Payload" : "80kg"
@@ -16830,7 +17076,7 @@
         "figures" : {
           "Column/Jib Travel" : "2584cm",
           "Fulcrum to Long End" : "1682cm",
-          "Max. Lens Height (Underslung)" : "1532cm",
+          "Max. Lens Height (To Mitchell Mount)" : "1532cm",
           "Max. Weight" : "2289kg",
           "Min. Weight" : "927kg",
           "Payload" : "60kg"
@@ -16841,7 +17087,7 @@
         "figures" : {
           "Column/Jib Travel" : "576cm",
           "Fulcrum to Long End" : "434cm",
-          "Max. Lens Height (Underslung)" : "502cm",
+          "Max. Lens Height (To Mitchell Mount)" : "502cm",
           "Max. Weight" : "1102kg",
           "Min. Weight" : "678kg",
           "Payload" : "250kg",
@@ -16853,7 +17099,7 @@
         "figures" : {
           "Column/Jib Travel" : "735cm",
           "Fulcrum to Long End" : "534cm",
-          "Max. Lens Height (Underslung)" : "581cm",
+          "Max. Lens Height (To Mitchell Mount)" : "581cm",
           "Max. Weight" : "1284kg",
           "Min. Weight" : "730kg",
           "Payload" : "250kg",
@@ -16865,7 +17111,7 @@
         "figures" : {
           "Column/Jib Travel" : "891cm",
           "Fulcrum to Long End" : "632cm",
-          "Max. Lens Height (Underslung)" : "659cm",
+          "Max. Lens Height (To Mitchell Mount)" : "659cm",
           "Max. Weight" : "1465kg",
           "Min. Weight" : "747kg",
           "Payload" : "250kg",
@@ -16877,7 +17123,7 @@
         "figures" : {
           "Column/Jib Travel" : "1050cm",
           "Fulcrum to Long End" : "732cm",
-          "Max. Lens Height (Underslung)" : "738cm",
+          "Max. Lens Height (To Mitchell Mount)" : "738cm",
           "Max. Weight" : "1665kg",
           "Min. Weight" : "769kg",
           "Payload" : "250kg",
@@ -16889,7 +17135,7 @@
         "figures" : {
           "Column/Jib Travel" : "1205cm",
           "Fulcrum to Long End" : "830cm",
-          "Max. Lens Height (Underslung)" : "816cm",
+          "Max. Lens Height (To Mitchell Mount)" : "816cm",
           "Max. Weight" : "1880kg",
           "Min. Weight" : "802kg",
           "Payload" : "250kg",
@@ -16901,7 +17147,7 @@
         "figures" : {
           "Column/Jib Travel" : "1364cm",
           "Fulcrum to Long End" : "930cm",
-          "Max. Lens Height (Underslung)" : "896cm",
+          "Max. Lens Height (To Mitchell Mount)" : "896cm",
           "Max. Weight" : "2115kg",
           "Min. Weight" : "841kg",
           "Payload" : "250kg",
@@ -16913,7 +17159,7 @@
         "figures" : {
           "Column/Jib Travel" : "1520cm",
           "Fulcrum to Long End" : "1028cm",
-          "Max. Lens Height (Underslung)" : "974cm",
+          "Max. Lens Height (To Mitchell Mount)" : "974cm",
           "Max. Weight" : "1857kg",
           "Min. Weight" : "835kg",
           "Payload" : "140kg",
@@ -16925,7 +17171,7 @@
         "figures" : {
           "Column/Jib Travel" : "1679cm",
           "Fulcrum to Long End" : "1128cm",
-          "Max. Lens Height (Underslung)" : "1053cm",
+          "Max. Lens Height (To Mitchell Mount)" : "1053cm",
           "Max. Weight" : "2042kg",
           "Min. Weight" : "876kg",
           "Payload" : "140kg",
@@ -17005,8 +17251,10 @@
     "Fulcrum to Long End" : "45cm",
     "Fulcrum to Rear (Extended)" : "63cm",
     "Fulcrum to Rear (Retracted)" : "31cm",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Grip Factory Munich",
+    "Max. Fulcrum Height" : "167cm",
+    "Min. Fulcrum Height" : "97cm",
     "Min. Transport Required" : [
       "Van"
     ],
@@ -17065,8 +17313,10 @@
     "Fulcrum to Rear (Extended)" : "103 cm",
     "Fulcrum to Rear (Retracted)" : "48 cm",
     "Fulcrum to Short End" : "133 cm",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Grip Factory Munich",
+    "Max. Fulcrum Height" : "167cm",
+    "Min. Fulcrum Height" : "97cm",
     "Min. Transport Required" : [
       "Van"
     ],
@@ -17123,8 +17373,10 @@
     "Fulcrum to Long End" : "82cm",
     "Fulcrum to Rear (Extended)" : "100cm",
     "Fulcrum to Rear (Retracted)" : "31cm",
-    "Last edited time" : "2026-12-16T18:57:15.553Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Grip Factory Munich",
+    "Max. Fulcrum Height" : "167cm",
+    "Min. Fulcrum Height" : "97cm",
     "Min. Transport Required" : [
       "Van"
     ],
@@ -17318,12 +17570,15 @@
       "The rigging harness is 55 cm wide",
       "Set (GF-9150SS) comes on a Base Dolly with double-ended steering, with mounting column, Euro and Mitchell adapters and trolley, 362.7 kg; counterweights are extra"
     ],
+    "Fulcrum Height (60cm Column)" : "125cm",
+    "Fulcrum Height (90 + 30cm Column)" : "185cm",
+    "Fulcrum Height (90cm Column)" : "155cm",
     "Fulcrum to Long End" : "535cm",
     "Fulcrum to Rear" : "128cm",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
-    "Length (With Jacks)" : "60in",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
+    "Length (With Jacks, Dolly)" : "153.3cm",
     "Manufacturers" : "Grip Factory Munich",
-    "Max. Lens Height (Overslung)" : "613cm",
+    "Max. Lens Height (To Mitchell Mount, 90cm Column)" : "613cm",
     "Max. Weight" : "316kg",
     "Min. Transport Required" : [
       "Van"
@@ -17337,7 +17592,7 @@
     "Payload" : "18kg",
     "Tilt Range" : "+64°",
     "WebsiteURL" : "https://www.gripfactory.com/products/jibs/gf-multi-jib",
-    "Width" : "35in",
+    "Width (Dolly)" : "85.4cm",
     "id" : "364",
     "pdfTitles" : [
       "Spec Sheet",
@@ -17363,7 +17618,7 @@
           "Column/Jib Travel" : "682cm",
           "Fulcrum to Long End" : "415cm",
           "Fulcrum to Rear" : "198cm",
-          "Max. Lens Height (Overslung)" : "505cm",
+          "Max. Lens Height (To Mitchell Mount, 90cm Column)" : "505cm",
           "Max. Weight" : "246kg",
           "Min. Weight" : "60kg",
           "Payload" : "60kg"
@@ -17375,7 +17630,7 @@
           "Column/Jib Travel" : "539cm",
           "Fulcrum to Long End" : "335cm",
           "Fulcrum to Rear" : "128cm",
-          "Max. Lens Height (Overslung)" : "433cm",
+          "Max. Lens Height (To Mitchell Mount, 90cm Column)" : "433cm",
           "Max. Weight" : "302kg",
           "Min. Weight" : "50kg",
           "Payload" : "54kg"
@@ -17387,7 +17642,7 @@
           "Column/Jib Travel" : "414cm",
           "Fulcrum to Long End" : "265cm",
           "Fulcrum to Rear" : "148cm",
-          "Max. Lens Height (Overslung)" : "371cm",
+          "Max. Lens Height (To Mitchell Mount, 90cm Column)" : "371cm",
           "Max. Weight" : "202kg",
           "Min. Weight" : "48kg",
           "Payload" : "60kg"
@@ -17399,7 +17654,7 @@
           "Column/Jib Travel" : "718cm",
           "Fulcrum to Long End" : "435cm",
           "Fulcrum to Rear" : "198cm",
-          "Max. Lens Height (Overslung)" : "523cm",
+          "Max. Lens Height (To Mitchell Mount, 90cm Column)" : "523cm",
           "Max. Weight" : "257kg",
           "Min. Weight" : "61kg",
           "Payload" : "60kg"
@@ -17411,7 +17666,7 @@
           "Column/Jib Travel" : "628cm",
           "Fulcrum to Long End" : "385cm",
           "Fulcrum to Rear" : "128cm",
-          "Max. Lens Height (Overslung)" : "478cm",
+          "Max. Lens Height (To Mitchell Mount, 90cm Column)" : "478cm",
           "Max. Weight" : "306kg",
           "Min. Weight" : "54kg",
           "Payload" : "43kg"
@@ -17423,7 +17678,7 @@
           "Column/Jib Travel" : "628cm",
           "Fulcrum to Long End" : "385cm",
           "Fulcrum to Rear" : "148cm",
-          "Max. Lens Height (Overslung)" : "478cm",
+          "Max. Lens Height (To Mitchell Mount, 90cm Column)" : "478cm",
           "Max. Weight" : "307kg",
           "Min. Weight" : "55kg",
           "Payload" : "59kg"
@@ -17435,7 +17690,7 @@
           "Column/Jib Travel" : "772cm",
           "Fulcrum to Long End" : "465cm",
           "Fulcrum to Rear" : "198cm",
-          "Max. Lens Height (Overslung)" : "550cm",
+          "Max. Lens Height (To Mitchell Mount, 90cm Column)" : "550cm",
           "Max. Weight" : "268kg",
           "Min. Weight" : "64kg",
           "Payload" : "60kg"
@@ -17447,7 +17702,7 @@
           "Column/Jib Travel" : "718cm",
           "Fulcrum to Long End" : "435cm",
           "Fulcrum to Rear" : "128cm",
-          "Max. Lens Height (Overslung)" : "523cm",
+          "Max. Lens Height (To Mitchell Mount, 90cm Column)" : "523cm",
           "Max. Weight" : "310kg",
           "Min. Weight" : "58kg",
           "Payload" : "32kg"
@@ -17459,7 +17714,7 @@
           "Column/Jib Travel" : "682cm",
           "Fulcrum to Long End" : "415cm",
           "Fulcrum to Rear" : "148cm",
-          "Max. Lens Height (Overslung)" : "505cm",
+          "Max. Lens Height (To Mitchell Mount, 90cm Column)" : "505cm",
           "Max. Weight" : "309kg",
           "Min. Weight" : "57kg",
           "Payload" : "50kg"
@@ -17471,7 +17726,7 @@
           "Column/Jib Travel" : "808cm",
           "Fulcrum to Long End" : "485cm",
           "Fulcrum to Rear" : "128cm",
-          "Max. Lens Height (Overslung)" : "568cm",
+          "Max. Lens Height (To Mitchell Mount, 90cm Column)" : "568cm",
           "Max. Weight" : "312kg",
           "Min. Weight" : "60kg",
           "Payload" : "25kg"
@@ -17483,7 +17738,7 @@
           "Column/Jib Travel" : "808cm",
           "Fulcrum to Long End" : "485cm",
           "Fulcrum to Rear" : "148cm",
-          "Max. Lens Height (Overslung)" : "568cm",
+          "Max. Lens Height (To Mitchell Mount, 90cm Column)" : "568cm",
           "Max. Weight" : "313kg",
           "Min. Weight" : "61kg",
           "Payload" : "37kg"
@@ -17495,7 +17750,7 @@
           "Column/Jib Travel" : "898cm",
           "Fulcrum to Long End" : "535cm",
           "Fulcrum to Rear" : "128cm",
-          "Max. Lens Height (Overslung)" : "613cm",
+          "Max. Lens Height (To Mitchell Mount, 90cm Column)" : "613cm",
           "Max. Weight" : "316kg",
           "Min. Weight" : "64kg",
           "Payload" : "18kg"
@@ -17507,7 +17762,7 @@
           "Column/Jib Travel" : "862cm",
           "Fulcrum to Long End" : "515cm",
           "Fulcrum to Rear" : "148cm",
-          "Max. Lens Height (Overslung)" : "595cm",
+          "Max. Lens Height (To Mitchell Mount, 90cm Column)" : "595cm",
           "Max. Weight" : "316kg",
           "Min. Weight" : "64kg",
           "Payload" : "33kg"
@@ -17540,8 +17795,10 @@
     "Fulcrum to Rear (Extended)" : "54 cm",
     "Fulcrum to Rear (Retracted)" : "37 cm",
     "Fulcrum to Short End" : "103 cm",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Grip Factory Munich",
+    "Max. Fulcrum Height" : "168cm",
+    "Min. Fulcrum Height" : "98cm",
     "Min. Transport Required" : [
       "Van"
     ],
@@ -18097,12 +18354,14 @@
     "Fulcrum to Rear" : "6ft 4in",
     "Fulcrum to Short End" : "4ft 8in",
     "Height" : "6ft 4in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "11ft 3in",
     "Manufacturers" : "MovieBird",
+    "Max. Fulcrum Height" : "2.05m",
     "Max. Lens Height (Overslung)" : "23ft 6in",
     "Max. Lens Height (Underslung)" : "20ft 3in",
     "Max. Weight" : "1075kg",
+    "Min. Fulcrum Height" : "1.65m",
     "Min. Transport Required" : [
       "Truck"
     ],
@@ -18170,12 +18429,14 @@
     "Fulcrum to Rear" : "8ft 4in",
     "Fulcrum to Short End" : "8ft 8in",
     "Height" : "6ft 2in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "16ft 4in",
     "Manufacturers" : "MovieBird",
+    "Max. Fulcrum Height" : "2.4m",
     "Max. Lens Height (Overslung)" : "41ft",
     "Max. Lens Height (Underslung)" : "37ft 8in",
     "Max. Weight" : "2010kg",
+    "Min. Fulcrum Height" : "1.6m",
     "Min. Transport Required" : [
       "Truck"
     ],
@@ -18244,12 +18505,14 @@
     "Fulcrum to Rear" : "4ft 11in",
     "Fulcrum to Short End" : "3ft 7in",
     "Height" : "6ft",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "9ft",
     "Manufacturers" : "MovieBird",
+    "Max. Fulcrum Height" : "2.1m",
     "Max. Lens Height (Overslung)" : "19ft",
     "Max. Lens Height (Underslung)" : "16ft 2in",
     "Max. Weight" : "560kg",
+    "Min. Fulcrum Height" : "1.69m",
     "Min. Transport Required" : [
       "Van"
     ],
@@ -18322,11 +18585,13 @@
     "Fulcrum to Rear" : "8ft 6in",
     "Fulcrum to Short End" : "11ft 8in",
     "Height" : "6ft 5in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "18ft 1in",
     "Manufacturers" : "MovieBird",
+    "Max. Fulcrum Height" : "2.46m",
     "Max. Lens Height (Underslung)" : "46ft 9in",
     "Max. Weight" : "2750kg",
+    "Min. Fulcrum Height" : "1.66m",
     "Min. Transport Required" : [
       "Van"
     ],
@@ -18392,14 +18657,16 @@
     "Fulcrum to Rear" : "11ft 5in",
     "Fulcrum to Short End" : "11ft 7in",
     "Height" : "2.22 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "23ft",
     "Manufacturers" : "MovieBird",
     "Max. Column/Jib Height" : "3.5 m",
+    "Max. Fulcrum Height" : "3.5m",
     "Max. Lens Height (Overslung)" : "20.35 m",
     "Max. Lens Height (Underslung)" : "19.35 m",
     "Max. Weight" : "4580kg",
     "Min. Column/Jib Height" : "1.7 m",
+    "Min. Fulcrum Height" : "1.7m",
     "Min. Transport Required" : [
       "Truck"
     ],
@@ -18466,13 +18733,15 @@
     "Fulcrum to Rear" : "8ft 2in",
     "Fulcrum to Short End" : "9ft 5in",
     "Height" : "6ft 7in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "17ft 7in",
     "Manufacturers" : "MovieBird",
     "Max. Column/Jib Height" : "2.1 m",
+    "Max. Fulcrum Height" : "2.25m",
     "Max. Lens Height (Underslung)" : "37ft 2in",
     "Max. Weight" : "1700kg",
     "Min. Column/Jib Height" : "1.65 m",
+    "Min. Fulcrum Height" : "1.8m",
     "Min. Transport Required" : [
       "Truck"
     ],
@@ -19897,11 +20166,13 @@
     "Fulcrum to Rear" : "2.02 m",
     "Fulcrum to Short End" : "5ft",
     "Height" : "1.73 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "3ft 10in",
     "Manufacturers" : "Servicevision",
+    "Max. Fulcrum Height" : "1.85m",
     "Max. Lens Height (Overslung)" : "23ft 10in",
     "Max. Weight" : "500kg",
+    "Min. Fulcrum Height" : "1.49m",
     "Min. Lens Height" : "-11ft 10in",
     "Min. Transport Required" : [
       "Truck"
@@ -19964,10 +20235,12 @@
     "Fulcrum to Rear" : "2.3 m",
     "Fulcrum to Short End" : "2.1 m",
     "Height" : "1.99 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "4.4 m",
     "Manufacturers" : "Servicevision",
+    "Max. Fulcrum Height" : "2.07m",
     "Max. Width" : "1.44 m",
+    "Min. Fulcrum Height" : "1.71m",
     "Min. Transport Required" : [
       "Truck"
     ],
@@ -20030,12 +20303,14 @@
     "Fulcrum to Rear" : "9ft 2in",
     "Fulcrum to Short End" : "7ft 5in",
     "Height" : "7ft",
-    "Last edited time" : "2026-12-18T08:18:20.741Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "5ft 10in",
     "Manufacturers" : "Servicevision",
+    "Max. Fulcrum Height" : "2.47m",
     "Max. Lens Height (Overslung)" : "46ft 3in",
     "Max. Lens Height (Underslung)" : "42ft 8in",
     "Max. Weight" : "5085lb",
+    "Min. Fulcrum Height" : "1.65m",
     "Min. Lens Height" : "-7.57 m",
     "Min. Transport Required" : [
       "Truck"
@@ -20075,33 +20350,35 @@
     "versions" : {
       "On ECS Base" : {
         "figures" : {
-          "Max. Lens Height (Overslung)" : "48ft 1in",
           "Max. Lens Height (Overslung, M7 Evo)" : "51ft 1in",
-          "Max. Lens Height (Underslung)" : "45ft 9in",
+          "Max. Lens Height (To Mitchell Mount, Overslung)" : "48ft 1in",
+          "Max. Lens Height (To Mitchell Mount, Underslung)" : "45ft 9in",
           "Max. Weight" : "6535lb"
         },
         "place" : 1
       },
       "On Mini Mav" : {
         "figures" : {
-          "Max. Lens Height (Overslung)" : "48ft 5in",
-          "Max. Lens Height (Underslung)" : "46ft 1in",
+          "Max. Lens Height (To Mitchell Mount, Overslung)" : "48ft 5in",
+          "Max. Lens Height (To Mitchell Mount, Underslung)" : "46ft 1in",
           "Max. Weight" : "16940lb"
         },
         "place" : 2
       },
       "On Scorpio Base" : {
         "figures" : {
+          "Max. Fulcrum Height" : "2.47m",
           "Max. Lens Height (Overslung)" : "46ft 3in",
           "Max. Lens Height (Underslung)" : "42ft 8in",
-          "Max. Weight" : "5085lb"
+          "Max. Weight" : "5085lb",
+          "Min. Fulcrum Height" : "1.65m"
         },
         "place" : 4
       },
       "On Ultra ATB Base" : {
         "figures" : {
-          "Max. Lens Height (Overslung)" : "50ft 1in",
-          "Max. Lens Height (Underslung)" : "47ft 9in",
+          "Max. Lens Height (To Mitchell Mount, Overslung)" : "50ft 1in",
+          "Max. Lens Height (To Mitchell Mount, Underslung)" : "47ft 9in",
           "Max. Weight" : "6535lb"
         },
         "place" : 3
@@ -20141,10 +20418,12 @@
     "Fulcrum to Rear" : "4ft 2in",
     "Fulcrum to Short End" : "2ft 9in",
     "Height" : "5ft 3in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "3ft 10in",
     "Manufacturers" : "Servicevision",
+    "Max. Fulcrum Height" : "1.78m",
     "Max. Lens Height (Overslung)" : "14ft 3in",
+    "Min. Fulcrum Height" : "1.42m",
     "Min. Lens Height" : "-2ft 9in",
     "Min. Transport Required" : [
       "Van"
@@ -20212,14 +20491,16 @@
     "Fulcrum to Rear" : "4.12 m",
     "Fulcrum to Short End" : "3.38 m",
     "Height" : "2.39 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "7.5 m",
     "Manufacturers" : "Servicevision",
     "Max. Column/Jib Height" : "3.1 m",
+    "Max. Fulcrum Height" : "3.4m",
     "Max. Lens Height (Overslung)" : "22.7 m",
     "Max. Lens Height (Underslung)" : "21.5 m",
     "Max. Weight" : "5600 kg",
     "Min. Column/Jib Height" : "1.4 m",
+    "Min. Fulcrum Height" : "1.7m",
     "Min. Transport Required" : [
       "Articulated Truck"
     ],
@@ -20261,8 +20542,10 @@
         "figures" : {
           "Arm Travel" : "20.5 m",
           "Fulcrum to Long End" : "23.75 m",
+          "Max. Fulcrum Height" : "3.4m",
           "Max. Lens Height (Overslung)" : "22.7 m",
           "Max. Lens Height (Underslung)" : "21.5 m",
+          "Min. Fulcrum Height" : "1.7m",
           "Payload" : "60 kg"
         },
         "place" : 1
@@ -20299,12 +20582,14 @@
     "Fulcrum to Rear" : "2.42 m",
     "Fulcrum to Short End" : "7ft 6in",
     "Height" : "6ft 11in",
-    "Last edited time" : "2026-12-18T08:18:20.741Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "5ft 11in",
     "Manufacturers" : "Servicevision",
+    "Max. Fulcrum Height" : "2.14m",
     "Max. Lens Height (Overslung)" : "40ft",
     "Max. Lens Height (Underslung)" : "36ft",
     "Max. Weight" : "2123kg",
+    "Min. Fulcrum Height" : "1.66m",
     "Min. Lens Height" : "-21ft 1in",
     "Min. Transport Required" : [
       "Truck"
@@ -20342,33 +20627,35 @@
     "versions" : {
       "On ECS Base" : {
         "figures" : {
-          "Max. Lens Height (Overslung)" : "44ft 4in",
           "Max. Lens Height (Overslung, M7 Evo)" : "47ft 4in",
-          "Max. Lens Height (Underslung)" : "42ft",
+          "Max. Lens Height (To Mitchell Mount, Overslung)" : "44ft 4in",
+          "Max. Lens Height (To Mitchell Mount, Underslung)" : "42ft",
           "Max. Weight" : "5740lb"
         },
         "place" : 2
       },
       "On Mini Mav" : {
         "figures" : {
-          "Max. Lens Height (Overslung)" : "44ft 7in",
-          "Max. Lens Height (Underslung)" : "42ft 3in",
+          "Max. Lens Height (To Mitchell Mount, Overslung)" : "44ft 7in",
+          "Max. Lens Height (To Mitchell Mount, Underslung)" : "42ft 3in",
           "Max. Weight" : "16360lb"
         },
         "place" : 3
       },
       "On Olympian III" : {
         "figures" : {
-          "Max. Lens Height (Overslung)" : "41ft 10in",
-          "Max. Lens Height (Underslung)" : "39ft 6in"
+          "Max. Lens Height (To Mitchell Mount, Overslung)" : "41ft 10in",
+          "Max. Lens Height (To Mitchell Mount, Underslung)" : "39ft 6in"
         },
         "place" : 1
       },
       "On Scorpio Base" : {
         "figures" : {
+          "Max. Fulcrum Height" : "2.14m",
           "Max. Lens Height (Overslung)" : "40ft",
           "Max. Lens Height (Underslung)" : "36ft",
-          "Max. Weight" : "2123kg"
+          "Max. Weight" : "2123kg",
+          "Min. Fulcrum Height" : "1.66m"
         },
         "place" : 4
       }
@@ -20404,14 +20691,16 @@
     "Fulcrum to Long End" : "23ft",
     "Fulcrum to Rear" : "6ft",
     "Fulcrum to Short End" : "5ft",
-    "Height" : "5ft 3in",
-    "Last edited time" : "2026-12-18T08:18:20.741Z",
+    "Height" : "2m",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "3ft 10in",
     "Manufacturers" : "Servicevision",
-    "Max. Lens Height (Overslung)" : "24ft 3in",
+    "Max. Fulcrum Height" : "2.1m",
+    "Max. Lens Height (To Mitchell Mount, Overslung)" : "24ft 3in",
     "Max. Lens Height (Underslung)" : "21ft 11in",
     "Max. Weight" : "2291lb",
     "Max. Width" : "144 cm",
+    "Min. Fulcrum Height" : "1.8m",
     "Min. Lens Height" : "-13ft 1in",
     "Min. Transport Required" : [
       "Truck"
@@ -20450,25 +20739,27 @@
     "versions" : {
       "On Raptor" : {
         "figures" : {
-          "Max. Lens Height (Overslung)" : "27ft 4in",
-          "Max. Lens Height (Underslung)" : "25ft",
+          "Max. Lens Height (To Mitchell Mount, Overslung)" : "27ft 4in",
+          "Max. Lens Height (To Mitchell Mount, Underslung)" : "25ft",
           "Max. Weight" : "4150lb"
         },
         "place" : 2
       },
       "On Scorpio Base" : {
         "figures" : {
-          "Max. Lens Height (Overslung)" : "24ft 3in",
+          "Max. Fulcrum Height" : "2.1m",
+          "Max. Lens Height (To Mitchell Mount, Overslung)" : "24ft 3in",
           "Max. Lens Height (Underslung)" : "21ft 11in",
-          "Max. Weight" : "2291lb"
+          "Max. Weight" : "2291lb",
+          "Min. Fulcrum Height" : "1.8m"
         },
         "place" : 3
       },
       "On Ultra Hy Hy Base" : {
         "figures" : {
-          "Max. Lens Height (Overslung)" : "25ft 4in",
           "Max. Lens Height (Overslung, M7 Evo)" : "28ft 4in",
-          "Max. Lens Height (Underslung)" : "23ft",
+          "Max. Lens Height (To Mitchell Mount, Overslung)" : "25ft 4in",
+          "Max. Lens Height (To Mitchell Mount, Underslung)" : "23ft",
           "Max. Weight" : "2423lb"
         },
         "place" : 1
@@ -20505,11 +20796,13 @@
     "Fulcrum to Rear" : "5ft 7in",
     "Fulcrum to Short End" : "3ft 5in",
     "Height" : "1.72 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "3ft 10in",
     "Manufacturers" : "Servicevision",
+    "Max. Fulcrum Height" : "1.85m",
     "Max. Lens Height (Overslung)" : "19ft 2in",
     "Max. Weight" : "350kg",
+    "Min. Fulcrum Height" : "1.49m",
     "Min. Lens Height" : "-7ft 3in",
     "Min. Transport Required" : [
       "Van"
@@ -20815,15 +21108,16 @@
       "Adjustable damping is built in",
       "Optional encoders on pan and tilt"
     ],
+    "Fulcrum Height" : "3ft 9in",
     "Fulcrum to Long End" : "10ft 11in",
     "Fulcrum to Short End" : "3ft",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "17ft 7in",
     "Manufacturers" : "Aerocrane",
     "Max. Fulcrum to Rear" : "4ft 8in",
-    "Max. Lens Height (Overslung)" : "12ft 5in",
+    "Max. Lens Height (To Nose Bracket, Overslung)" : "12ft 5in",
     "Min. Fulcrum to Rear" : "2ft 7in",
-    "Min. Lens Height" : "-5ft 3in",
+    "Min. Lens Height (To Nose Bracket)" : "-5ft 3in",
     "Min. Transport Required" : [
       "Van"
     ],
@@ -20877,15 +21171,16 @@
       "Packs into three flight cases",
       "Optional encoders on pan and tilt"
     ],
+    "Fulcrum Height" : "3ft 9in",
     "Fulcrum to Long End" : "7ft",
     "Fulcrum to Short End" : "3ft",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "13ft 7in",
     "Manufacturers" : "Aerocrane",
     "Max. Fulcrum to Rear" : "4ft 8in",
-    "Max. Lens Height (Overslung)" : "9ft 4in",
+    "Max. Lens Height (To Nose Bracket, Overslung)" : "9ft 4in",
     "Min. Fulcrum to Rear" : "2ft 7in",
-    "Min. Lens Height" : "-2ft 2in",
+    "Min. Lens Height (To Nose Bracket)" : "-2ft 2in",
     "Min. Transport Required" : [
       "Van"
     ],
@@ -22437,14 +22732,16 @@
     "Fulcrum to Short End" : "7ft 10in",
     "Height" : "7ft 1in",
     "Height (Low Profile Wheels)" : "2.06 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "16ft 2in",
     "Manufacturers" : "Louma",
     "Max. Column/Jib Height" : "7ft 3in",
+    "Max. Fulcrum Height" : "2.36m",
     "Max. Lens Height (Overslung)" : "37ft",
     "Max. Lens Height (Underslung)" : "33ft",
     "Max. Weight" : "1700kg",
     "Min. Column/Jib Height" : "5ft 6in",
+    "Min. Fulcrum Height" : "1.68m",
     "Min. Lens Height (Overslung)" : "1.1 m",
     "Min. Transport Required" : [
       "Truck"
@@ -22545,8 +22842,12 @@
       "Runs on mains, or up to 10 hours on an optional battery",
       "Track is 61 cm wide, in 1.2 and 1.8 m lengths"
     ],
+    "Fulcrum Height (35 + 50cm Riser)" : "1.57m",
+    "Fulcrum Height (35cm Riser)" : "1.07m",
+    "Fulcrum Height (50cm Riser)" : "1.22m",
+    "Fulcrum Height (No Riser)" : "0.72m",
     "Fulcrum to Long End" : "1.3 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Mark Roberts Motion Control",
     "Max. Lens Height (On Pedestal)" : "2.6 m",
     "Max. Weight (On Pedestal)" : "78 kg",
@@ -23262,12 +23563,14 @@
     "Fulcrum to Rear" : "2.36 m",
     "Fulcrum to Short End" : "2.69 m",
     "Height" : "2.1 m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "5.05 m",
     "Manufacturers" : "Supertechno",
+    "Max. Fulcrum Height" : "2.24m",
     "Max. Lens Height (Overslung)" : "10.4 m",
     "Max. Lens Height (Underslung)" : "9.2 m",
     "Max. Weight" : "1360 kg",
+    "Min. Fulcrum Height" : "1.79m",
     "Min. Transport Required" : [
       "Truck"
     ],
@@ -23612,11 +23915,13 @@
     "Fulcrum to Long End" : "11ft 4in",
     "Fulcrum to Rear" : "5ft 10in",
     "Fulcrum to Short End" : "4ft 8in",
-    "Last edited time" : "2026-12-18T08:18:20.741Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "10ft 10in",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
+    "Max. Fulcrum Height" : "5ft 6in",
     "Max. Lens Height (Overslung)" : "17ft 10in",
     "Max. Lens Height (Underslung)" : "13ft 1in",
+    "Min. Fulcrum Height" : "4ft 2in",
     "Min. Transport Required" : [
       "Van"
     ],
@@ -23648,15 +23953,19 @@
     "versions" : {
       "On Hybrid IV" : {
         "figures" : {
+          "Max. Fulcrum Height" : "6ft 7in",
           "Max. Lens Height (Overslung)" : "18ft 11in",
-          "Max. Lens Height (Underslung)" : "14ft 2in"
+          "Max. Lens Height (Underslung)" : "14ft 2in",
+          "Min. Fulcrum Height" : "3ft"
         },
         "place" : 1
       },
       "Standard" : {
         "figures" : {
+          "Max. Fulcrum Height" : "5ft 6in",
           "Max. Lens Height (Overslung)" : "17ft 10in",
-          "Max. Lens Height (Underslung)" : "13ft 1in"
+          "Max. Lens Height (Underslung)" : "13ft 1in",
+          "Min. Fulcrum Height" : "4ft 2in"
         },
         "place" : 2
       }
@@ -24843,8 +25152,8 @@
     ],
     "Inside Length" : "1255mm",
     "Inside Width" : "600mm",
-    "Last edited time" : "2026-12-16T23:04:20.962Z",
-    "Manufacturers" : "Magliner Backstage",
+    "Last edited time" : "2026-12-18T14:11:15.854Z",
+    "Manufacturers" : "Backstage Equipment",
     "Min. Weight" : "30kg",
     "Name" : "Magliner Senior Modified with 10” Wheels",
     "Payload" : "362kg",
@@ -24890,10 +25199,10 @@
     "Inside Length" : "925mm",
     "Inside Length (Bottom Shelf)" : "36 5/8in",
     "Inside Width" : "600mm",
-    "Last edited time" : "2026-12-16T23:04:20.962Z",
+    "Last edited time" : "2026-12-18T14:11:15.854Z",
     "Length" : "48 1/2in",
     "Length (Upright)" : "17 1/2in",
-    "Manufacturers" : "Magliner Backstage",
+    "Manufacturers" : "Backstage Equipment",
     "Min. Weight" : "99 lb",
     "Name" : "Magliner Junior Modified with 10” Wheels",
     "Payload" : "1000 lb",
@@ -30744,12 +31053,14 @@
     "Fulcrum to Rear" : "6ft 11in",
     "Fulcrum to Short End" : "4ft 8in",
     "Height" : "5ft 5in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "11ft 1in",
     "Manufacturers" : "MovieBird",
+    "Max. Fulcrum Height" : "2.07m",
     "Max. Lens Height (Overslung)" : "26ft 2in",
     "Max. Lens Height (Underslung)" : "24ft 7in",
     "Max. Weight" : "1010kg",
+    "Min. Fulcrum Height" : "1.41m",
     "Min. Transport Required" : [
       "Truck"
     ],
@@ -31702,12 +32013,14 @@
     "Fulcrum to Rear" : "9ft 2in",
     "Fulcrum to Short End" : "8ft 11in",
     "Height" : "6ft 8in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "5.53 m",
     "Manufacturers" : "Supertechno",
+    "Max. Fulcrum Height" : "2.76m",
     "Max. Lens Height (Overslung)" : "51ft 10in",
     "Max. Lens Height (Underslung)" : "48ft",
     "Max. Weight" : "3158 kg",
+    "Min. Fulcrum Height" : "1.78m",
     "Min. Transport Required" : [
       "Truck"
     ],
@@ -32218,12 +32531,14 @@
     "Fulcrum to Rear" : "9ft 2in",
     "Fulcrum to Short End" : "7ft 10 in",
     "Height" : "7ft",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "5ft 10in",
     "Manufacturers" : "Servicevision",
+    "Max. Fulcrum Height" : "2.47m",
     "Max. Lens Height (Overslung)" : "54ft 8in",
     "Max. Lens Height (Underslung)" : "50ft 9in",
     "Max. Weight" : "2473kg",
+    "Min. Fulcrum Height" : "1.65m",
     "Min. Lens Height" : "-31ft 6in",
     "Min. Transport Required" : [
       "Truck"
@@ -39488,12 +39803,13 @@
       "On the Fisher 11, all three need the Centre Mount and its 12in riser",
       "Maker's codes: Model 20 JIB20, Model 21 JIB21, Model 22 JIB22"
     ],
+    "Fulcrum Height (Centre Mount)" : "5ft 2 1/4in",
     "Fulcrum to Long End" : "99 1/2in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "J.L. Fisher",
-    "Max. Height (Centre Mount)" : "11ft 5in",
+    "Max. Lens Height (To Mitchell Mount, Centre Mount)" : "11ft 5in",
     "Max. Weight" : "161lb",
-    "Min. Height (Centre Mount)" : "-1ft 6in",
+    "Min. Lens Height (To Mitchell Mount, Centre Mount)" : "-1ft 6in",
     "Name" : "Fisher 20, 21 and 22 Jib Arms",
     "Payload (Accessory Weights)" : "175lb",
     "Payload (Standard Weights)" : "124lb",
@@ -39521,11 +39837,13 @@
       "Model 20" : {
         "figures" : {
           "Fulcrum to Long End" : "51 1/2in",
-          "Max. Height (Beam)" : "8ft 6in",
-          "Max. Height (Centre Mount)" : "8ft 3in",
+          "Max. Fulcrum Height (Beam)" : "6ft 2 1/4in",
+          "Max. Lens Height (To Mitchell Mount, Beam)" : "8ft 6in",
+          "Max. Lens Height (To Mitchell Mount, Centre Mount)" : "8ft 3in",
           "Max. Weight" : "127lb",
-          "Min. Height (Beam)" : "-3in",
-          "Min. Height (Centre Mount)" : "1ft 7in",
+          "Min. Fulcrum Height (Beam)" : "2ft 1 1/4in",
+          "Min. Lens Height (To Mitchell Mount, Beam)" : "-3in",
+          "Min. Lens Height (To Mitchell Mount, Centre Mount)" : "1ft 7in",
           "Payload (Accessory Weights)" : "184lb",
           "Payload (Standard Weights)" : "132lb"
         },
@@ -39534,11 +39852,13 @@
       "Model 21" : {
         "figures" : {
           "Fulcrum to Long End" : "68 1/2in",
-          "Max. Height (Beam)" : "9ft 6in",
-          "Max. Height (Centre Mount)" : "9ft 4in",
+          "Max. Fulcrum Height (Beam)" : "6ft 2 1/4in",
+          "Max. Lens Height (To Mitchell Mount, Beam)" : "9ft 6in",
+          "Max. Lens Height (To Mitchell Mount, Centre Mount)" : "9ft 4in",
           "Max. Weight" : "134lb",
-          "Min. Height (Beam)" : "-1ft",
-          "Min. Height (Centre Mount)" : "6in",
+          "Min. Fulcrum Height (Beam)" : "2ft 1 1/4in",
+          "Min. Lens Height (To Mitchell Mount, Beam)" : "-1ft",
+          "Min. Lens Height (To Mitchell Mount, Centre Mount)" : "6in",
           "Payload (Accessory Weights)" : "164lb",
           "Payload (Standard Weights)" : "118lb"
         },
@@ -39547,9 +39867,9 @@
       "Model 22" : {
         "figures" : {
           "Fulcrum to Long End" : "99 1/2in",
-          "Max. Height (Centre Mount)" : "11ft 5in",
+          "Max. Lens Height (To Mitchell Mount, Centre Mount)" : "11ft 5in",
           "Max. Weight" : "161lb",
-          "Min. Height (Centre Mount)" : "-1ft 6in",
+          "Min. Lens Height (To Mitchell Mount, Centre Mount)" : "-1ft 6in",
           "Payload (Accessory Weights)" : "175lb",
           "Payload (Standard Weights)" : "124lb"
         },
@@ -53368,9 +53688,11 @@
       "Panther: \"the perfect partner for our X-Type Dolly\"",
       "Maker's code: 314725"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "124.6cm",
     "Manufacturers" : "Panther Europe",
+    "Max. Fulcrum Height" : "161cm",
+    "Min. Fulcrum Height" : "94cm",
     "Min. Weight" : "19.5kg",
     "Name" : "Vario Jib PRO S",
     "Payload" : "50kg",
@@ -53403,7 +53725,9 @@
       },
       "Extended + 0.5 m Extension" : {
         "figures" : {
-          "Length" : "124.6cm"
+          "Length" : "124.6cm",
+          "Max. Fulcrum Height" : "161cm",
+          "Min. Fulcrum Height" : "94cm"
         },
         "place" : 3
       },
@@ -54213,8 +54537,10 @@
       "Takes up to 4 CP/1 BR counterweights, or 2 CP/1 BR and 2 CP/2 BR; they aren't included",
       "Maker's code: TJ/1"
     ],
-    "Last edited time" : "2026-12-16T18:57:15.553Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Elemack",
+    "Max. Fulcrum Height" : "1.35m",
+    "Min. Fulcrum Height" : "0.7m",
     "Name" : "Elemack Tipula Jib",
     "WebsiteURL" : "https://web.archive.org/web/20230922223230/http://www.elemack.com/page5.html",
     "id" : "C28417E3-495F-4E63-B9E8-26BCF06A6DE1",
@@ -54603,9 +54929,11 @@
       "On the Magnum's base it can also go on the Movietech Crane Column",
       "Maker's code: 1301"
     ],
-    "Last edited time" : "2026-12-16T18:57:15.553Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Movietech",
+    "Max. Fulcrum Height" : "170cm",
     "Max. Length" : "3.5m",
+    "Min. Fulcrum Height" : "102cm",
     "Min. Length" : "1m",
     "Name" : "Movietech Gizmo Jib",
     "WebsiteURL" : "https://www.movietech.de/en/jibs/gizmo-jib-modular-camera-jib/",
@@ -54642,9 +54970,11 @@
       "Lifts and lowers with the Magnum's column",
       "The 272cm is the highest platform, to the Euro adapter, on the standard version"
     ],
-    "Last edited time" : "2026-12-16T18:57:15.553Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Movietech",
     "Max. Column/Jib Height (Standard Version)" : "272cm",
+    "Max. Fulcrum Height" : "176cm",
+    "Min. Fulcrum Height" : "108cm",
     "Name" : "Movietech Kirin Duo Jib",
     "Payload" : "250kg",
     "Payload (High Rig)" : "200kg",
@@ -55653,7 +55983,8 @@
       "Takes the Electra / Nike crane arm",
       "Maker's code: 3902"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Fulcrum Height" : "4ft 4in",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Name" : "ATB II",
     "WebsiteURL" : "https://www.chapman-leonard.com/product/atb-ii/",
@@ -62127,7 +62458,8 @@
       "Also works on the ATB base",
       "Maker's code: 3410"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Fulcrum Height" : "4ft 4in",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Max. Lens Height" : "14ft",
     "Name" : "Electra II / Nike",
@@ -63985,8 +64317,10 @@
     ],
     "Fulcrum to Long End" : "5.7m",
     "Fulcrum to Rear" : "1.5m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Panther Europe",
+    "Max. Fulcrum Height" : "1.93m",
+    "Min. Fulcrum Height" : "1.26m",
     "Name" : "Foxy Pro Jib",
     "Payload" : "40kg",
     "WebsiteURL" : "https://www.panther.tv/p/foxy-pro-jib",
@@ -64040,6 +64374,8 @@
         "figures" : {
           "Fulcrum to Long End" : "5.7m",
           "Fulcrum to Rear" : "1.5m",
+          "Max. Fulcrum Height" : "1.93m",
+          "Min. Fulcrum Height" : "1.26m",
           "Payload" : "40kg"
         },
         "place" : 4
@@ -64351,13 +64687,15 @@
       "Pivots at 188cm on the GF-Base Dolly and 173cm on the GF-Tripod, in every version",
       "Heights are GFM's, measured to the mounting plate, not the lens"
     ],
+    "Fulcrum Height" : "188cm",
+    "Fulcrum Height (GF-Tripod)" : "173cm",
     "Fulcrum to Long End" : "935cm",
     "Fulcrum to Rear" : "248cm",
     "Fulcrum to Rear (GF-Tripod)" : "225cm",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Grip Factory Munich",
-    "Max. Lens Height (Underslung)" : "1006cm",
-    "Max. Lens Height (Underslung, GF-Tripod)" : "900cm",
+    "Max. Lens Height (To Mitchell Mount)" : "1006cm",
+    "Max. Lens Height (To Mitchell Mount, GF-Tripod)" : "900cm",
     "Max. Weight" : "507kg",
     "Max. Weight (GF-Tripod)" : "406kg",
     "Min. Weight" : "255kg",
@@ -64402,10 +64740,10 @@
           "Column/Jib Travel (GF-Tripod)" : "319cm",
           "Column/Jib Travel (GF-Tripod, 100cm Rear Extension)" : "359cm",
           "Fulcrum to Long End" : "235cm",
-          "Max. Lens Height (Underslung)" : "376cm",
-          "Max. Lens Height (Underslung, 100cm Rear Extension)" : "376cm",
-          "Max. Lens Height (Underslung, GF-Tripod)" : "342cm",
-          "Max. Lens Height (Underslung, GF-Tripod, 100cm Rear Extension)" : "362cm",
+          "Max. Lens Height (To Mitchell Mount)" : "376cm",
+          "Max. Lens Height (To Mitchell Mount, 100cm Rear Extension)" : "376cm",
+          "Max. Lens Height (To Mitchell Mount, GF-Tripod)" : "342cm",
+          "Max. Lens Height (To Mitchell Mount, GF-Tripod, 100cm Rear Extension)" : "362cm",
           "Max. Weight" : "232kg",
           "Max. Weight (100cm Rear Extension)" : "256kg",
           "Max. Weight (GF-Tripod)" : "137kg",
@@ -64423,8 +64761,8 @@
           "Column/Jib Travel" : "1617cm",
           "Column/Jib Travel (GF-Tripod)" : "1436cm",
           "Fulcrum to Long End" : "935cm",
-          "Max. Lens Height (Underslung)" : "1006cm",
-          "Max. Lens Height (Underslung, GF-Tripod)" : "900cm",
+          "Max. Lens Height (To Mitchell Mount)" : "1006cm",
+          "Max. Lens Height (To Mitchell Mount, GF-Tripod)" : "900cm",
           "Max. Weight" : "507kg",
           "Max. Weight (GF-Tripod)" : "406kg",
           "Min. Weight" : "255kg",
@@ -64438,8 +64776,8 @@
           "Column/Jib Travel" : "539cm",
           "Column/Jib Travel (GF-Tripod)" : "478cm",
           "Fulcrum to Long End" : "335cm",
-          "Max. Lens Height (Underslung)" : "466cm",
-          "Max. Lens Height (Underslung, GF-Tripod)" : "421cm",
+          "Max. Lens Height (To Mitchell Mount)" : "466cm",
+          "Max. Lens Height (To Mitchell Mount, GF-Tripod)" : "421cm",
           "Max. Weight" : "274kg",
           "Max. Weight (GF-Tripod)" : "177kg",
           "Min. Weight" : "210kg",
@@ -64455,10 +64793,10 @@
           "Column/Jib Travel (GF-Tripod)" : "558cm",
           "Column/Jib Travel (GF-Tripod, 100cm Rear Extension)" : "628cm",
           "Fulcrum to Long End" : "385cm",
-          "Max. Lens Height (Underslung)" : "511cm",
-          "Max. Lens Height (Underslung, 100cm Rear Extension)" : "511cm",
-          "Max. Lens Height (Underslung, GF-Tripod)" : "461cm",
-          "Max. Lens Height (Underslung, GF-Tripod, 100cm Rear Extension)" : "496cm",
+          "Max. Lens Height (To Mitchell Mount)" : "511cm",
+          "Max. Lens Height (To Mitchell Mount, 100cm Rear Extension)" : "511cm",
+          "Max. Lens Height (To Mitchell Mount, GF-Tripod)" : "461cm",
+          "Max. Lens Height (To Mitchell Mount, GF-Tripod, 100cm Rear Extension)" : "496cm",
           "Max. Weight" : "297kg",
           "Max. Weight (100cm Rear Extension)" : "336kg",
           "Max. Weight (GF-Tripod)" : "199kg",
@@ -64476,8 +64814,8 @@
           "Column/Jib Travel" : "808cm",
           "Column/Jib Travel (GF-Tripod)" : "718cm",
           "Fulcrum to Long End" : "485cm",
-          "Max. Lens Height (Underslung)" : "601cm",
-          "Max. Lens Height (Underslung, GF-Tripod)" : "541cm",
+          "Max. Lens Height (To Mitchell Mount)" : "601cm",
+          "Max. Lens Height (To Mitchell Mount, GF-Tripod)" : "541cm",
           "Max. Weight" : "346kg",
           "Max. Weight (GF-Tripod)" : "248kg",
           "Min. Weight" : "220kg",
@@ -64493,10 +64831,10 @@
           "Column/Jib Travel (GF-Tripod)" : "798cm",
           "Column/Jib Travel (GF-Tripod, 100cm Rear Extension)" : "898cm",
           "Fulcrum to Long End" : "535cm",
-          "Max. Lens Height (Underslung)" : "646cm",
-          "Max. Lens Height (Underslung, 100cm Rear Extension)" : "646cm",
-          "Max. Lens Height (Underslung, GF-Tripod)" : "581cm",
-          "Max. Lens Height (Underslung, GF-Tripod, 100cm Rear Extension)" : "631cm",
+          "Max. Lens Height (To Mitchell Mount)" : "646cm",
+          "Max. Lens Height (To Mitchell Mount, 100cm Rear Extension)" : "646cm",
+          "Max. Lens Height (To Mitchell Mount, GF-Tripod)" : "581cm",
+          "Max. Lens Height (To Mitchell Mount, GF-Tripod, 100cm Rear Extension)" : "631cm",
           "Max. Weight" : "330kg",
           "Max. Weight (100cm Rear Extension)" : "374kg",
           "Max. Weight (GF-Tripod)" : "237kg",
@@ -64514,8 +64852,8 @@
           "Column/Jib Travel" : "1078cm",
           "Column/Jib Travel (GF-Tripod)" : "957cm",
           "Fulcrum to Long End" : "635cm",
-          "Max. Lens Height (Underslung)" : "736cm",
-          "Max. Lens Height (Underslung, GF-Tripod)" : "661cm",
+          "Max. Lens Height (To Mitchell Mount)" : "736cm",
+          "Max. Lens Height (To Mitchell Mount, GF-Tripod)" : "661cm",
           "Max. Weight" : "369kg",
           "Max. Weight (GF-Tripod)" : "278kg",
           "Min. Weight" : "229kg",
@@ -64531,10 +64869,10 @@
           "Column/Jib Travel (GF-Tripod)" : "1037cm",
           "Column/Jib Travel (GF-Tripod, 100cm Rear Extension)" : "1168cm",
           "Fulcrum to Long End" : "685cm",
-          "Max. Lens Height (Underslung)" : "781cm",
-          "Max. Lens Height (Underslung, 100cm Rear Extension)" : "781cm",
-          "Max. Lens Height (Underslung, GF-Tripod)" : "701cm",
-          "Max. Lens Height (Underslung, GF-Tripod, 100cm Rear Extension)" : "766cm",
+          "Max. Lens Height (To Mitchell Mount)" : "781cm",
+          "Max. Lens Height (To Mitchell Mount, 100cm Rear Extension)" : "781cm",
+          "Max. Lens Height (To Mitchell Mount, GF-Tripod)" : "701cm",
+          "Max. Lens Height (To Mitchell Mount, GF-Tripod, 100cm Rear Extension)" : "766cm",
           "Max. Weight" : "438kg",
           "Max. Weight (100cm Rear Extension)" : "469kg",
           "Max. Weight (GF-Tripod)" : "308kg",
@@ -64552,8 +64890,8 @@
           "Column/Jib Travel" : "1348cm",
           "Column/Jib Travel (GF-Tripod)" : "1197cm",
           "Fulcrum to Long End" : "785cm",
-          "Max. Lens Height (Underslung)" : "871cm",
-          "Max. Lens Height (Underslung, GF-Tripod)" : "781cm",
+          "Max. Lens Height (To Mitchell Mount)" : "871cm",
+          "Max. Lens Height (To Mitchell Mount, GF-Tripod)" : "781cm",
           "Max. Weight" : "464kg",
           "Max. Weight (GF-Tripod)" : "358kg",
           "Min. Weight" : "240kg",
@@ -64567,8 +64905,8 @@
           "Column/Jib Travel" : "1437cm",
           "Column/Jib Travel (GF-Tripod)" : "1277cm",
           "Fulcrum to Long End" : "835cm",
-          "Max. Lens Height (Underslung)" : "916cm",
-          "Max. Lens Height (Underslung, GF-Tripod)" : "821cm",
+          "Max. Lens Height (To Mitchell Mount)" : "916cm",
+          "Max. Lens Height (To Mitchell Mount, GF-Tripod)" : "821cm",
           "Max. Weight" : "488kg",
           "Max. Weight (GF-Tripod)" : "388kg",
           "Min. Weight" : "250kg",
@@ -92434,11 +92772,13 @@
       "Maker's code: 4310",
       "Chapman's 2023 Olympian Series manual gives 18 mph"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "7ft 8 1/4in",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
+    "Max. Fulcrum Height (Crane Arm Set-up)" : "8ft 4in",
     "Max. Lens Height" : "13ft 10in",
     "Max. Lens Height (Crane Arm Set-up)" : "22ft 6in",
+    "Min. Fulcrum Height (Crane Arm Set-up)" : "1ft 7in",
     "Min. Weight" : "1800lb",
     "Name" : "Olympian",
     "Payload" : "1700lb",
@@ -95197,11 +95537,13 @@
     "Fulcrum to Long End (With Extension)" : "11m",
     "Fulcrum to Rear" : "2.4m",
     "Fulcrum to Short End" : "2.25m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Servicevision",
+    "Max. Fulcrum Height" : "2.25m",
     "Max. Lens Height (Underslung)" : "7.7m",
     "Max. Lens Height (Underslung, With Extension)" : "9.4m",
     "Max. Weight" : "1500kg",
+    "Min. Fulcrum Height" : "1.75m",
     "Min. Weight" : "840kg",
     "Name" : "Scorpio 30+7",
     "Payload (Overslung)" : "30kg",
@@ -95334,9 +95676,10 @@
       "A switch sends the arm to a fixed position for safety",
       "Pan and tilt use the same motors"
     ],
+    "Fulcrum Height" : "2.3m",
     "Fulcrum to Long End" : "5.6m",
     "Fulcrum to Rear" : "2.3m",
-    "Last edited time" : "2026-12-18T08:18:20.741Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length (Arm)" : "7.9m",
     "Manufacturers" : "Servicevision",
     "Name" : "Scorpio Arm",
@@ -95396,6 +95739,7 @@
       },
       "18ft" : {
         "figures" : {
+          "Fulcrum Height" : "2.3m",
           "Fulcrum to Long End" : "5.6m",
           "Fulcrum to Rear" : "2.3m",
           "Length (Arm)" : "7.9m",
@@ -95427,7 +95771,8 @@
       "Certified to European safety standards",
       "Each build's total weight includes its counterweights and the full payload"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Fulcrum Height (With Bazooka 300mm)" : "1.925m",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length (Dolly)" : "1.6m",
     "Manufacturers" : "Servicevision",
     "Max. Weight" : "1267kg",
@@ -95463,6 +95808,7 @@
     "versions" : {
       "10m" : {
         "figures" : {
+          "Fulcrum Height" : "1.625m",
           "Max. Weight" : "944kg",
           "Min. Weight" : "352kg",
           "Payload" : "70kg"
@@ -95471,6 +95817,7 @@
       },
       "11m" : {
         "figures" : {
+          "Fulcrum Height" : "1.625m",
           "Max. Weight" : "1030kg",
           "Min. Weight" : "360kg",
           "Payload" : "70kg"
@@ -95487,6 +95834,7 @@
       },
       "3m" : {
         "figures" : {
+          "Fulcrum Height" : "1.625m",
           "Max. Weight" : "392.5kg",
           "Min. Weight" : "262kg",
           "Payload" : "76kg"
@@ -95495,6 +95843,7 @@
       },
       "4m" : {
         "figures" : {
+          "Fulcrum Height" : "1.625m",
           "Max. Weight" : "468.5kg",
           "Min. Weight" : "275kg",
           "Payload" : "76kg"
@@ -95503,6 +95852,7 @@
       },
       "5m" : {
         "figures" : {
+          "Fulcrum Height" : "1.625m",
           "Max. Weight" : "530.5kg",
           "Min. Weight" : "280kg",
           "Payload" : "76kg"
@@ -95511,6 +95861,7 @@
       },
       "7m" : {
         "figures" : {
+          "Fulcrum Height" : "1.625m",
           "Max. Weight" : "681.2kg",
           "Min. Weight" : "295.7kg",
           "Payload" : "76kg"
@@ -95519,6 +95870,7 @@
       },
       "9m" : {
         "figures" : {
+          "Fulcrum Height" : "1.625m",
           "Max. Weight" : "835kg",
           "Min. Weight" : "340kg",
           "Payload" : "70kg"
@@ -95882,8 +96234,9 @@
       "Maker's code: 4110",
       "Eight wheels, with power to four"
     ],
+    "Fulcrum Height" : "2ft 8in",
     "Height" : "3ft 5in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "5ft 4in",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Max. Lens Height (Turret and Camera)" : "9ft",
@@ -97128,8 +97481,10 @@
       "Comes with its own qualified driver",
       "Maker's code: 6510"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
+    "Max. Fulcrum Height" : "10ft 9in",
+    "Min. Fulcrum Height" : "9ft 3in",
     "Name" : "Super Nova",
     "Payload (Platform and 2ft Riser)" : "2700lb",
     "Speed" : "50mph",
@@ -97363,11 +97718,12 @@
       "Drives Fujifilm and Canon broadcast zooms, and cine lenses",
       "Weighs 300 kg with a camera and lens of up to 13 kg, by Technocrane's spec sheet"
     ],
+    "Fulcrum Height" : "1.42m",
     "Fulcrum to Long End" : "3.5m",
     "Fulcrum to Rear" : "1.25m",
     "Fulcrum to Short End" : "0.98m",
     "Height" : "1.5m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length (Retracted)" : "2.23m",
     "Manufacturers" : "Supertechno",
     "Max. Lens Height (Overslung)" : "4.72m",
@@ -97944,8 +98300,10 @@
       "Comes with its own qualified driver",
       "Maker's code: 6420"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
+    "Max. Fulcrum Height" : "9ft 6in",
+    "Min. Fulcrum Height" : "8ft",
     "Name" : "Titan II",
     "Speed" : "50mph",
     "WebsiteURL" : "https://www.chapman-leonard.com/product/titan-ii/",
@@ -99197,8 +99555,9 @@
       "Turrets, risers and extensions available",
       "Maker's code: 3710"
     ],
+    "Fulcrum Height" : "4ft 11in",
     "Height" : "5ft 9.25in",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "7ft 10.4in",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Max. Lens Height (With 12in Riser)" : "16ft 2in",
@@ -99234,9 +99593,11 @@
       "Extensions with quick lock: 0.5m (314728, 3.7kg), 1m (314729, 6.5kg), 1.5m (314580, 8.6kg)",
       "The counterweight outrigger telescopes"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "427.5cm",
     "Manufacturers" : "Panther Europe",
+    "Max. Fulcrum Height" : "161cm",
+    "Min. Fulcrum Height" : "94cm",
     "Min. Weight" : "28kg",
     "Name" : "Vario Jib PRO L",
     "Payload" : "20kg",
@@ -99285,6 +99646,8 @@
       "Extended + 1.5 m Extension" : {
         "figures" : {
           "Length" : "427.5cm",
+          "Max. Fulcrum Height" : "161cm",
+          "Min. Fulcrum Height" : "94cm",
           "Payload" : "20kg"
         },
         "place" : 5
@@ -99316,9 +99679,11 @@
       "Extensions with quick lock: 0.5m (314728, 3.7kg), 1m (314729, 6.5kg), 1.5m (314580, 8.6kg)",
       "The counterweight outrigger telescopes"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "326.5cm",
     "Manufacturers" : "Panther Europe",
+    "Max. Fulcrum Height" : "161cm",
+    "Min. Fulcrum Height" : "94cm",
     "Min. Weight" : "23.5kg",
     "Name" : "Vario Jib PRO M",
     "Payload" : "40kg",
@@ -99367,6 +99732,8 @@
       "Extended + 1.5 m Extension" : {
         "figures" : {
           "Length" : "326.5cm",
+          "Max. Fulcrum Height" : "161cm",
+          "Min. Fulcrum Height" : "94cm",
           "Payload" : "40kg"
         },
         "place" : 5
@@ -100342,8 +100709,9 @@
       "All-terrain tyres for off-road and performance tyres for the race track",
       "Mini rain deflector, shaker box and stills plate available"
     ],
+    "Fulcrum Height" : "2.7m",
     "Horse Power" : "525 HP",
-    "Last edited time" : "2026-12-16T19:54:17.951Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Metro Camera Cars",
     "Name" : "Arm Car / U-Crane",
     "Payload (Flight Head Falcon)" : "80lb",
@@ -101243,8 +101611,9 @@
       "The crane's 20 kg payload includes the 8.2 kg Titan LT head: Motoframes gives camera rigs of up to 10.1 kg in its standard set-up, and 11 kg on its home page",
       "Length, width and height are the standard BMW X3 M40i (G01)'s, from BMW; the camera car's platforms, frames and rigging add to them."
     ],
+    "Fulcrum Height" : "2.19m",
     "Height (Base Vehicle)" : "1676mm",
-    "Last edited time" : "2026-12-16T19:54:17.951Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length (Base Vehicle)" : "4716mm",
     "Manufacturers" : "Motoframes",
     "Name" : "CamCar - BMW X3 M40i",
@@ -102254,7 +102623,8 @@
       "Highest lens height on Performance Filmworks' Mercedes ML63, articulated crane swung out to the side: 19ft 4in with the 18ft crane, 25ft with the 26ft crane (lower over the front or back)",
       "Highest lens height on Performance Filmworks' Toyota Tundra, articulated crane swung out to the side: 19ft 9in with the 18ft crane, 25ft 4in with the 26ft crane (lower over the front or back)"
     ],
-    "Last edited time" : "2026-12-16T19:54:17.951Z",
+    "Fulcrum Height" : "8ft 8in",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length (Arm)" : "18ft",
     "Manufacturers" : "Performance Filmworks",
     "Name" : "Edge Crane",
@@ -104393,9 +104763,10 @@
       "Travels in its own truck, or tows its accessories on a trailer",
       "Studded winter tyres available"
     ],
+    "Fulcrum Height" : "2.3m",
     "Height (With Arm)" : "290cm",
     "Horse Power" : "585 HP",
-    "Last edited time" : "2026-12-16T19:54:17.951Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "485cm",
     "Length (With 14ft Arm)" : "660cm",
     "Manufacturers" : "Ljud & Bildmedia",
@@ -104482,9 +104853,10 @@
       "0 to 60mph in 3.7 seconds",
       "Height is the standard Mercedes-AMG GLE 63 S SUV's, from Mercedes-Benz; the camera car's platforms, frames and rigging add to it."
     ],
+    "Fulcrum Height" : "2.7m",
     "Height (Base Vehicle)" : "70.2in",
     "Horse Power" : "603 HP",
-    "Last edited time" : "2026-12-16T19:54:17.951Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Camera Car Systems",
     "Name" : "Mercedes GLE 63S AMG",
     "WebsiteURL" : "https://www.southeastarmcar.com/camera-cars",
@@ -104591,9 +104963,10 @@
       "Arm weighs 365kg with its maximum payload in the standard 12ft set-up",
       "Holds a stable shot at up to 160kph"
     ],
+    "Fulcrum Height" : "2.3m",
     "Height (With Arm)" : "2900mm",
     "Horse Power" : "510 HP",
-    "Last edited time" : "2026-12-16T19:54:17.951Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "4820mm",
     "Manufacturers" : "Scorpio Ops",
     "Name" : "Mercedes ML63",
@@ -104697,8 +105070,9 @@
       "Seats five to six",
       "4MATIC all-wheel drive and a seven-speed automatic"
     ],
+    "Fulcrum Height" : "2.7m",
     "Horse Power" : "510 HP",
-    "Last edited time" : "2026-12-16T19:54:17.951Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Camera Car Systems",
     "Name" : "Mercedes ML63 AMG",
     "Speed" : "Move to features: 'Keeps the picture stable at up to 100mph'",
@@ -104765,8 +105139,9 @@
       "Drives on streets, racetracks, off road, sand, snow and ice",
       "Arrives on set in an enclosed transport"
     ],
+    "Fulcrum Height" : "8ft 8in",
     "Horse Power" : "555 HP",
-    "Last edited time" : "2026-12-16T19:54:17.951Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Performance Filmworks",
     "Name" : "Mercedes ML63 AMG EDGE System",
     "Riders (Including Driver)" : "6",
@@ -105192,8 +105567,9 @@
       "Deck heights from 6in; front deck up to 4ft, back deck up to 5ft 6in",
       "HME headset intercom for everyone in the car, precision drivers included"
     ],
+    "Fulcrum Height" : "2.7m",
     "Horse Power" : "342 BHP",
-    "Last edited time" : "2026-12-16T19:54:17.951Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Filmotechnic Canada",
     "Name" : "ML55 Chase Car",
     "Speed (Shock Absorber System)" : "180 km/h",
@@ -106469,9 +106845,10 @@
       "Top speed of the car itself 173 mph; the Ultra Arm is rated 75 mph and over",
       "Standard car's width with mirrors: 84.8in (Porsche)"
     ],
+    "Fulcrum Height" : "7ft 3in",
     "Fulcrum to Long End (Ultra Arm)" : "12ft",
     "Height (Base Vehicle)" : "67.0in",
-    "Last edited time" : "2026-12-16T19:54:17.951Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length (Base Vehicle)" : "190.8in",
     "Manufacturers" : "Velocity Tracking Vehicles",
     "Name" : "Porsche Cayenne Arm Car",
@@ -106560,8 +106937,9 @@
       "Takes the U-Crane or a Spring Mount post with Flight Heads",
       "0 to 60mph in 4 seconds"
     ],
+    "Fulcrum Height" : "2.7m",
     "Horse Power" : "500 HP",
-    "Last edited time" : "2026-12-16T19:54:17.951Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Camera Car Systems",
     "Name" : "Porsche Cayenne Turbo",
     "WebsiteURL" : "https://www.southeastarmcar.com/camera-cars",
@@ -107940,7 +108318,8 @@
       "Flight Head V stabilised head: carries up to 40 kg and weighs 24 kg",
       "Width is the standard Mercedes-Benz ML 63 AMG (W 164)'s, from Mercedes-Benz; the camera car's platforms, frames and rigging add to it."
     ],
-    "Last edited time" : "2026-12-16T19:54:17.951Z",
+    "Fulcrum Height" : "2.7m",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "ACS France",
     "Name" : "Russian Arm - Mercedes ML63",
     "Payload (Arm)" : "50kg",
@@ -107981,8 +108360,9 @@
       "Russian Arm with a Flight Head",
       "Length and height are the standard Mercedes-Benz ML 55 AMG (W 163)'s, from Mercedes-Benz; the camera car's platforms, frames and rigging add to them."
     ],
+    "Fulcrum Height" : "2.7m",
     "Height (Base Vehicle)" : "1804mm",
-    "Last edited time" : "2026-12-16T19:54:17.951Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length (Base Vehicle)" : "4635mm",
     "Manufacturers" : "CQN",
     "Name" : "Russian Arm on Mercedes ML 55 AMG with Flighthead",
@@ -108490,9 +108870,10 @@
       "A 2024 VW Crafter production van with a 32in screen fed from the car can follow it",
       "Length, width and height are the standard Volkswagen Touareg R's, from Volkswagen; the camera car's platforms, frames and rigging add to them."
     ],
+    "Fulcrum Height" : "2.23m",
     "Height (Base Vehicle)" : "1717mm",
     "Horse Power" : "500 HP",
-    "Last edited time" : "2026-12-16T19:54:17.951Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length (Base Vehicle)" : "4878mm",
     "Manufacturers" : "SQNC Sweden",
     "Name" : "SQNC Camera Car",
@@ -108898,8 +109279,9 @@
       "Matt-black wrap to cut reflections",
       "Length, width and height are the standard BMW X5 xDrive50i (E70)'s, from BMW, the height without the roof aerial (1776mm with it); the camera car's platforms, frames and rigging add to them."
     ],
+    "Fulcrum Height" : "2.25m",
     "Height (Base Vehicle)" : "1739mm",
-    "Last edited time" : "2026-12-16T19:54:17.951Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length (Base Vehicle)" : "4854mm",
     "Manufacturers" : "Think Foundry",
     "Name" : "Think Foundry Camera Car",
@@ -109715,9 +110097,10 @@
       "Based in Calgary",
       "The U-CRANE's fulcrum sits 8ft off the ground"
     ],
+    "Fulcrum Height" : "8ft",
     "Fulcrum to Long End" : "20ft",
     "Horse Power" : "560 HP",
-    "Last edited time" : "2026-12-18T08:18:20.741Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Revered Cinema",
     "Max. Lens Height" : "20ft",
     "Min. Lens Height" : "12in",
@@ -109744,6 +110127,7 @@
     "versions" : {
       "Extended Arm" : {
         "figures" : {
+          "Fulcrum Height" : "8ft",
           "Fulcrum to Long End" : "20ft",
           "Max. Lens Height" : "20ft"
         },
@@ -109949,8 +110333,9 @@
       "Moviebird says it is the sole U-Crane representative in Scandinavia",
       "Length, width and height are the standard Mercedes-AMG GLC 43 SUV (X 253)'s, from Mercedes-Benz; the camera car's platforms, frames and rigging add to them."
     ],
+    "Fulcrum Height" : "2.7m",
     "Height (Base Vehicle)" : "64.1in",
-    "Last edited time" : "2026-12-16T19:54:17.951Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length (Base Vehicle)" : "183.5in",
     "Manufacturers" : "Moviebird Norway",
     "Min. Transport Required" : [
@@ -109987,8 +110372,9 @@
       "Joystick consoles inside the car",
       "Length and height are the standard Mercedes-Benz ML 55 AMG (W 163)'s, from Mercedes-Benz; the camera car's platforms, frames and rigging add to them."
     ],
+    "Fulcrum Height" : "2.7m",
     "Height (Base Vehicle)" : "1804mm",
-    "Last edited time" : "2026-12-16T19:54:17.951Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length (Base Vehicle)" : "4635mm",
     "Manufacturers" : "XD motion",
     "Name" : "U-Crane - ML55 Chase Car",
@@ -110035,9 +110421,10 @@
       "Runs on 32 to 42V DC",
       "Payload with the 5.5m arm 110kg, with the 6.5m arm 100kg"
     ],
+    "Fulcrum Height" : "2.7m",
     "Fulcrum to Long End" : "4.3m",
     "Fulcrum to Long End (Long Arm)" : "7.6m",
-    "Last edited time" : "2026-12-16T19:54:17.951Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Filmotechnic",
     "Min. Weight" : "375kg",
     "Name" : "U-Crane 6",
@@ -110099,8 +110486,9 @@
       "Zoom motor",
       "Stabilised 12V and 24V camera power"
     ],
+    "Fulcrum Height" : "2.7m",
     "Horse Power" : "500 HP",
-    "Last edited time" : "2026-12-16T19:54:17.951Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Moving Cine Company",
     "Name" : "U-Crane 6 - Mercedes GL",
     "Payload" : "40kg",
@@ -110143,9 +110531,10 @@
       "MovMax rain deflector available",
       "Length, width and height are the standard Porsche Cayenne Turbo (957)'s, from Porsche; the camera car's platforms, frames and rigging add to them."
     ],
+    "Fulcrum Height" : "2.7m",
     "Height (Base Vehicle)" : "1694mm",
     "Horse Power" : "500 HP",
-    "Last edited time" : "2026-12-16T19:54:17.951Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length (Base Vehicle)" : "4795mm",
     "Manufacturers" : "Cinetecs",
     "Name" : "U-Crane Arm Car - Porsche Cayenne Turbo",
@@ -110179,8 +110568,9 @@
       "The arm can go on almost any car within 6 hours",
       "Length, width and height are the standard Porsche Cayenne Turbo (955)'s, from Porsche; the camera car's platforms, frames and rigging add to them."
     ],
+    "Fulcrum Height" : "2.1m",
     "Height (Base Vehicle)" : "1699mm",
-    "Last edited time" : "2026-12-16T19:54:17.951Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length (Base Vehicle)" : "4786mm",
     "Manufacturers" : "Cinecrane",
     "Name" : "U-Crane Arm Dynamic",
@@ -110219,10 +110609,11 @@
       "Weather-resistant",
       "Runs on 48V DC from four 12V batteries"
     ],
+    "Fulcrum Height" : "2.1m",
     "Fulcrum to Long End" : "3.6m",
     "Fulcrum to Rear" : "1.1m",
     "Height (Arm Unit)" : "0.75m",
-    "Last edited time" : "2026-12-16T19:54:17.951Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Filmotechnic",
     "Max. Lens Height (Underslung)" : "3.6m",
     "Max. Weight (With Camera Equipment)" : "230kg",
@@ -110277,8 +110668,9 @@
       "Stabilised 12V and 24V camera power",
       "Flight Head Falcon stabilised head"
     ],
+    "Fulcrum Height" : "2.1m",
     "Horse Power" : "456 HP",
-    "Last edited time" : "2026-12-16T19:54:17.951Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Moving Cine Company",
     "Name" : "U-Crane Dynamic - Audi SQ7",
     "Road Legal" : true,
@@ -110749,10 +111141,11 @@
       "Wireless monitoring for director, DOP, AC and operators",
       "Length, width and height are the standard BMW X5 (E70)'s, from BMW; the camera car's platforms, frames and rigging add to them."
     ],
+    "Fulcrum Height" : "2.29m",
     "Fulcrum to Long End" : "12ft",
     "Height (Base Vehicle)" : "1776mm",
     "Horse Power" : "320 BHP",
-    "Last edited time" : "2026-12-16T19:54:17.951Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length (Base Vehicle)" : "4857mm",
     "Manufacturers" : "Mighty Sky",
     "Name" : "Ultra Arm Tracking Vehicle",
@@ -126294,10 +126687,10 @@
     "Inside Length (Top Shelf)" : "28 1/2in",
     "Inside Width (Bottom Shelf)" : "19in",
     "Inside Width (Top Shelf)" : "18in",
-    "Last edited time" : "2026-12-18T08:18:20.741Z",
+    "Last edited time" : "2026-12-18T14:11:15.854Z",
     "Length" : "39 5/8in",
     "Length (Upright)" : "17 7/8in",
-    "Manufacturers" : "Magliner Backstage",
+    "Manufacturers" : "Backstage Equipment",
     "Min. Weight" : "69lb",
     "Name" : "Magliner Mini",
     "Payload" : "1000lb",
@@ -137094,13 +137487,15 @@
     "Fulcrum to Rear" : "12ft 11in",
     "Fulcrum to Short End" : "3.25m",
     "Height" : "2.56m",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "23ft 7in",
     "Manufacturers" : "Supertechno",
     "Max. Column/Jib Height" : "4.12m",
+    "Max. Fulcrum Height" : "3.8m",
     "Max. Lens Height (Overslung)" : "68ft 5in",
     "Max. Lens Height (Underslung)" : "64ft 3in",
     "Max. Weight" : "4116kg",
+    "Min. Fulcrum Height" : "2.16m",
     "Name" : "Supertechno64",
     "Payload" : "70kg",
     "Speed" : "3m/s",
@@ -137983,13 +138378,13 @@
       "Full air suspension adjusting 15 times a second",
       "11 attachment points all round for tow dollies"
     ],
-    "Last edited time" : "2026-12-16T19:54:17.951Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Length" : "23ft 3in",
     "Manufacturers" : "Ciné Mobile",
-    "Max. Lens Height (Arm Forward)" : "23ft",
-    "Max. Lens Height (Arm to the Rear)" : "20ft 6in",
-    "Max. Lens Height (Arm to the Side)" : "21ft 6in",
-    "Max. Lens Height (Front Platform)" : "11ft 6in",
+    "Max. Lens Height (To Mitchell Mount, Arm Forward)" : "23ft",
+    "Max. Lens Height (To Mitchell Mount, Arm to the Rear)" : "20ft 6in",
+    "Max. Lens Height (To Mitchell Mount, Arm to the Side)" : "21ft 6in",
+    "Max. Lens Height (To Mitchell Mount, Front Platform)" : "11ft 6in",
     "Min. Weight" : "21000lb",
     "Name" : "Shotmaker Elite",
     "Payload (Arm)" : "600lb",
@@ -138159,10 +138554,13 @@
       "Its transport lorry is 4.1 m tall"
     ],
     "Fulcrum to Long End (Long Arm)" : "20ft",
-    "Last edited time" : "2026-12-16T19:54:17.951Z",
+    "Last edited time" : "2026-12-18T15:42:29.506Z",
     "Manufacturers" : "Bickers Action",
     "Name" : "U-Crane 4 Stealth ML63 AMG",
     "Speed (Pan)" : "360° in 4.5 seconds",
+    "Tilt Range (Front)" : "+20°",
+    "Tilt Range (Rear)" : "+36°",
+    "Tilt Range (Side)" : "+35°",
     "WebsiteURL" : "https://www.bickers.co.uk/tracking_equipment/u-crane-6-gle63s/",
     "id" : "49E1E26D-0CAA-4DE5-B75E-340CC37BF876",
     "whereToGet" : {
@@ -139194,6 +139592,50 @@
       "regions" : {
         "Europe" : "Buy",
         "North America" : "Buy"
+      }
+    }
+  },
+  {
+    "Arm Travel" : "15ft 11in",
+    "Category" : "Remote Systems",
+    "Created Date" : "2026-12-18T12:45:39.056Z",
+    "DescriptionText" : "Scorpio 20L is a remote system from Servicevision, manoeuvrable across sets and locations. It matches the Scorpio 23L in form and performance, though the telescopic arm provides a slightly reduced reach.",
+    "Last edited time" : "2026-12-18T12:46:53.118Z",
+    "Length" : "5ft 10in",
+    "Manufacturers" : "Servicevision",
+    "Max. Column/Jib Height" : "6ft 10in",
+    "Max. Lens Height" : "21ft 8in",
+    "Min. Column/Jib Height" : "5ft 6in",
+    "Min. Length" : "4ft 7in",
+    "Name" : "Scorpio 20L",
+    "WebsiteURL" : "https://en-gb.panavision.com/grip-remote/remote-systems/product-detail/s20a-scorpio-20",
+    "Width" : "2ft 1in",
+    "id" : "1329EA1B-BD90-44A9-9D05-A920E80BB2B3",
+    "pdfTitles" : [
+      "Spec Sheet"
+    ],
+    "pdfTypes" : [
+      "Spec Sheet"
+    ],
+    "pdfURLs" : [
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/scorpio-20l-56b3aa7d92.pdf"
+    ],
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/scorpio-20l-2a7140abf1.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/scorpio-20l-6d64a0b245.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/scorpio-20l-937d234795.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/scorpio-20l-a58ec570dc.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/scorpio-20l-95fd912535.png" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/scorpio-20l-58aee3dea5.heic",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/scorpio-20l-f318f2ad4d.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/scorpio-20l-dbbd35a715.heic"
+    },
+    "photoURLs" : [
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/scorpio-20l-2a7140abf1.png",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/scorpio-20l-937d234795.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/scorpio-20l-95fd912535.png",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/scorpio-20l-f318f2ad4d.jpg"
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-18",
+      "regions" : {
+        "UK" : "Hire"
       }
     }
   }

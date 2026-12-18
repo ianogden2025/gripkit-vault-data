@@ -653,6 +653,7 @@
     },
     "Louma" : {
       "checked" : "2026-12-18",
+      "logo" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/louma-ddacfdf919.png",
       "website" : "https://louma.co.uk/"
     },
     "MAT - Technology" : {
@@ -670,6 +671,9 @@
     "MUVIA" : {
       "checked" : "2026-12-18",
       "website" : "https://www.muvia.cz/"
+    },
+    "Magliner" : {
+      "logo" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/magliner-e7d6bffc5b.jpg"
     },
     "Magliner Backstage" : {
       "checked" : "2026-12-18",
@@ -708,6 +712,10 @@
       "logo" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/matthews-studio-equipment-inc-4e2efca0af.png",
       "tile" : "1a1a1a",
       "website" : "https://www.msegrip.com/"
+    },
+    "Mayberry Studio Products" : {
+      "logo" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mayberry-studio-products-b4cee1702f.png",
+      "tile" : "313639"
     },
     "MediaMotos" : {
       "checked" : "2026-12-18",
