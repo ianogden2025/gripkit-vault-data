@@ -1,60 +1,60 @@
 {
-  "commit" : "7319bed1b94672ea1b2b90e399be0b26bf15e532",
+  "commit" : "755ee4a84c0ccd24f1ccec6fb974916f40530c3b",
   "currentTag" : "v2.0.0",
-  "dataVersion" : "v2.0.34",
+  "dataVersion" : "v2.0.35",
   "files" : [
     {
       "name" : "items",
       "path" : "data/items.json",
       "schemaVersion" : 1,
-      "sha256" : "05bb6d550b25e55829b0ace82114d9c785af9628459288c512e2c58ce5c10988",
-      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@7319bed1b94672ea1b2b90e399be0b26bf15e532/data/items.json"
+      "sha256" : "c4fb17b58659714f7454aed0f640808fa2fbc2600c96421bfa918716b03359e2",
+      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@755ee4a84c0ccd24f1ccec6fb974916f40530c3b/data/items.json"
     },
     {
       "name" : "rentalcompanies",
       "path" : "data/rentalcompanies.json",
       "schemaVersion" : 1,
       "sha256" : "283128696407217015ba6f866890bb0a841bc98e0f7a337bdf1367d8272a81b1",
-      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@7319bed1b94672ea1b2b90e399be0b26bf15e532/data/rentalcompanies.json"
+      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@755ee4a84c0ccd24f1ccec6fb974916f40530c3b/data/rentalcompanies.json"
     },
     {
       "name" : "guide",
       "path" : "data/guide.json",
       "schemaVersion" : 1,
       "sha256" : "52fdc09211ff3d0e52b0b716af7941937b9e78046545d09cf85b800b9ef76539",
-      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@7319bed1b94672ea1b2b90e399be0b26bf15e532/data/guide.json"
+      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@755ee4a84c0ccd24f1ccec6fb974916f40530c3b/data/guide.json"
     },
     {
       "name" : "shelves",
       "path" : "data/shelves.json",
       "schemaVersion" : 1,
       "sha256" : "07159457ad7e98aec46e645b962e0a5d1062cb5e7fd23587449e27536e14519f",
-      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@7319bed1b94672ea1b2b90e399be0b26bf15e532/data/shelves.json"
+      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@755ee4a84c0ccd24f1ccec6fb974916f40530c3b/data/shelves.json"
     },
     {
       "name" : "searchtags",
       "path" : "data/searchtags.json",
       "schemaVersion" : 1,
       "sha256" : "6afca1874134e25ff538bd12c92549ecb818b60c4b03efa0fdde880e1e359182",
-      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@7319bed1b94672ea1b2b90e399be0b26bf15e532/data/searchtags.json"
+      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@755ee4a84c0ccd24f1ccec6fb974916f40530c3b/data/searchtags.json"
     },
     {
       "name" : "brands",
       "path" : "data/brands.json",
       "schemaVersion" : 1,
       "sha256" : "6782608e10e58a6a07f4735285a3181ab2743ff7b938ff9457c4ea29bed57485",
-      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@7319bed1b94672ea1b2b90e399be0b26bf15e532/data/brands.json"
+      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@755ee4a84c0ccd24f1ccec6fb974916f40530c3b/data/brands.json"
     },
     {
       "name" : "shops",
       "path" : "data/shops.json",
       "schemaVersion" : 1,
       "sha256" : "235c7e24051ab86396491b2d747ef4a3ae4706f34ce2c28523798f6f31a5b9d1",
-      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@7319bed1b94672ea1b2b90e399be0b26bf15e532/data/shops.json"
+      "url" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@755ee4a84c0ccd24f1ccec6fb974916f40530c3b/data/shops.json"
     }
   ],
-  "lastUpdated" : "2026-12-18T22:22:52Z",
+  "lastUpdated" : "2026-12-18T22:41:30Z",
   "manifestVersion" : 1,
-  "whatsNewSHA256" : "823d32f56a5f4fba03d4d945d0a88d860323d354550f2fc2b866f1ed16e96a0d",
-  "whatsNewURL" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@7319bed1b94672ea1b2b90e399be0b26bf15e532/whatsnew.json"
+  "whatsNewSHA256" : "fb47e7a1db33096b43a5a8d868d81bdda7a9725a4f3fdee64adefd24de4af95e",
+  "whatsNewURL" : "https://cdn.jsdelivr.net/gh/ianogden2025/gripkit-vault-data@755ee4a84c0ccd24f1ccec6fb974916f40530c3b/whatsnew.json"
 }
