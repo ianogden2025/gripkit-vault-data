@@ -673,7 +673,9 @@
       "website" : "https://www.muvia.cz/"
     },
     "Magliner" : {
-      "logo" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/magliner-e7d6bffc5b.jpg"
+      "logo" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/magliner-e7d6bffc5b.jpg",
+      "tile" : "ffffff",
+      "website" : "https://www.magliner.com"
     },
     "Magliner Backstage" : {
       "checked" : "2026-12-18",

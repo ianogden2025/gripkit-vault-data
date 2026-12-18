@@ -26251,9 +26251,10 @@
     "Category" : "Specialist Rigging",
     "Created Date" : "2025-09-30T14:32:50.721Z",
     "DescriptionText" : "The Multihead is a Mayberry Studio Products fitting for 5/8 inch rigging, meant to be useful to lighting, grip and props departments alike. It has a dark cylindrical body and a knurled face drilled with a ring of holes around a central threaded hole.",
-    "Last edited time" : "2026-12-12T22:17:55.489Z",
+    "Last edited time" : "2026-12-18T21:04:29.905Z",
     "Manufacturers" : "Mayberry Studio Products",
     "Name" : "Multihead",
+    "WebsiteURL" : "http://www.mayberrystudioproducts.com",
     "id" : "EE3F0F77-48FC-456C-BC3B-0356BC31118F",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/multihead-62bb4b4228.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/multihead-6281a6edd7.heic"
@@ -26266,9 +26267,10 @@
     "Category" : "Specialist Rigging",
     "Created Date" : "2025-09-30T14:34:33.769Z",
     "DescriptionText" : "The Multi-Facet is an item that's usefulness is only limited by your imagination. We originally intended it to attach to the top of camera to provide many different mounting spots for any accessories you may have, on board monitors, eyelights, focusing devices or as spot for the grips to use to lock down the camera for locked off shots.",
-    "Last edited time" : "2025-09-30T14:35:03.283Z",
+    "Last edited time" : "2026-12-18T21:04:37.044Z",
     "Manufacturers" : "Mayberry Studio Products",
     "Name" : "Multi-facet",
+    "WebsiteURL" : "http://www.mayberrystudioproducts.com",
     "id" : "B5A1D8A7-0A2D-4815-B550-6BC241F6F630",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/multi-facet-4588d4b22f.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/multi-facet-45098ff97f.heic"
@@ -34094,10 +34096,9 @@
     "Category" : "Dolly Accessories",
     "Created Date" : "2026-12-14T22:01:44.499Z",
     "DescriptionText" : "A lever jack that fits a side board hole and lifts the dolly so a tyre can be changed. Chapman make it for all their dollies.",
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-17T18:03:40.878Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Name" : "Chapman Quick Jack",
-    "WebsiteURL" : "https://www.chapman-leonard.com/wp-content/uploads/2024/03/Hybrid-IV-User-Guide.pdf",
     "accessory" : {
       "code" : "55170",
       "fits" : {
@@ -35840,10 +35841,9 @@
       "Carries counterweights, such as to balance a 3 or 4ft Chapman slider",
       "The Cobra manual also shows a left/right extension board, with no number"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-17T18:03:45.243Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Name" : "Cobra Extension Board",
-    "WebsiteURL" : "https://www.chapman-leonard.com/wp-content/uploads/2024/03/cl-cobra-usermanual-08.pdf",
     "accessory" : {
       "code" : "32394",
       "fits" : {
@@ -35886,10 +35886,9 @@
       "A clutch frees it to turn",
       "5in from the centre of the Mitchell mount to the centre of the column"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-17T18:03:45.243Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Name" : "Cobra Levelling Swing Head",
-    "WebsiteURL" : "https://www.chapman-leonard.com/wp-content/uploads/2024/03/cl-cobra-usermanual-08.pdf",
     "accessory" : {
       "code" : "32294",
       "fits" : {
@@ -35930,10 +35929,9 @@
       "The Cobra with its head and lifting bars weighs 235.5lb to carry",
       "The column, lifted out, is 80lb a person"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-17T18:03:45.243Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Name" : "Cobra Lifting Handles",
-    "WebsiteURL" : "https://www.chapman-leonard.com/wp-content/uploads/2024/03/cl-cobra-usermanual-08.pdf",
     "accessory" : {
       "fits" : {
         "125" : [
@@ -36003,12 +36001,11 @@
       "Comes out in 15 seconds",
       "The tracking bar and the steering column set from 28in to 37 1/2in high"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-17T18:03:45.243Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Max. Height" : "37 1/2in",
     "Min. Height" : "28in",
     "Name" : "Cobra Tracking Bar",
-    "WebsiteURL" : "https://www.chapman-leonard.com/wp-content/uploads/2024/03/cl-cobra-usermanual-08.pdf",
     "accessory" : {
       "code" : "32254",
       "fits" : {
@@ -36046,10 +36043,9 @@
     "Features" : [
       "Together about 14.3lb in the weight tray"
     ],
-    "Last edited time" : "2026-12-16T17:25:57.589Z",
+    "Last edited time" : "2026-12-17T18:03:45.243Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Name" : "Cobra Trim Weights",
-    "WebsiteURL" : "https://www.chapman-leonard.com/wp-content/uploads/2024/03/cl-cobra-usermanual-08.pdf",
     "accessory" : {
       "fits" : {
         "125" : [
@@ -54470,10 +54466,9 @@
     "Category" : "Dolly Accessories",
     "Created Date" : "2026-12-14T22:01:44.499Z",
     "DescriptionText" : "A tray on the Cobra that carries a battery.",
-    "Last edited time" : "2026-12-16T18:57:15.553Z",
+    "Last edited time" : "2026-12-17T18:03:45.243Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Name" : "Cobra Battery Tray",
-    "WebsiteURL" : "https://www.chapman-leonard.com/wp-content/uploads/2024/03/cl-cobra-usermanual-08.pdf",
     "accessory" : {
       "code" : "32396",
       "fits" : {
@@ -54507,10 +54502,9 @@
     "Category" : "Dolly Accessories",
     "Created Date" : "2026-12-14T22:01:44.499Z",
     "DescriptionText" : "A plate on the Cobra for carrying sandbags.",
-    "Last edited time" : "2026-12-16T18:57:15.553Z",
+    "Last edited time" : "2026-12-17T18:03:45.243Z",
     "Manufacturers" : "Chapman/Leonard Studio Equipment",
     "Name" : "Cobra Sand Bag Plate",
-    "WebsiteURL" : "https://www.chapman-leonard.com/wp-content/uploads/2024/03/cl-cobra-usermanual-08.pdf",
     "accessory" : {
       "code" : "32391",
       "fits" : {
@@ -144169,6 +144163,107 @@
       "checked" : "2026-12-16",
       "regions" : {
         "North America" : "Buy"
+      }
+    }
+  },
+  {
+    "Category" : "Upright Trolleys",
+    "Created Date" : "2026-12-16T23:04:20.962Z",
+    "DescriptionText" : "Magliner’s aluminium two-in-one convertible hand truck: a two-wheel hand truck that converts in seconds to a four-wheel platform truck. It is the stock truck Backstage and others build film carts on.",
+    "Features" : [
+      "Maker's code: GMK16UA4 (the model in Magliner’s buyer’s guide)",
+      "Converts from two wheels to four in seconds: press the latch and slide the frame down",
+      "10in pneumatic wheels and 5in x 1 1/4in swivel castors",
+      "Platform 10 1/2in off the floor; 18in x 7 1/2in nose",
+      "Modular: bolted, no welds, every part replaceable",
+      "Backstage sells it with 10in tube-type tyres and an 18in nose; an upper shelf needs a 30in nose extension"
+    ],
+    "Height" : "40in",
+    "Height (Upright)" : "51in",
+    "Inside Length" : "38in",
+    "Inside Width" : "12in",
+    "Last edited time" : "2026-12-18T21:05:57.843Z",
+    "Length" : "47 1/2in",
+    "Manufacturers" : "Magliner",
+    "Min. Weight" : "40lb",
+    "Name" : "Magliner Gemini Jr.",
+    "Payload (Hand Truck)" : "500lb",
+    "Payload (Platform Truck)" : "1000lb",
+    "Width" : "21in",
+    "id" : "6D5EA0DC-3309-4373-8A9E-AFF143586861",
+    "pdfTitles" : [
+      "Brochure"
+    ],
+    "pdfTypes" : [
+      "Brochure"
+    ],
+    "pdfURLs" : [
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/magliner-gemini-jr-1a7abb83a0.pdf"
+    ],
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/magliner-gemini-jr-c72e1d73bb.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/magliner-gemini-jr-fa645835fc.heic"
+    },
+    "photoDescriptions" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/magliner-gemini-jr-c72e1d73bb.jpg" : "The Gemini Jr. converted to a four-wheel platform truck."
+    },
+    "photoURLs" : [
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/magliner-gemini-jr-c72e1d73bb.jpg"
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-18",
+      "regions" : {
+        "North America" : "Buy",
+        "UK" : "Buy"
+      }
+    }
+  },
+  {
+    "Category" : "Upright Trolleys",
+    "Created Date" : "2026-12-16T23:04:20.962Z",
+    "DescriptionText" : "The longer version of Magliner’s two-in-one convertible hand truck, converting from a two-wheel hand truck to a four-wheel platform truck.",
+    "Features" : [
+      "Maker's code: GMK81UA4 (the model in Magliner’s buyer’s guide)",
+      "Converts from two wheels to four in seconds",
+      "10in pneumatic wheels and 5in x 1 1/4in swivel castors",
+      "Modular: bolted, no welds, every part replaceable",
+      "The stock Senior has a loading handle under the frame instead of the Junior’s two push handles"
+    ],
+    "Height" : "45 1/8in",
+    "Height (Upright)" : "61in",
+    "Inside Length" : "51in",
+    "Inside Width" : "12in",
+    "Last edited time" : "2026-12-18T21:05:57.843Z",
+    "Length" : "55 3/4in",
+    "Manufacturers" : "Magliner",
+    "Min. Weight" : "43lb",
+    "Name" : "Magliner Gemini Sr.",
+    "Payload (Hand Truck)" : "500lb",
+    "Payload (Platform Truck)" : "1000lb",
+    "Width" : "21in",
+    "id" : "7FC382D7-EF24-4983-B2DF-AD98335633F4",
+    "pdfTitles" : [
+      "Brochure"
+    ],
+    "pdfTypes" : [
+      "Brochure"
+    ],
+    "pdfURLs" : [
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/magliner-gemini-jr-1a7abb83a0.pdf"
+    ],
+    "photoCutouts" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/magliner-gemini-sr-d708afdf15.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/magliner-gemini-sr-a976cdeee2.heic"
+    },
+    "photoDescriptions" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/magliner-gemini-sr-d708afdf15.jpg" : "sure: true; optionally add https://backstageweb.com/media/catalog/product/m/a/mag-01-jr-s_-1.jpg as a second picture (the Senior upright)"
+    },
+    "photoURLs" : [
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/magliner-gemini-sr-d708afdf15.jpg"
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-18",
+      "regions" : {
+        "North America" : "Buy",
+        "UK" : "Buy"
       }
     }
   },

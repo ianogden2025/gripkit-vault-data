@@ -1,34 +1,33 @@
 {
   "added" : [
-    "Backstage 4 X 4 Coaster Junior Cart",
-    "Backstage 4 X 4 Coaster Senior Cart",
-    "Backstage 4 X 4 Coaster Senior Cart Plus",
-    "Backstage 4 x 4 Mini Cart",
-    "Backstage 4 x 4 Mini Cart Plus",
-    "Backstage 4-Crate Set Box Mini Cart",
-    "Backstage 6-Crate Set Box Mini Cart",
-    "Backstage 6-Crate Vertical Set Box Cart",
-    "Backstage 7-Crate Set Box Mini Cart",
-    "Backstage 9-Crate Set Box Mini Cart",
-    "… +231 more"
+    "Magliner Gemini Jr.",
+    "Magliner Gemini Sr."
   ],
   "counts" : {
-    "added" : 241,
+    "added" : 2,
     "removed" : 0,
-    "updated" : 3
+    "updated" : 10
   },
   "date" : "2026-12-18",
   "notes" : [
-
+    "Updated company: Panavision",
+    "Updated company: Chapman UK"
   ],
   "removed" : [
 
   ],
-  "summary" : "Added 241 items: 132 in Boxes & Crates, 47 in Cart Accessories, 35 in Heavy Duty Carts, 12 in Upright Trolleys, 8 in Peli Cases, 4 in Collapsible, 3 in Power; Updated 48 litre Really Useful Box; Updated Auer Euro Container 60 x 40 (Solid); Updated Atlas 7 Mini; Added 730 Makers’ Names and Codes",
+  "summary" : "Updated Multihead; Updated Multi-facet; Updated Chapman Quick Jack; Updated Cobra Extension Board; Updated Cobra Levelling Swing Head; Updated Cobra Lifting Handles; Updated Cobra Tracking Bar; Updated Cobra Trim Weights; and 9 more",
   "updated" : [
-    "48 litre Really Useful Box",
-    "Auer Euro Container 60 x 40 (Solid)",
-    "Atlas 7 Mini"
+    "Multihead",
+    "Multi-facet",
+    "Chapman Quick Jack",
+    "Cobra Extension Board",
+    "Cobra Levelling Swing Head",
+    "Cobra Lifting Handles",
+    "Cobra Tracking Bar",
+    "Cobra Trim Weights",
+    "Cobra Battery Tray",
+    "Cobra Sand Bag Plate"
   ],
-  "version" : "v2.0.32"
+  "version" : "v2.0.33"
 }
