@@ -23367,29 +23367,6 @@
     }
   },
   {
-    "Category" : "Other",
-    "Created Date" : "December 28, 2024 7:07 PM",
-    "DescriptionText" : "An HD Monitor is a high-definition display device used in the TV and film industry for accurate video editing, color grading, and monitoring during production. It provides clear and detailed visuals, essential for ensuring the quality of the final output.",
-    "Last edited time" : "2026-12-16T18:57:15.553Z",
-    "Manufacturers" : "Various",
-    "Name" : "HD Monitor",
-    "id" : "0FD7CD1F-4B41-4017-AA91-59E84961BF21",
-    "photoCutouts" : {
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/hd-monitor-8e2ae06dce.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/hd-monitor-0104878fb5.heic"
-    },
-    "photoURLs" : [
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/hd-monitor-8e2ae06dce.jpg"
-    ],
-    "whereToGet" : {
-      "checked" : "2026-12-16",
-      "regions" : {
-        "Europe" : "Hire",
-        "North America" : "Hire",
-        "UK" : "Buy"
-      }
-    }
-  },
-  {
     "Category" : "Remote Systems",
     "Created Date" : "April 3, 2025 12:11 PM",
     "DescriptionText" : "Vortex is a guyed telescopic camera mast with a lens height of 100 feet, carrying a remote camera at the top for high shots over outdoor events. It's run from its base, and has been rigged beside crowd barriers to film the Red Arrows flying past.",
@@ -102592,43 +102569,6 @@
       "checked" : "2026-12-16",
       "regions" : {
         "Europe" : "Hire"
-      }
-    }
-  },
-  {
-    "Category" : "Tracking Vehicles",
-    "Created Date" : "2026-12-16T19:54:17.951Z",
-    "DescriptionText" : "A purpose-built camera car on a Volkswagen double-cab pickup, with a removable platform system that fits front, side or rear, speed rail all round, and video playback. It is road legal and can carry stabilised heads, a motorised tower or a light crane arm.",
-    "Features" : [
-      "Platforms fit to the front, side or rear, with speed rail all round",
-      "4K 12G playback and video village with 12in and 7in monitors",
-      "240V sine-wave mains power",
-      "Wireless talkback and Motorola walkie-talkies",
-      "Harness kit for crew outside the vehicle",
-      "Built by manufacturer-approved coachbuilders, with uprated running gear and brakes",
-      "Packages with a Flight Head Mini 3 on a Black-Tek motorised tower, a budget jib, or a light crane arm",
-      "Front-platform and jib set-ups need a police escort or road closure on the public road",
-      "Endorsed by the Met Police Film Unit and vetted by 1st Option and MSS Safety"
-    ],
-    "Last edited time" : "2026-12-16T19:54:17.951Z",
-    "Manufacturers" : "Jonathan Dennis",
-    "Name" : "Doka Camera Car",
-    "Road Legal" : true,
-    "WebsiteURL" : "https://www.jonathandennis.co.uk/doka-camera-car",
-    "id" : "49CE7625-71A1-4D8C-B89F-32BB2284B9F5",
-    "photoDescriptions" : {
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/doka-camera-car-678a0e3c76.jpg" : "The black Volkswagen double-cab pickup at sunset with a crane arm and remote head on its scaffold-rigged bed.",
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/doka-camera-car-cdfd55b355.jpg" : "Front view of the Doka with two cameras on stabilised heads on a front platform (sepia-toned)."
-    },
-    "photoURLs" : [
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/doka-camera-car-678a0e3c76.jpg",
-      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/doka-camera-car-cdfd55b355.jpg"
-    ],
-    "whereToGet" : {
-      "checked" : "2026-12-16",
-      "regions" : {
-        "Europe" : "Hire",
-        "UK" : "Hire"
       }
     }
   },

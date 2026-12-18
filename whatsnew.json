@@ -1,33 +1,22 @@
 {
   "added" : [
-    "Magliner Gemini Jr.",
-    "Magliner Gemini Sr."
+
   ],
   "counts" : {
-    "added" : 2,
-    "removed" : 0,
-    "updated" : 10
+    "added" : 0,
+    "removed" : 1,
+    "updated" : 0
   },
   "date" : "2026-12-18",
   "notes" : [
-    "Updated company: Panavision",
-    "Updated company: Chapman UK"
-  ],
-  "removed" : [
 
   ],
-  "summary" : "Updated Multihead; Updated Multi-facet; Updated Chapman Quick Jack; Updated Cobra Extension Board; Updated Cobra Levelling Swing Head; Updated Cobra Lifting Handles; Updated Cobra Tracking Bar; Updated Cobra Trim Weights; and 9 more",
-  "updated" : [
-    "Multihead",
-    "Multi-facet",
-    "Chapman Quick Jack",
-    "Cobra Extension Board",
-    "Cobra Levelling Swing Head",
-    "Cobra Lifting Handles",
-    "Cobra Tracking Bar",
-    "Cobra Trim Weights",
-    "Cobra Battery Tray",
-    "Cobra Sand Bag Plate"
+  "removed" : [
+    "HD Monitor"
   ],
-  "version" : "v2.0.33"
+  "summary" : "Removed HD Monitor; Removed Doka Camera Car; Removed Jonathan Dennis; Updated Magliner; Updated Mayberry Studio Products",
+  "updated" : [
+
+  ],
+  "version" : "v2.0.34"
 }

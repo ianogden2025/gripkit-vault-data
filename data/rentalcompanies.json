@@ -1554,24 +1554,6 @@
     "region" : "UK"
   },
   {
-    "AccentColor" : "FFFFFF",
-    "Name" : "Jonathan Dennis",
-    "Notes" : "A UK-based camera and remote head operator who hires out his own Doka camera car, a purpose-built road-legal tracking vehicle, by the day.",
-    "TextColor" : "2B2B2B",
-    "WebsiteURL" : "https://www.jonathandennis.co.uk/",
-    "availableItemIDs" : [
-      "49CE7625-71A1-4D8C-B89F-32BB2284B9F5"
-    ],
-    "emails" : [
-
-    ],
-    "id" : "01B9012E-D936-4446-9475-3413C9DC5009",
-    "phones" : [
-
-    ],
-    "region" : "UK"
-  },
-  {
     "AccentColor" : "000000",
     "Address" : "Unit 4 & 5 Frazer Building, 126 Bute Street, Cardiff, CF10 5LE",
     "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mighty-sky-62e61f894c.png",
