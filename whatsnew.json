@@ -1,39 +1,42 @@
 {
   "added" : [
-    "MS PRO mkII",
-    "MS Swift",
-    "MS XL mkII.2",
-    "Nerrad Tools NTSWS4 Super Wide Stubby Wrench Jaw, Black, 54 mm",
-    "Safety Work Gloves",
-    "DollyMate Plate (Frontbox Plate)",
-    "DollyMate - CaseyCup (Black, Regular)"
+    "Chapman Steadicam Platform",
+    "Dana Dolly Levelling Leg",
+    "Doorway Dolly Side Boards",
+    "Egripment Euro Coupling",
+    "Egripment Platform Dolly Jacks",
+    "Fisher 9 Battery Box",
+    "Fisher 9 Low Side Boards",
+    "Focus Dolly Light Hard Rubber Wheels",
+    "GF-Base Dolly Steering Rods",
+    "GF-Column Dolly Umbrella Mount",
+    "… +122 more"
   ],
   "counts" : {
-    "added" : 7,
-    "removed" : 2,
-    "updated" : 11
+    "added" : 132,
+    "removed" : 0,
+    "updated" : 223
   },
-  "date" : "2026-12-17",
+  "date" : "2026-12-18",
   "notes" : [
-    "Updated company: Camera Revolution"
+
   ],
   "removed" : [
-    "Work Gloves",
-    "Multi Slider XL"
+
   ],
-  "summary" : "Updated Mo-Sys G30; Updated DollyMate - Archetype; Updated DollyMate - ToolBox; Updated DollyMate - MiniMate; Updated Gorilla Grip Fold-up Metric Allen Keys (3-10mm); Updated MightyMODS™ ROTATOR-BRAKE; Updated Modern Camera Wedge; Updated Mini Duz-All Cart; and 16 more",
+  "summary" : "Added 132 items: 38 in Tracking Vehicles, 33 in Dolly Accessories, 21 in Cart Accessories, 11 in Lighting Stands & Equipment, 6 in Camera Support, 6 in Heavy Duty Carts, 4 in Rigging, 4 in Track, 3 in Specialist Rigging, 2 in Collapsible, 1 in Fluid Heads, 1 in Jib Arms, 1 in Mobile Crane Bases, 1 in Telescopic Cranes; Updated Suction Cup Set; Updated ModTruss (Aluminium) 6X6; Updated Modulus-X 6X6; Updated MiniScope 5; Updated The Scarab; Updated Mini Libra; Updated Libra; and 219 more",
   "updated" : [
-    "Mo-Sys G30",
-    "DollyMate - Archetype",
-    "DollyMate - ToolBox",
-    "DollyMate - MiniMate",
-    "Gorilla Grip Fold-up Metric Allen Keys (3-10mm)",
-    "MightyMODS™ ROTATOR-BRAKE",
-    "Modern Camera Wedge",
-    "Mini Duz-All Cart",
-    "Mule Carts Cart Tent DIT",
-    "RuXXac Business XL",
-    "… +1 more"
+    "Suction Cup Set",
+    "ModTruss (Aluminium) 6X6",
+    "Modulus-X 6X6",
+    "MiniScope 5",
+    "The Scarab",
+    "Mini Libra",
+    "Libra",
+    "Panaconda",
+    "Panagator 4x4",
+    "AGITO Cine",
+    "… +213 more"
   ],
-  "version" : "v2.0.28"
+  "version" : "v2.0.29"
 }

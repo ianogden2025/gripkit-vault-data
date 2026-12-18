@@ -1,0 +1,565 @@
+{
+  "groups" : [
+    {
+      "categories" : [
+        {
+          "keyFigures" : [
+            "Payload",
+            "Column Height",
+            "Width",
+            "Weight",
+            "Length"
+          ],
+          "name" : "Dollies",
+          "pro" : false,
+          "symbol" : "kit.dolly"
+        },
+        {
+          "keyFigures" : [
+            "Length",
+            "Width",
+            "Inside Diameter",
+            "Outside Diameter",
+            "Payload"
+          ],
+          "name" : "Track",
+          "pro" : false,
+          "symbol" : "kit.track"
+        },
+        {
+          "keyFigures" : [
+            "Payload",
+            "Length",
+            "Width",
+            "Weight"
+          ],
+          "name" : "Dolly Accessories",
+          "pro" : false,
+          "symbol" : "kit.dollyplatforms"
+        }
+      ],
+      "name" : "Dollies & Track"
+    },
+    {
+      "categories" : [
+        {
+          "keyFigures" : [
+            "Reach",
+            "Max Lens Height",
+            "Payload",
+            "Weight",
+            "Rear"
+          ],
+          "name" : "Telescopic Cranes",
+          "pro" : true,
+          "symbol" : "kit.telescopiccrane"
+        },
+        {
+          "keyFigures" : [
+            "Payload",
+            "Weight",
+            "Axes",
+            "Height",
+            "Width"
+          ],
+          "name" : "Stabilised Heads",
+          "pro" : true,
+          "symbol" : "kit.stabilisedhead"
+        },
+        {
+          "keyFigures" : [
+            "Payload",
+            "Weight",
+            "Axes",
+            "Height",
+            "Width"
+          ],
+          "name" : "Remote Heads",
+          "pro" : true,
+          "symbol" : "kit.remotehead"
+        },
+        {
+          "keyFigures" : [
+            "Reach",
+            "Max Lens Height",
+            "Payload",
+            "Weight",
+            "Rear"
+          ],
+          "modular" : true,
+          "name" : "Jib Arms",
+          "pro" : true,
+          "symbol" : "kit.jib"
+        },
+        {
+          "keyFigures" : [
+            "Reach",
+            "Max Lens Height",
+            "Payload",
+            "Riders",
+            "Weight"
+          ],
+          "modular" : true,
+          "name" : "Fixed Arm Cranes",
+          "pro" : true,
+          "symbol" : "kit.fixedarmcrane"
+        },
+        {
+          "keyFigures" : [
+            "Width",
+            "Length",
+            "Weight",
+            "Speed",
+            "Height"
+          ],
+          "name" : "Mobile Crane Bases",
+          "pro" : true,
+          "symbol" : "kit.cranebase"
+        },
+        {
+          "keyFigures" : [
+            "Payload",
+            "Weight",
+            "Height",
+            "Width",
+            "Tilt"
+          ],
+          "name" : "Gimbals",
+          "pro" : true,
+          "symbol" : "kit.gimbal"
+        },
+        {
+          "keyFigures" : [
+            "Weight",
+            "Width",
+            "Length",
+            "Height"
+          ],
+          "name" : "Power",
+          "pro" : true,
+          "symbol" : "bolt.batteryblock.fill"
+        },
+        {
+          "keyFigures" : [
+            "Range"
+          ],
+          "name" : "Comms",
+          "pro" : true,
+          "symbol" : "headset"
+        },
+        {
+          "name" : "Gimbal Accessories",
+          "pro" : true,
+          "symbol" : "cube.box.fill"
+        }
+      ],
+      "name" : "Cranes & Heads"
+    },
+    {
+      "categories" : [
+        {
+          "keyFigures" : [
+            "Payload",
+            "Weight",
+            "Height",
+            "Width",
+            "Length"
+          ],
+          "name" : "Camera Support",
+          "pro" : false,
+          "symbol" : "kit.tripod"
+        },
+        {
+          "keyFigures" : [
+            "Payload",
+            "Weight",
+            "Tilt",
+            "Height",
+            "Width"
+          ],
+          "name" : "Fluid Heads",
+          "pro" : false,
+          "symbol" : "kit.fluidhead"
+        },
+        {
+          "keyFigures" : [
+            "Length",
+            "Payload",
+            "Weight",
+            "Width",
+            "Height"
+          ],
+          "name" : "Sliders",
+          "pro" : false,
+          "symbol" : "kit.slider"
+        },
+        {
+          "keyFigures" : [
+            "Length",
+            "Width",
+            "Height",
+            "Weight"
+          ],
+          "name" : "Woodwork",
+          "pro" : false,
+          "symbol" : "kit.applebox"
+        },
+        {
+          "keyFigures" : [
+            "Payload"
+          ],
+          "name" : "Clamps",
+          "pro" : false,
+          "symbol" : "kit.clamp"
+        },
+        {
+          "keyFigures" : [
+            "Payload",
+            "Weight",
+            "Width",
+            "Height"
+          ],
+          "name" : "Rickshaw",
+          "pro" : false,
+          "symbol" : "kit.rickshaw"
+        },
+        {
+          "keyFigures" : [
+            "Payload",
+            "Weight",
+            "Tilt",
+            "Pan"
+          ],
+          "name" : "Geared Head",
+          "pro" : false,
+          "symbol" : "kit.gearedhead"
+        },
+        {
+          "name" : "Handheld",
+          "pro" : false,
+          "symbol" : "hand.palm.facing.fill"
+        },
+        {
+          "name" : "Tools",
+          "pro" : false,
+          "symbol" : "kit.toolkit"
+        },
+        {
+          "name" : "Other",
+          "pro" : false,
+          "symbol" : "kit.vault"
+        }
+      ],
+      "name" : "Basic Grip Support"
+    },
+    {
+      "categories" : [
+        {
+          "keyFigures" : [
+            "Payload",
+            "Column Height",
+            "Weight",
+            "Speed",
+            "Column Travel"
+          ],
+          "name" : "Remote Systems",
+          "pro" : true,
+          "symbol" : "kit.remotedolly"
+        },
+        {
+          "keyFigures" : [
+            "Reach",
+            "Max Lens Height",
+            "Payload",
+            "Weight",
+            "Speed"
+          ],
+          "name" : "Motion Control",
+          "pro" : true,
+          "symbol" : "kit.robotarm"
+        }
+      ],
+      "name" : "Remote Tracking & MoCo"
+    },
+    {
+      "categories" : [
+        {
+          "keyFigures" : [
+            "Reach",
+            "Max Lens Height",
+            "Height",
+            "Width",
+            "Length",
+            "Payload"
+          ],
+          "name" : "Tracking Vehicles",
+          "pro" : true,
+          "symbol" : "kit.trackingvehicle"
+        },
+        {
+          "keyFigures" : [
+            "Payload",
+            "Weight"
+          ],
+          "name" : "Vibration Isolators",
+          "pro" : true,
+          "symbol" : "kit.springarm"
+        }
+      ],
+      "name" : "Tracking Vehicles & Vibration Isolators"
+    },
+    {
+      "categories" : [
+        {
+          "keyFigures" : [
+            "Payload",
+            "Weight",
+            "Width",
+            "Height",
+            "Length"
+          ],
+          "name" : "Rigging",
+          "pro" : true,
+          "symbol" : "kit.trusscube"
+        },
+        {
+          "keyFigures" : [
+            "Working Height",
+            "Payload",
+            "Width",
+            "Weight",
+            "Length"
+          ],
+          "name" : "Scissor Lifts",
+          "pro" : true,
+          "symbol" : "kit.scissorlift"
+        },
+        {
+          "keyFigures" : [
+            "Working Height",
+            "Reach",
+            "Payload",
+            "Weight",
+            "Width"
+          ],
+          "name" : "Boom Lifts",
+          "pro" : true,
+          "symbol" : "kit.boomlift"
+        },
+        {
+          "keyFigures" : [
+            "Max Height",
+            "Reach",
+            "Payload"
+          ],
+          "name" : "Telehandlers",
+          "pro" : true,
+          "symbol" : "kit.telehandler"
+        },
+        {
+          "keyFigures" : [
+            "Max Height",
+            "Payload",
+            "Weight",
+            "Closed Length",
+            "Length"
+          ],
+          "name" : "Lighting Stands & Equipment",
+          "pro" : true,
+          "symbol" : "kit.windupstand"
+        }
+      ],
+      "name" : "Lighting, Rigging & Machines"
+    },
+    {
+      "categories" : [
+        {
+          "keyFigures" : [
+            "Payload",
+            "Weight",
+            "Length",
+            "Width"
+          ],
+          "name" : "Specialist Rigging",
+          "pro" : true,
+          "symbol" : "kit.cheeseplate"
+        },
+        {
+          "keyFigures" : [
+            "Length",
+            "Width",
+            "Height"
+          ],
+          "name" : "Modtruss/Modulus-X",
+          "pro" : true,
+          "shownName" : "ModTruss/Mod-X",
+          "symbol" : "kit.modx"
+        },
+        {
+          "keyFigures" : [
+            "Payload"
+          ],
+          "name" : "Specialist Rigs",
+          "pro" : true,
+          "symbol" : "kit.filmcamera.sparkles"
+        },
+        {
+          "keyFigures" : [
+            "Weight",
+            "Height",
+            "Width",
+            "Length"
+          ],
+          "name" : "Levelling Heads",
+          "pro" : true,
+          "symbol" : "kit.levellinghead"
+        }
+      ],
+      "name" : "Specialist Rigging"
+    },
+    {
+      "categories" : [
+        {
+          "keyFigures" : [
+            "Payload",
+            "Weight",
+            "Length",
+            "Width",
+            "Height"
+          ],
+          "name" : "Collapsible",
+          "pro" : false,
+          "symbol" : "kit.collapsiblecart"
+        },
+        {
+          "keyFigures" : [
+            "Payload",
+            "Weight",
+            "Inside Length",
+            "Inside Width"
+          ],
+          "name" : "Heavy Duty Carts",
+          "pro" : false,
+          "symbol" : "kit.cratecart"
+        },
+        {
+          "keyFigures" : [
+            "Payload",
+            "Weight",
+            "Height",
+            "Width"
+          ],
+          "name" : "Upright Trolleys",
+          "pro" : false,
+          "symbol" : "kit.uprightcart"
+        },
+        {
+          "keyFigures" : [
+            "Weight",
+            "Length",
+            "Width"
+          ],
+          "name" : "Cart Accessories",
+          "pro" : false,
+          "symbol" : "kit.castor"
+        }
+      ],
+      "name" : "Carts & Trolleys"
+    },
+    {
+      "categories" : [
+        {
+          "keyFigures" : [
+            "Length",
+            "Width",
+            "Height",
+            "Inside Length",
+            "Inside Width"
+          ],
+          "name" : "Boxes & Crates",
+          "pro" : false,
+          "symbol" : "kit.eurocrates"
+        },
+        {
+          "keyFigures" : [
+            "Inside Length",
+            "Inside Width",
+            "Length",
+            "Width",
+            "Weight"
+          ],
+          "name" : "Peli Cases",
+          "pro" : false,
+          "symbol" : "kit.pelicase"
+        },
+        {
+          "keyFigures" : [
+            "Inside Length",
+            "Inside Width",
+            "Length",
+            "Width",
+            "Weight"
+          ],
+          "name" : "Flight Cases",
+          "pro" : false,
+          "symbol" : "kit.flightcase"
+        },
+        {
+          "keyFigures" : [
+            "Length",
+            "Width",
+            "Weight"
+          ],
+          "name" : "Bags",
+          "pro" : false,
+          "symbol" : "kit.kitbag"
+        }
+      ],
+      "name" : "Storage"
+    },
+    {
+      "categories" : [
+        {
+          "name" : "Tape",
+          "pro" : false,
+          "symbol" : "kit.taperoll"
+        },
+        {
+          "name" : "Sprays & Lubricants",
+          "pro" : false,
+          "symbol" : "kit.aerosol"
+        },
+        {
+          "name" : "Stationary",
+          "pro" : false,
+          "shownName" : "Stationery",
+          "symbol" : "kit.marker"
+        },
+        {
+          "name" : "Cleaning",
+          "pro" : false,
+          "symbol" : "kit.sponge.bubbles"
+        },
+        {
+          "keyFigures" : [
+            "Length",
+            "Width"
+          ],
+          "name" : "Textiles",
+          "pro" : false,
+          "symbol" : "kit.swatch"
+        },
+        {
+          "keyFigures" : [
+            "Length",
+            "Width"
+          ],
+          "name" : "Consumables",
+          "pro" : false,
+          "symbol" : "kit.consumablesbox"
+        }
+      ],
+      "name" : "Consumables"
+    }
+  ]
+}
