@@ -26244,13 +26244,16 @@
     "Category" : "Specialist Rigging",
     "Created Date" : "2025-09-30T14:34:33.769Z",
     "DescriptionText" : "The Multi-Facet is an item that's usefulness is only limited by your imagination. We originally intended it to attach to the top of camera to provide many different mounting spots for any accessories you may have, on board monitors, eyelights, focusing devices or as spot for the grips to use to lock down the camera for locked off shots.",
-    "Last edited time" : "2026-12-18T21:04:37.044Z",
+    "Last edited time" : "2026-12-18T22:28:26.678Z",
     "Manufacturers" : "Mayberry Studio Products",
     "Name" : "Multi-facet",
     "WebsiteURL" : "http://www.mayberrystudioproducts.com",
     "id" : "B5A1D8A7-0A2D-4815-B550-6BC241F6F630",
     "photoCutouts" : {
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/multi-facet-4588d4b22f.jpg" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/cutout/multi-facet-45098ff97f.heic"
+    },
+    "photoDescriptions" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/multi-facet-4588d4b22f.jpg" : "Two black, multi-faceted rig components with threaded tops and copper shafts sit on a metallic surface."
     },
     "photoURLs" : [
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/multi-facet-4588d4b22f.jpg"
