@@ -2,7 +2,7 @@
   {
     "AccentColor" : "ffffff",
     "Address" : "Bristol Road Greenford London, United Kingdom UB6 8GD",
-    "ContactEmail" : "ondon@panavision.co.uk",
+    "ContactEmail" : "london@panavision.co.uk",
     "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/panavision-8f5307bdd3.png",
     "Name" : "Panavision",
     "PhoneNumber" : "+44 020 8839 7333",
@@ -69,14 +69,42 @@
         ]
       }
     ],
+    "checked" : "2026-12-18",
     "emails" : [
-      "ondon@panavision.co.uk"
+      "london@panavision.co.uk"
     ],
     "id" : "387C33CF-FDC8-4BBB-95DE-BC1CD2B77B66",
+    "makes" : [
+
+    ],
     "phones" : [
       "+44 020 8839 7333"
     ],
-    "region" : "UK"
+    "region" : "UK",
+    "sells" : [
+      "Backstage Equipment",
+      "Bondhus",
+      "BongoTies",
+      "Cardellini",
+      "CGE Tools",
+      "Cinesaddle",
+      "Gorilla",
+      "Kimberley Clarke",
+      "Koh-I-Noor Hardtmuth",
+      "Manfrotto/Avenger",
+      "Movie Camera Support",
+      "Pentel",
+      "PRO Tapes",
+      "Ratworks Engineering",
+      "Really Useful Product",
+      "RoboCup",
+      "Ronford Baker Engineering",
+      "Sharpie",
+      "Staedtler",
+      "Stanley",
+      "Tipke"
+    ],
+    "shopName" : "Panastore"
   },
   {
     "AccentColor" : "ffffff",
@@ -93,14 +121,22 @@
       "76",
       "F3562AAC-BBB1-4210-9F36-5BF617352DCC"
     ],
+    "checked" : "2026-12-18",
     "emails" : [
       "rental@opticalsupport.com"
     ],
     "id" : "A54B8B39-03EE-4547-B355-6D9B26D81383",
+    "makes" : [
+      "Optical Support"
+    ],
     "phones" : [
       "+442072810999"
     ],
-    "region" : "UK"
+    "region" : "UK",
+    "sells" : [
+      "Flowcine",
+      "Optical Support"
+    ]
   },
   {
     "AccentColor" : "4E535F",
@@ -219,14 +255,24 @@
       "A5CD2587-AF50-4BCE-974D-E79A71633102",
       "C82D89C6-C961-4186-978D-F871BB17A039"
     ],
+    "checked" : "2026-12-18",
     "emails" : [
       "info@thegripcompany.co.uk"
     ],
     "id" : "8BCF167D-89F9-4493-AD56-ED2CAD8AE346",
+    "makes" : [
+      "The Grip Company"
+    ],
     "phones" : [
       "01753 865566"
     ],
-    "region" : "UK"
+    "region" : "UK",
+    "sells" : [
+      "Cinesaddle",
+      "Custom Easy",
+      "Modulus-X",
+      "The Grip Company"
+    ]
   },
   {
     "AccentColor" : "000000",
@@ -431,14 +477,22 @@
       "8D7AA318-D49A-40E4-9BBD-09DE934A1D24",
       "C5A78FB6-1CBF-42E5-9CFF-931AF4D48EBC"
     ],
+    "checked" : "2026-12-18",
     "emails" : [
       "enquiries@chapmanleonard.com"
     ],
     "id" : "DF8C74B1-AAFC-49F2-89AC-E7CDD6F44C09",
+    "makes" : [
+      "PowerPod"
+    ],
     "phones" : [
       "+44 (0)1727 838424"
     ],
-    "region" : "UK"
+    "region" : "UK",
+    "sells" : [
+      "PowerPod"
+    ],
+    "shopName" : "PowerPod"
   },
   {
     "AccentColor" : "FFFFFF",
@@ -783,10 +837,10 @@
   {
     "AccentColor" : "000000",
     "ContactEmail" : "info@99cars.co.uk",
-    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/action-99-cars-4b0ff02115.png",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/photo-f9c179cc4b.jpg",
     "Name" : "Action 99 Cars",
     "PhoneNumber" : "01923 266 373",
-    "TextColor" : "EFB700",
+    "TextColor" : "828282",
     "WebsiteURL" : "https://www.action99.co.uk/",
     "availableItemIDs" : [
       "399",
@@ -1090,14 +1144,21 @@
       "C09D8D02-6574-4225-9DB4-2C1FED1658C7",
       "F2640D57-D42E-4E9E-B5CA-7856583890AC"
     ],
+    "checked" : "2026-12-18",
     "emails" : [
       "adam@independentgrip.co.uk"
     ],
     "id" : "718F12E1-E354-4348-AE9E-FB94426CD6F0",
+    "makes" : [
+
+    ],
     "phones" : [
       "01932 242910"
     ],
-    "region" : "UK"
+    "region" : "UK",
+    "sells" : [
+      "KFX Technology"
+    ]
   },
   {
     "AccentColor" : "ffffff",
@@ -1121,14 +1182,21 @@
       "60",
       "61"
     ],
+    "checked" : "2026-12-18",
     "emails" : [
       "rental@mrmoco.com"
     ],
     "id" : "3AC4BB77-8561-47AC-8FCE-AD1CC6287A28",
+    "makes" : [
+      "Mark Roberts Motion Control"
+    ],
     "phones" : [
       "+44 (0)1342 838015"
     ],
-    "region" : "UK"
+    "region" : "UK",
+    "sells" : [
+      "Mark Roberts Motion Control"
+    ]
   },
   {
     "AccentColor" : "12181F",
@@ -1310,14 +1378,34 @@
       "CD583899-DD39-4856-B102-0324767D6B43",
       "D7F26145-35E2-4604-8715-48E3EE08781D"
     ],
+    "checked" : "2026-12-18",
     "emails" : [
 
     ],
     "id" : "8679A876-5D7D-48D4-A4FF-1606FDC6E7C7",
+    "makes" : [
+
+    ],
     "phones" : [
 
     ],
-    "region" : "UK"
+    "region" : "UK",
+    "sells" : [
+      "Arri",
+      "Bright Tangerine",
+      "Cartoni",
+      "Cinesaddle",
+      "DJI",
+      "Inovativ",
+      "Magliner Backstage",
+      "Manfrotto/Avenger",
+      "OConnor",
+      "Ronford Baker Engineering",
+      "Shape",
+      "Vocas",
+      "Wooden Camera"
+    ],
+    "shopName" : "Visual Impact"
   },
   {
     "AccentColor" : "000000",
@@ -1342,6 +1430,358 @@
     "id" : "BE87A1CF-08A4-4026-B6AF-CD40667D97FD",
     "phones" : [
       "+44(0)7973 673187"
+    ],
+    "region" : "UK"
+  },
+  {
+    "AccentColor" : "000000",
+    "ContactEmail" : "info@velocitytrackingvehicles.com",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/velocity-tracking-vehicles-d6dc3450fb.png",
+    "Name" : "Velocity Tracking Vehicles",
+    "Notes" : "Hires camera tracking vehicles with precision drivers, among them a Porsche Cayenne arm car with a MotoCrane Ultra arm, a Nissan Navara pickup, electric ATVs and trikes and tracking bikes, with a test facility at Cheshunt, Hertfordshire.",
+    "PhoneNumber" : "0207 115 5225",
+    "TextColor" : "B0E900",
+    "WebsiteURL" : "https://www.velocitytrackingvehicles.com/",
+    "availableItemIDs" : [
+      "AE34A156-9EE4-4253-930C-6E06D92F0AD2",
+      "C55803A8-D804-4E81-A76D-F8682037F532",
+      "2865AF2C-A0B2-4B29-9B3E-01E9E29F2792",
+      "0CED2043-F883-4D04-853A-766510B07F60",
+      "C9096875-77DA-409C-A9CE-D67C69068FBE",
+      "2F57B4AA-F27A-4B19-8017-607C9A9BB8A5",
+      "835BF0E6-C51A-422A-86B5-1E52DEBE44D1"
+    ],
+    "emails" : [
+      "info@velocitytrackingvehicles.com"
+    ],
+    "id" : "E624A44C-018B-4DD9-9DA5-D0CCF5785C19",
+    "phones" : [
+      "0207 115 5225"
+    ],
+    "region" : "UK"
+  },
+  {
+    "AccentColor" : "000000",
+    "ContactEmail" : "aafilming1@gmail.com",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/anglo-american-camera-tracking-vehicles-aa5e94c6c6.png",
+    "Name" : "Anglo American Camera Tracking Vehicles",
+    "Notes" : "Hires camera tracking vehicles and period action vehicles from Selston, near Nottingham, among them a Porsche Cayenne with a MotoCrane Ultra arm, a Chevrolet K1500 pickup, a Polaris quad bike and electric tracking buggies.",
+    "PhoneNumber" : "+44 (0) 777 802 7070",
+    "TextColor" : "FEC82B",
+    "WebsiteURL" : "https://www.aactv.co.uk/",
+    "availableItemIDs" : [
+      "0EB80545-1CE1-494F-B278-02C34AE78272",
+      "1DF84150-0DD9-47CD-BF2D-D351A9EECD5D",
+      "96BFEA6D-F4AB-45D3-ADE4-122884ABD69A",
+      "C7EC36BF-4B22-441B-B1C1-E342B7533207",
+      "76EAEDA7-4476-472B-B02E-CF5C8C4F87D0",
+      "835BF0E6-C51A-422A-86B5-1E52DEBE44D1"
+    ],
+    "emails" : [
+      "aafilming1@gmail.com"
+    ],
+    "id" : "8B382CE5-D2B0-41C8-B135-26B40992F2AA",
+    "phones" : [
+      "+44 (0) 777 802 7070"
+    ],
+    "region" : "UK"
+  },
+  {
+    "AccentColor" : "040404",
+    "ContactEmail" : "info@imcuk1.com",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/imc-film-tv-tracking-services-c9d0013216.jpg",
+    "Name" : "IMC Film & TV Tracking Services",
+    "Notes" : "Hires camera tracking vehicles, low loaders, a tow dolly, an A-frame and a motorbike trailer, with crew, across the UK and Europe.",
+    "TextColor" : "B9C6CC",
+    "WebsiteURL" : "https://www.imcuk1.com/",
+    "availableItemIDs" : [
+      "D5479B69-E0BD-4C31-8C48-EBFAF2ABE530",
+      "3F56C482-6402-4669-9A39-1D9A33ABFC90",
+      "CC14A9E3-92BD-4E4B-8F4F-58C898E0F138",
+      "A85429E0-6D8A-49EB-8BA5-7AFFC41051A3",
+      "D8060C48-368A-4B9A-99E0-1F3E7BA843A3",
+      "5BE75704-A2A8-4C7F-A7CA-9102CE0C80BE",
+      "845AF34F-8405-42B0-9CC3-131B5F565338",
+      "0F471E1C-0CA7-4F57-B803-EC29EC3F22C7",
+      "835BF0E6-C51A-422A-86B5-1E52DEBE44D1"
+    ],
+    "emails" : [
+      "info@imcuk1.com"
+    ],
+    "id" : "795E3E05-EB15-4BA6-A83C-C95DF77FC139",
+    "phones" : [
+
+    ],
+    "region" : "UK"
+  },
+  {
+    "AccentColor" : "000000",
+    "Address" : "Unit 2, Montford Enterprise Centre, Manchester, M50 2SN, United Kingdom",
+    "ContactEmail" : "hello@g6moco.com",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/g6-moco-a387962d62.png",
+    "Name" : "G6 MoCo",
+    "Notes" : "A Manchester motion control company that also hires a matt black Mercedes ML63 AMG pursuit car with a MotoCrane Ultra arm.",
+    "PhoneNumber" : "0161 706 0620",
+    "TextColor" : "FFFFFF",
+    "WebsiteURL" : "https://www.g6moco.com/",
+    "availableItemIDs" : [
+      "42CD159B-B871-4B38-860E-D6AEA4A2AF52",
+      "835BF0E6-C51A-422A-86B5-1E52DEBE44D1"
+    ],
+    "emails" : [
+      "hello@g6moco.com"
+    ],
+    "id" : "ED54770E-0F57-4F7E-8A62-8F6B3359F778",
+    "phones" : [
+      "0161 706 0620"
+    ],
+    "region" : "UK"
+  },
+  {
+    "AccentColor" : "FFFFFF",
+    "Name" : "Jonathan Dennis",
+    "Notes" : "A UK-based camera and remote head operator who hires out his own Doka camera car, a purpose-built road-legal tracking vehicle, by the day.",
+    "TextColor" : "2B2B2B",
+    "WebsiteURL" : "https://www.jonathandennis.co.uk/",
+    "availableItemIDs" : [
+      "49CE7625-71A1-4D8C-B89F-32BB2284B9F5"
+    ],
+    "emails" : [
+
+    ],
+    "id" : "01B9012E-D936-4446-9475-3413C9DC5009",
+    "phones" : [
+
+    ],
+    "region" : "UK"
+  },
+  {
+    "AccentColor" : "000000",
+    "Address" : "Unit 4 & 5 Frazer Building, 126 Bute Street, Cardiff, CF10 5LE",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mighty-sky-62e61f894c.png",
+    "Name" : "Mighty Sky",
+    "Notes" : "A Cardiff drone and stabilised camera company that hires a BMW X5 M Sport with a MotoCrane Ultra arm, a Black Arm camera car, a camera bike and remote-control camera buggies.",
+    "PhoneNumber" : "+44 2920 259904",
+    "TextColor" : "FFFFFF",
+    "WebsiteURL" : "https://www.mightysky.co.uk/",
+    "availableItemIDs" : [
+      "F0ACFAC2-0092-4E5D-BA50-233D64BD8F1E",
+      "4C92CE17-C54F-4211-A719-C79286FBCFE9",
+      "B59B553D-E121-4D59-B9DF-DC2397121402",
+      "F5DB5F30-8537-44E1-9EE1-94802E796CDF",
+      "835BF0E6-C51A-422A-86B5-1E52DEBE44D1"
+    ],
+    "branches" : [
+      {
+        "id" : "0ED29504-C256-4E0E-BE75-9290B7390DCA",
+        "name" : "London"
+      }
+    ],
+    "emails" : [
+
+    ],
+    "id" : "F21751D8-602E-4588-B0EB-F162B01717F0",
+    "phones" : [
+      "+44 2920 259904"
+    ],
+    "region" : "UK"
+  },
+  {
+    "AccentColor" : "000000",
+    "Address" : "Unit 6, Furlong Park, Bishops Cleeve, GL52 8TW",
+    "ContactEmail" : "hello@stmo.studio",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/stmo-c4605bd63e.png",
+    "Name" : "STMO",
+    "Notes" : "A studio and equipment rental house at Bishops Cleeve, near Cheltenham, that also hires a Porsche Cayenne GTS camera car with a MotoCrane Ultra arm or a Black Arm, with driver and crew.",
+    "PhoneNumber" : "+44 1242 569109",
+    "TextColor" : "FFFFFF",
+    "WebsiteURL" : "https://www.stmo.studio/",
+    "availableItemIDs" : [
+      "AF09FA65-B964-495D-A274-A6C78CEC4C1B",
+      "835BF0E6-C51A-422A-86B5-1E52DEBE44D1"
+    ],
+    "emails" : [
+      "hello@stmo.studio"
+    ],
+    "id" : "7E756A45-7044-4C0E-8966-8B58CF447560",
+    "phones" : [
+      "+44 1242 569109"
+    ],
+    "region" : "UK"
+  },
+  {
+    "AccentColor" : "000000",
+    "Address" : "Bridge House, 3 Mills Studios, Three Mill Lane, London, E3 3DU",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/dlp-remotes-b0e5754609.jpg",
+    "Name" : "DLP Remotes",
+    "Notes" : "https://www.dlpremotes.com/camera-tracking-vehicles",
+    "PhoneNumber" : "0203 576 5449",
+    "TextColor" : "F47601",
+    "WebsiteURL" : "https://www.dlpremotes.com/",
+    "availableItemIDs" : [
+      "83357EAB-C204-463B-859C-D05F4F22F36F",
+      "729DA4C6-AB28-4D53-BE72-B57CB080E9F2",
+      "88A06D8E-A91E-46EC-8FA9-FD4AC1BF8D7C",
+      "F30CF7AF-3355-4DD8-8BCD-CFA54B43B6BD",
+      "71DF6958-4A94-4FCB-B3AD-6DF4B59A8153",
+      "0A1119FE-707F-473E-9FE7-E2D87FD55595",
+      "835BF0E6-C51A-422A-86B5-1E52DEBE44D1"
+    ],
+    "emails" : [
+
+    ],
+    "id" : "22D01BF6-12F3-4071-8B43-F6A6EC401694",
+    "phones" : [
+      "0203 576 5449"
+    ],
+    "region" : "UK"
+  },
+  {
+    "AccentColor" : "FFFFFF",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/motocam-efa619c82c.jpg",
+    "Name" : "Motocam",
+    "Notes" : "Hires camera motorcycles, an electric BMW tracking bike and an electric Steadicam quad buggy, with riders and camera operators, for sport, television and drama, from bases in London and Yorkshire.",
+    "TextColor" : "4EFF01",
+    "WebsiteURL" : "https://www.motocam.tv/",
+    "availableItemIDs" : [
+      "289AF892-DA89-40B0-A515-7C8914E3DD33",
+      "49ED3BD4-53D2-4D39-A9C7-C1BE41A18246",
+      "7584B85C-F11F-43E6-8893-136C008154AA"
+    ],
+    "branches" : [
+      {
+        "id" : "6F732942-E514-4488-8BF7-8426F521A8AF",
+        "name" : "London"
+      },
+      {
+        "id" : "E1919B27-D2CC-46C8-B719-D8865C17EE61",
+        "name" : "Yorkshire"
+      }
+    ],
+    "emails" : [
+
+    ],
+    "id" : "8136023F-2149-43BE-BFBE-0F8E7AD79A86",
+    "phones" : [
+
+    ],
+    "region" : "UK"
+  },
+  {
+    "AccentColor" : "ffffff",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/mediamotos-8bbf86f674.png",
+    "Name" : "MediaMotos",
+    "Notes" : "Hires camera motorcycles and tracking vehicles, among them a Mitsubishi L200, a Land Rover Discovery 4 and the TwizyCam electric car, with riders, drivers and crews, from its UK base in South Wales and bases in Spain, the United States, South Australia and Tokyo.",
+    "PhoneNumber" : "+44 845 519 0977",
+    "TextColor" : "000000",
+    "WebsiteURL" : "https://www.mediamotos.tv/",
+    "availableItemIDs" : [
+      "46CCE04A-7B4E-4CF9-A579-616638DD14F6",
+      "C70D8E6C-751F-4BE3-AF3D-9DDE584C668F",
+      "CEB37C2E-5DFE-4070-8E4B-9DB7B036973C",
+      "CD0FB5FD-8CC1-4EF5-AF05-C140370B00FF",
+      "CA263019-C1F5-40F6-9F25-A471D0CF0761"
+    ],
+    "branches" : [
+      {
+        "id" : "0494AFAA-58BD-452B-B8F9-25EEEFD7DBB7",
+        "name" : "Southern Spain"
+      },
+      {
+        "id" : "B186491F-6E67-4044-8D6B-BB715246999B",
+        "name" : "Mallorca"
+      },
+      {
+        "id" : "146D11FD-135B-49C8-B721-28BE3F1309CD",
+        "name" : "Girona"
+      },
+      {
+        "id" : "8FD71007-6D21-41A5-9385-1C4A835AF1AC",
+        "name" : "Upstate New York"
+      },
+      {
+        "id" : "6AD22A39-471A-48B7-9701-E22DA4EDDAC5",
+        "name" : "California"
+      },
+      {
+        "id" : "6432D331-0911-4EFE-B5A6-17BB2F667EC4",
+        "name" : "South Australia"
+      },
+      {
+        "id" : "FB454026-1673-4CC5-8909-2DB3CD97C8C1",
+        "name" : "Tokyo"
+      }
+    ],
+    "emails" : [
+
+    ],
+    "id" : "003E7196-8192-4C26-92DD-15A4ACB037E3",
+    "phones" : [
+      "+44 845 519 0977",
+      "+1 (201) 366 3788"
+    ],
+    "region" : "UK"
+  },
+  {
+    "AccentColor" : "FFFFFF",
+    "ContactEmail" : "info@eastwood-drones.co.uk",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/eastwood-drones-77f1939a4f.png",
+    "Name" : "Eastwood Drones",
+    "Notes" : "A North Wales drone filming company that also hires an electric camera quad bike for ground tracking shots, with crew, and car rigging.",
+    "TextColor" : "000000",
+    "WebsiteURL" : "https://www.eastwood-drones.co.uk/",
+    "availableItemIDs" : [
+      "5637C857-F432-40F7-BFE8-CA6569271C63"
+    ],
+    "emails" : [
+      "info@eastwood-drones.co.uk"
+    ],
+    "id" : "03D0E994-BF14-4007-BCF1-6630E60591A1",
+    "phones" : [
+
+    ],
+    "region" : "UK"
+  },
+  {
+    "AccentColor" : "000000",
+    "ContactEmail" : "studio@idp-film.com",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/idp-film-212646c0ad.jpg",
+    "Name" : "IDP Film",
+    "Notes" : "An aerial drone filming company that also hires out The Big Black Rig, an articulated camera tracking low loader with an eight-seat crew pod.",
+    "TextColor" : "FFFFFF",
+    "WebsiteURL" : "https://www.idp-film.com/",
+    "availableItemIDs" : [
+      "7DD9F833-35AC-4B7F-A8C9-9F02D36A2A8F"
+    ],
+    "emails" : [
+      "studio@idp-film.com"
+    ],
+    "id" : "7DD198DD-8DDD-4F06-92F8-AE603E42A12A",
+    "phones" : [
+
+    ],
+    "region" : "UK"
+  },
+  {
+    "AccentColor" : "ffffff",
+    "Address" : "Ground Floor, K Block, Pinewood Studios, Pinewood Road, Iver Heath SL0 0NH",
+    "ContactEmail" : "info@brownianmotion.co.uk",
+    "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/brownian-motion-d2caf50f32.png",
+    "Name" : "Brownian Motion",
+    "Notes" : "A camera rental and visual effects company at Pinewood Studios that hires cameras, lenses and grip, and camera array vehicles, among them the Low-Rider, for driving plates.",
+    "PhoneNumber" : "+44 (0) 1753 657 104",
+    "TextColor" : "387c2b",
+    "WebsiteURL" : "https://www.brownianmotion.co.uk/",
+    "availableItemIDs" : [
+      "BAC2EA80-FD04-4E1E-B82D-CEB8A8381E85",
+      "12"
+    ],
+    "emails" : [
+      "info@brownianmotion.co.uk"
+    ],
+    "id" : "30F4F8DC-8222-4133-A152-B8804F79F9CE",
+    "phones" : [
+      "+44 (0) 1753 657 104"
     ],
     "region" : "UK"
   }

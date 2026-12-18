@@ -1,42 +1,42 @@
 {
   "added" : [
-    "Chapman Steadicam Platform",
-    "Dana Dolly Levelling Leg",
-    "Doorway Dolly Side Boards",
-    "Egripment Euro Coupling",
-    "Egripment Platform Dolly Jacks",
-    "Fisher 9 Battery Box",
-    "Fisher 9 Low Side Boards",
-    "Focus Dolly Light Hard Rubber Wheels",
-    "GF-Base Dolly Steering Rods",
-    "GF-Column Dolly Umbrella Mount",
-    "… +122 more"
+
   ],
   "counts" : {
-    "added" : 132,
+    "added" : 0,
     "removed" : 0,
-    "updated" : 223
+    "updated" : 1
   },
   "date" : "2026-12-18",
   "notes" : [
-
+    "Updated company: Panavision",
+    "Updated company: Optical Support",
+    "Updated company: The Grip Company",
+    "Updated company: Chapman UK",
+    "Updated company: Action 99 Cars",
+    "Updated company: Independent Grip",
+    "Updated company: Mr Moco (Mark Roberts Motion Control)",
+    "Updated company: VIRental",
+    "Added company: Velocity Tracking Vehicles",
+    "Added company: Anglo American Camera Tracking Vehicles",
+    "Added company: IMC Film & TV Tracking Services",
+    "Added company: G6 MoCo",
+    "Added company: Jonathan Dennis",
+    "Added company: Mighty Sky",
+    "Added company: STMO",
+    "Added company: DLP Remotes",
+    "Added company: Motocam",
+    "Added company: MediaMotos",
+    "Added company: Eastwood Drones",
+    "Added company: IDP Film",
+    "Added company: Brownian Motion"
   ],
   "removed" : [
 
   ],
-  "summary" : "Added 132 items: 38 in Tracking Vehicles, 33 in Dolly Accessories, 21 in Cart Accessories, 11 in Lighting Stands & Equipment, 6 in Camera Support, 6 in Heavy Duty Carts, 4 in Rigging, 4 in Track, 3 in Specialist Rigging, 2 in Collapsible, 1 in Fluid Heads, 1 in Jib Arms, 1 in Mobile Crane Bases, 1 in Telescopic Cranes; Updated Suction Cup Set; Updated ModTruss (Aluminium) 6X6; Updated Modulus-X 6X6; Updated MiniScope 5; Updated The Scarab; Updated Mini Libra; Updated Libra; and 219 more",
+  "summary" : "Updated Nerrad Tools NTSWS4 Super Wide Stubby Wrench Jaw, Black, 54 mm; Updated Panavision; Updated Optical Support; Updated The Grip Company; Updated Chapman UK; Updated Action 99 Cars; Updated Independent Grip; Updated Mr Moco (Mark Roberts Motion Control); and 294 more",
   "updated" : [
-    "Suction Cup Set",
-    "ModTruss (Aluminium) 6X6",
-    "Modulus-X 6X6",
-    "MiniScope 5",
-    "The Scarab",
-    "Mini Libra",
-    "Libra",
-    "Panaconda",
-    "Panagator 4x4",
-    "AGITO Cine",
-    "… +213 more"
+    "Nerrad Tools NTSWS4 Super Wide Stubby Wrench Jaw, Black, 54 mm"
   ],
-  "version" : "v2.0.29"
+  "version" : "v2.0.30"
 }
