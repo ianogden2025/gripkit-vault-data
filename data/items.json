@@ -153640,5 +153640,47 @@
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/solix-f3800-portable-power-station-3840w-df53161ab8.png",
       "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/solix-f3800-portable-power-station-3840w-e60aedcf24.png"
     ]
+  },
+  {
+    "Category" : "Tracking Vehicles",
+    "Created Date" : "2026-12-16T19:54:17.951Z",
+    "DescriptionText" : "A drivable process trailer: a low, self-propelled platform that carries a picture car while a stunt driver steers from a pod mounted out of the camera's view. It can also carry cameras, a Technocrane or a car buck.",
+    "Features" : [
+      "Self-propelled by a GM 32-valve Northstar engine with a four-speed automatic gearbox",
+      "Air-ride suspension for ride quality and adjustability",
+      "The pod driver's position mounts in several places on the rig, so it can be kept out of shot",
+      "Large deck takes a Technocrane or a car buck"
+    ],
+    "Last edited time" : "2026-12-19T00:21:03.935Z",
+    "Manufacturers" : "Allan Padelford Camera Cars",
+    "Name" : "Biscuit Jr.",
+    "WebsiteURL" : "https://apcamcars.com",
+    "id" : "51A43128-2E8F-497B-AC0A-C8103FD9C50E",
+    "pdfTitles" : [
+      "Spec Sheet"
+    ],
+    "pdfTypes" : [
+      "Spec Sheet"
+    ],
+    "pdfURLs" : [
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/pdf/biscuit-ii-1a78a2ea99.pdf"
+    ],
+    "photoDescriptions" : {
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/biscuit-jr-4829f7a06a.jpg" : "The Biscuit Jr. on a highway: a low black rig carrying a silver Mercedes convertible with actors in it, the driver's pod and a camera crew at the rear."
+    },
+    "photoURLs" : [
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/biscuit-jr-4829f7a06a.jpg",
+      "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/biscuit-jr-b4b906332d.jpg"
+    ],
+    "videoURLs" : [
+      "https://vimeo.com/198165867",
+      "https://vimeo.com/59886283"
+    ],
+    "whereToGet" : {
+      "checked" : "2026-12-16",
+      "regions" : {
+        "North America" : "Hire"
+      }
+    }
   }
 ]

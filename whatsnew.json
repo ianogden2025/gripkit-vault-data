@@ -1,23 +1,22 @@
 {
   "added" : [
-
+    "Biscuit Jr."
   ],
   "counts" : {
-    "added" : 0,
+    "added" : 1,
     "removed" : 0,
     "updated" : 0
   },
   "date" : "2026-12-19",
   "notes" : [
-    "Updated company: VMI",
-    "Updated company: IMC Film & TV Tracking Services"
+
   ],
   "removed" : [
 
   ],
-  "summary" : "Updated VMI; Updated IMC Film & TV Tracking Services",
+  "summary" : "Added Biscuit Jr.",
   "updated" : [
 
   ],
-  "version" : "v2.0.36"
+  "version" : "v2.0.37"
 }
