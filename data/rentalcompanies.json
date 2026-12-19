@@ -512,8 +512,11 @@
   },
   {
     "AccentColor" : "FFFFFF",
+    "Address" : "Unit 7 Grapht Works Victoria Road London W3 6UU",
+    "ContactEmail" : "rentaldesk@vmi.tv",
     "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/vmi-862f052595.jpg",
     "Name" : "VMI",
+    "PhoneNumber" : "020 8922 1222",
     "TextColor" : "B5121B",
     "WebsiteURL" : "https://vmi.tv/product-category/grip-hire/",
     "availableItemIDs" : [
@@ -558,11 +561,11 @@
       "F2640D57-D42E-4E9E-B5CA-7856583890AC"
     ],
     "emails" : [
-
+      "rentaldesk@vmi.tv"
     ],
     "id" : "5C0BA726-C165-40DA-AC44-4B62AD7C9118",
     "phones" : [
-
+      "020 8922 1222"
     ],
     "region" : "UK"
   },
@@ -1508,6 +1511,7 @@
     "LogoURL" : "https://pub-3af725fd97254c5b824023aa92d48b7d.r2.dev/photo/imc-film-tv-tracking-services-c9d0013216.jpg",
     "Name" : "IMC Film & TV Tracking Services",
     "Notes" : "Hires camera tracking vehicles, low loaders, a tow dolly, an A-frame and a motorbike trailer, with crew, across the UK and Europe.",
+    "PhoneNumber" : "07738266649",
     "TextColor" : "B9C6CC",
     "WebsiteURL" : "https://www.imcuk1.com/",
     "availableItemIDs" : [
@@ -1526,7 +1530,7 @@
     ],
     "id" : "795E3E05-EB15-4BA6-A83C-C95DF77FC139",
     "phones" : [
-
+      "07738266649"
     ],
     "region" : "UK"
   },

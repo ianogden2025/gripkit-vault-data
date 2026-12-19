@@ -5,18 +5,19 @@
   "counts" : {
     "added" : 0,
     "removed" : 0,
-    "updated" : 1
+    "updated" : 0
   },
-  "date" : "2026-12-18",
+  "date" : "2026-12-19",
   "notes" : [
-
+    "Updated company: VMI",
+    "Updated company: IMC Film & TV Tracking Services"
   ],
   "removed" : [
 
   ],
-  "summary" : "Updated Multi-facet",
+  "summary" : "Updated VMI; Updated IMC Film & TV Tracking Services",
   "updated" : [
-    "Multi-facet"
+
   ],
-  "version" : "v2.0.35"
+  "version" : "v2.0.36"
 }
